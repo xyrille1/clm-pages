@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Brand: Kruse Motors Brand Guideline (2026-10-17). Primary navy #1A3868 (config primaryColor), accent grey #868686 (config accentColor). Brand typeface: Inter for headings and body (Driverseat default theme); sitemap UI keeps Inter + JetBrains Mono. Platform: Driverseat. NAP as displayed on homepage. Source: krusemotorsitemap.xml (943 URLs). -->
+<title>Kruse Motors — Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --brand-primary: #1A3868;
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #868686;
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.kruse-sitemap {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  .kruse-sitemap { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+<div class="kruse-sitemap">
+
+<div class="sitemap-header">
+  <h1>Kruse Motors</h1>
+  <p>Visual Sitemap &middot; krusemotors.com &middot; Driverseat &middot; Generated 2026-10-19</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>943</strong> total URLs</div>
+  <div class="stat"><strong>598</strong> structural pages</div>
+  <div class="stat"><strong>408</strong> SRP filter pages</div>
+  <div class="stat"><strong>144</strong> new VDPs</div>
+  <div class="stat"><strong>193</strong> used VDPs</div>
+  <div class="stat"><strong>8</strong> certified VDPs</div>
+  <div class="stat"><strong>36</strong> model pages</div>
+  <div class="stat"><strong>24</strong> location pages</div>
+  <div class="stat"><strong>3</strong> levels deep</div>
+  <div class="stat"><strong>Driverseat</strong> platform</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+        <div class="node-id">1.1</div>
+        <div class="node-name">New Inventory</div>
+        <div class="node-path">/inventory/new</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')" title="Click to annotate">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">New SUVs</div>
+          <div class="node-path">/new-inventory/suvs</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')" title="Click to annotate">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">New Trucks</div>
+          <div class="node-path">/new-inventory/trucks</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')" title="Click to annotate">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name"> </div>
+          <div class="node-path"> </div>
+          <span class="node-badge  "> </span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')" title="Click to annotate">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name"> </div>
+          <div class="node-path"> </div>
+          <span class="node-badge  "> </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+        <div class="node-id">1.2</div>
+        <div class="node-name">Model Research</div>
+        <div class="node-path">/model-research</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')" title="Click to annotate">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">Buick Research</div>
+          <div class="node-path">/model-research/buick</div>
+          <span class="node-badge ">8 model pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')" title="Click to annotate">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">Ford Research</div>
+          <div class="node-path">/model-research/ford</div>
+          <span class="node-badge ">20 model pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')" title="Click to annotate">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">GMC Research</div>
+          <div class="node-path">/model-research/gmc</div>
+          <span class="node-badge ">5 model pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')" title="Click to annotate">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">Lincoln Research</div>
+          <div class="node-path">/model-research/lincoln</div>
+          <span class="node-badge ">3 model pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')" title="Click to annotate">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">Model Comparisons</div>
+          <div class="node-path">/2026-ford-f150-vs-ram-1500-marshall-mn</div>
+          <span class="node-badge ">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.6')" title="Click to annotate">
+          <div class="node-id">1.2.6</div>
+          <div class="node-name"> </div>
+          <div class="node-path"> </div>
+          <span class="node-badge  "> </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+        <div class="node-id">1.3</div>
+        <div class="node-name">Pre-Owned</div>
+        <div class="node-path">/inventory/used</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')" title="Click to annotate">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">Certified Pre-Owned</div>
+          <div class="node-path">/inventory/cpo</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')" title="Click to annotate">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">Used SUVs</div>
+          <div class="node-path">/used-inventory/suvs</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')" title="Click to annotate">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">Used Trucks</div>
+          <div class="node-path">/used-inventory/trucks</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.4')" title="Click to annotate">
+          <div class="node-id">1.3.4</div>
+          <div class="node-name">Used Electric Vehicles</div>
+          <div class="node-path">/used-electric-vehicles</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.5')" title="Click to annotate">
+          <div class="node-id">1.3.5</div>
+          <div class="node-name">Used Vehicle Auction</div>
+          <div class="node-path">/used-vehicle-auction-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.6')" title="Click to annotate">
+          <div class="node-id">1.3.6</div>
+          <div class="node-name"> </div>
+          <div class="node-path"> </div>
+          <span class="node-badge  "> </span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.7')" title="Click to annotate">
+          <div class="node-id">1.3.7</div>
+          <div class="node-name"> </div>
+          <div class="node-path"> </div>
+          <span class="node-badge  "> </span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.8')" title="Click to annotate">
+          <div class="node-id">1.3.8</div>
+          <div class="node-name"> </div>
+          <div class="node-path"> </div>
+          <span class="node-badge  "> </span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.9')" title="Click to annotate">
+          <div class="node-id">1.3.9</div>
+          <div class="node-name"> </div>
+          <div class="node-path"> </div>
+          <span class="node-badge  "> </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+        <div class="node-id">1.4</div>
+        <div class="node-name">Specials</div>
+        <div class="node-path">/browse-our-specials</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')" title="Click to annotate">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">New Finance &amp; Lease Offers</div>
+          <div class="node-path">/new-buick-ford-gmc-lincoln-finance-lease-payments-offers-prices-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')" title="Click to annotate">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Ford F-150 Offers</div>
+          <div class="node-path">/new-ford-f150-finance-offers-lease-specials-marshall-mn-dtw</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')" title="Click to annotate">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">GMC Sierra 1500 Offers</div>
+          <div class="node-path">/new-gmc-sierra-1500-lease-specials-finance-offers-marshall-mn-dtw</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.4')" title="Click to annotate">
+          <div class="node-id">1.4.4</div>
+          <div class="node-name">GMC Terrain Offers</div>
+          <div class="node-path">/new-gmc-terrain-offers-lease-prices-marshall-mn-dtw</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.5')" title="Click to annotate">
+          <div class="node-id">1.4.5</div>
+          <div class="node-name">Buick Encore GX Offers</div>
+          <div class="node-path">/new-buick-encore-gx-lease-offers-finance-prices-marshall-mn-dtw</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.6')" title="Click to annotate">
+          <div class="node-id">1.4.6</div>
+          <div class="node-name">Buick Envision Offers</div>
+          <div class="node-path">/new-buick-envision-lease-offers-finance-prices-marshall-mn-dtw</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.7')" title="Click to annotate">
+          <div class="node-id">1.4.7</div>
+          <div class="node-name">Used Vehicle Offers</div>
+          <div class="node-path">/used-car-sedan-truck-suv-incentives-offers-prices-for-sale-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.8')" title="Click to annotate">
+          <div class="node-id">1.4.8</div>
+          <div class="node-name">Used SUV Offers</div>
+          <div class="node-path">/used-suv-incentives-offers-prices-for-sale-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.9')" title="Click to annotate">
+          <div class="node-id">1.4.9</div>
+          <div class="node-name">Used Truck Offers</div>
+          <div class="node-path">/used-truck-incentives-offers-prices-for-sale-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.10')" title="Click to annotate">
+          <div class="node-id">1.4.10</div>
+          <div class="node-name">Used Truck Specials (Redwood Falls)</div>
+          <div class="node-path">/used-truck-finance-prices-specials-near-redwood-falls-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.11')" title="Click to annotate">
+          <div class="node-id">1.4.11</div>
+          <div class="node-name">Service Offers</div>
+          <div class="node-path">/buick-ford-gmc-lincoln-maintenance-service-offers-deals-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.12')" title="Click to annotate">
+          <div class="node-id">1.4.12</div>
+          <div class="node-name">Blowout Sale</div>
+          <div class="node-path">/kruse-motors-blowout-sale</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.13')" title="Click to annotate">
+          <div class="node-id">1.4.13</div>
+          <div class="node-name">Labor Day Sales Event</div>
+          <div class="node-path">/labor-day-sales-event</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.14')" title="Click to annotate">
+          <div class="node-id">1.4.14</div>
+          <div class="node-name">Memorial Day Sales Event 2024</div>
+          <div class="node-path">/memorial-day-sales-event-2024</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+        <div class="node-id">1.5</div>
+        <div class="node-name">Finance</div>
+        <div class="node-path">/finance</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')" title="Click to annotate">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">Get Pre-Approved</div>
+          <div class="node-path">/get-pre-approved</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')" title="Click to annotate">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">Get Pre-Qualified</div>
+          <div class="node-path">/get-pre-qualified</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')" title="Click to annotate">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">Trade-In</div>
+          <div class="node-path">/trade-in</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.4')" title="Click to annotate">
+          <div class="node-id">1.5.4</div>
+          <div class="node-name">Value Your Trade</div>
+          <div class="node-path">/value-your-trade</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.5')" title="Click to annotate">
+          <div class="node-id">1.5.5</div>
+          <div class="node-name">We Buy Cars</div>
+          <div class="node-path">/we-buy-cars</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.6')" title="Click to annotate">
+          <div class="node-id">1.5.6</div>
+          <div class="node-name">Section 179</div>
+          <div class="node-path">/section-179</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.7')" title="Click to annotate">
+          <div class="node-id">1.5.7</div>
+          <div class="node-name">How Do Car Dealers Price</div>
+          <div class="node-path">/how-do-car-dealers-price</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+        <div class="node-id">1.6</div>
+        <div class="node-name">Vehicle Protection</div>
+        <div class="node-path">/vehicle-protection</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')" title="Click to annotate">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">Diamond Ceramic Coating</div>
+          <div class="node-path">/vehicle-protection/diamond-ceramic-coating</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')" title="Click to annotate">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">Carbon Steel Windshield Coating</div>
+          <div class="node-path">/vehicle-protection/carbon-steel-windshield-coating</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')" title="Click to annotate">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Extended Vehicle Service Contract</div>
+          <div class="node-path">/vehicle-protection/extended-vehicle-service-contract</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')" title="Click to annotate">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">Vehicle Protection (alt URL)</div>
+          <div class="node-path">/vehicleprotection</div>
+          <span class="node-badge redirect">Duplicate?</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.5')" title="Click to annotate">
+          <div class="node-id">1.6.5</div>
+          <div class="node-name">Coverage: Vehicle Service Contract</div>
+          <div class="node-path">/coverage-vehicle-service-contract</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.6')" title="Click to annotate">
+          <div class="node-id">1.6.6</div>
+          <div class="node-name">Coverage: Complete Choice</div>
+          <div class="node-path">/coverage-complete-choice</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.7')" title="Click to annotate">
+          <div class="node-id">1.6.7</div>
+          <div class="node-name">Coverage: Powertrain Plus</div>
+          <div class="node-path">/coverage-powertrain-plus</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.8')" title="Click to annotate">
+          <div class="node-id">1.6.8</div>
+          <div class="node-name">Coverage: Extreme Tech</div>
+          <div class="node-path">/coverage-extreme-tech</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.9')" title="Click to annotate">
+          <div class="node-id">1.6.9</div>
+          <div class="node-name">Coverage: GAP Protect</div>
+          <div class="node-path">/coverage-gap-protect</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.10')" title="Click to annotate">
+          <div class="node-id">1.6.10</div>
+          <div class="node-name">Coverage: Pre-Owned</div>
+          <div class="node-path">/coverage-preowned</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.11')" title="Click to annotate">
+          <div class="node-id">1.6.11</div>
+          <div class="node-name">Product Cancellation Support</div>
+          <div class="node-path">/product-cancellation-support</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+        <div class="node-id">1.7</div>
+        <div class="node-name">Service &amp; Parts</div>
+        <div class="node-path">/schedule-a-service</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')" title="Click to annotate">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">Schedule Service: Ford</div>
+          <div class="node-path">/service-center/schedule-service-ford</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')" title="Click to annotate">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Schedule Service: GMC</div>
+          <div class="node-path">/service-center/schedule-service-gmc</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')" title="Click to annotate">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Oil Change &amp;amp; Maintenance</div>
+          <div class="node-path">/service-center/oil-change-vehicle-maintenance-marshall-minnesota</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')" title="Click to annotate">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Maintenance Tips</div>
+          <div class="node-path">/maintenance/tips</div>
+          <span class="node-badge ">9 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')" title="Click to annotate">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">Parts</div>
+          <div class="node-path">/parts</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')" title="Click to annotate">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">Shop Accessories</div>
+          <div class="node-path">/shop-accessories</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')" title="Click to annotate">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">Ford Mobile Service</div>
+          <div class="node-path">/ford-mobile-service</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.8')" title="Click to annotate">
+          <div class="node-id">1.7.8</div>
+          <div class="node-name">Ford Mobile Service (alt URL)</div>
+          <div class="node-path">/fordmobileservice</div>
+          <span class="node-badge redirect">Duplicate?</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.9')" title="Click to annotate">
+          <div class="node-id">1.7.9</div>
+          <div class="node-name">Free Pickup &amp;amp; Delivery</div>
+          <div class="node-path">/free-pickup-deliver-kruse-service-in-marshall</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.10')" title="Click to annotate">
+          <div class="node-id">1.7.10</div>
+          <div class="node-name">Lowest Price on Tires</div>
+          <div class="node-path">/lowest-price-on-tires-guaranteed-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.11')" title="Click to annotate">
+          <div class="node-id">1.7.11</div>
+          <div class="node-name">Buy Now, Pay Later</div>
+          <div class="node-path">/service-and-parts-buy-now-pay-later</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+        <div class="node-id">1.8</div>
+        <div class="node-name">Buyer Benefits</div>
+        <div class="node-path">/buyer-benefits</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')" title="Click to annotate">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">Pickup &amp;amp; Delivery Service</div>
+          <div class="node-path">/buyer-benefits/pickup-%26-delivery-service</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')" title="Click to annotate">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">Return &amp;amp; Exchange Program</div>
+          <div class="node-path">/buyer-benefits/return-and-exchange-program</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')" title="Click to annotate">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">Free Oil for Life</div>
+          <div class="node-path">/buyers-benefits/free-oil-for-life</div>
+          <span class="node-badge redirect">Duplicate?</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.4')" title="Click to annotate">
+          <div class="node-id">1.8.4</div>
+          <div class="node-name">Kruse Your Way</div>
+          <div class="node-path">/kruse-your-way</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.5')" title="Click to annotate">
+          <div class="node-id">1.8.5</div>
+          <div class="node-name">Kruse Kontrol</div>
+          <div class="node-path">/krusekontrol</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.6')" title="Click to annotate">
+          <div class="node-id">1.8.6</div>
+          <div class="node-name">Kruse N2U</div>
+          <div class="node-path">/krusen2u</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.9')" title="Click to annotate">
+        <div class="node-id">1.9</div>
+        <div class="node-name">About Us</div>
+        <div class="node-path">/about-us</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.9.1')" title="Click to annotate">
+          <div class="node-id">1.9.1</div>
+          <div class="node-name">Our Story</div>
+          <div class="node-path">/our-story</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.2')" title="Click to annotate">
+          <div class="node-id">1.9.2</div>
+          <div class="node-name">Mission &amp;amp; Values</div>
+          <div class="node-path">/mission-and-values</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.3')" title="Click to annotate">
+          <div class="node-id">1.9.3</div>
+          <div class="node-name">Staff</div>
+          <div class="node-path">/staff</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.4')" title="Click to annotate">
+          <div class="node-id">1.9.4</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contact-us</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.5')" title="Click to annotate">
+          <div class="node-id">1.9.5</div>
+          <div class="node-name">Careers</div>
+          <div class="node-path">/careers</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.6')" title="Click to annotate">
+          <div class="node-id">1.9.6</div>
+          <div class="node-name">Career Opportunities</div>
+          <div class="node-path">/career-opportunities-job-openings-marshall-mn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.7')" title="Click to annotate">
+          <div class="node-id">1.9.7</div>
+          <div class="node-name">Become a Sponsor</div>
+          <div class="node-path">/become-a-sponsor</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.8')" title="Click to annotate">
+          <div class="node-id">1.9.8</div>
+          <div class="node-name">Firecracker 300 Event</div>
+          <div class="node-path">/events/firecracker300</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.9')" title="Click to annotate">
+          <div class="node-id">1.9.9</div>
+          <div class="node-name">Fourth of July Firecracker 300</div>
+          <div class="node-path">/fourth-of-july-firecracker-300</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.10')" title="Click to annotate">
+          <div class="node-id">1.9.10</div>
+          <div class="node-name">Chick-fil-A Food Truck</div>
+          <div class="node-path">/chick-fil-a-food-truck-at-kruse-motors</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.11')" title="Click to annotate">
+          <div class="node-id">1.9.11</div>
+          <div class="node-name">Ford Drives U</div>
+          <div class="node-path">/ford-drives-u</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.12')" title="Click to annotate">
+          <div class="node-id">1.9.12</div>
+          <div class="node-name">Ford Fathom</div>
+          <div class="node-path">/ford-fathom-in-marshall-minnesota</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.10')" title="Click to annotate">
+        <div class="node-id">1.10</div>
+        <div class="node-name">Service Area</div>
+        <div class="node-path">/dealership-near-marshall-mn</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.10.1')" title="Click to annotate">
+          <div class="node-id">1.10.1</div>
+          <div class="node-name">Dealership Near {City} Pages</div>
+          <div class="node-path">/dealership-near-{city}-mn</div>
+          <span class="node-badge ">24 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.2')" title="Click to annotate">
+          <div class="node-id">1.10.2</div>
+          <div class="node-name">Ford Dealership Montevideo</div>
+          <div class="node-path">/ford-dealership-cars-trucks-suvs-for-sale-montevideo-mn</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.11')" title="Click to annotate">
+        <div class="node-id">1.11</div>
+        <div class="node-name">Blog</div>
+        <div class="node-path">/blog</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.11.1')" title="Click to annotate">
+          <div class="node-id">1.11.1</div>
+          <div class="node-name">Blog Posts</div>
+          <div class="node-path">/blog/{post-slug}</div>
+          <span class="node-badge ">30 posts</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <div class="section-label-wrap">
+    <span class="section-label">Model Landing Pages — 38 URLs</span>
+  </div>
+  <div class="footer-section">
+    <h3>Buick Model Pages — 8 pages (1.2)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2025-buick-enclave-marshall-mn</span>
+      <span class="footer-tag">/2025-buick-envision-marshall-mn</span>
+      <span class="footer-tag">/2025-buick-envista-marshall-mn</span>
+      <span class="footer-tag">/2026-buick-enclave-marshall-mn</span>
+      <span class="footer-tag">/2026-buick-enclave-sport-touring-marshall-mn</span>
+      <span class="footer-tag">/2026-buick-encore-gx-preferred-marshall-mn</span>
+      <span class="footer-tag">/2026-buick-envision-marshall-mn</span>
+      <span class="footer-tag">/2026-buick-envista-marshall-mn</span>
+    </div>
+    <h3>Ford Model Pages — 20 pages (1.2)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2025-ford-escape-marshall-minnesota</span>
+      <span class="footer-tag">/2025-ford-f-150-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-bronco-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-bronco-sport-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-escape-active-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-escape-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-expedition-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-explorer-active-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-explorer-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-explorer-stline-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-f-150-lightning-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-f-150-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-f-250-super-duty-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-f-350-super-duty-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-f350-super-duty-marshall-mn &middot; duplicate?</span>
+      <span class="footer-tag">/2026-ford-maverick-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-mustang-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-ranger-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-ranger-xlt-in-marshall</span>
+      <span class="footer-tag">/2027-ford-explorer-marshall-mn</span>
+    </div>
+    <h3>GMC Model Pages — 5 pages (1.2)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2025-gmc-sierra-1500-marshall-mn</span>
+      <span class="footer-tag">/2026-gmc-canyon-elevation-marshall-mn</span>
+      <span class="footer-tag">/2026-gmc-savana-marshall-mn</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500-marshall-mn</span>
+      <span class="footer-tag">/2026-gmc-terrain-marshall-mn</span>
+    </div>
+    <h3>Lincoln Model Pages — 3 pages (1.2)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2026-lincoln-aviator-marshall-mn</span>
+      <span class="footer-tag">/2026-lincoln-corsair-marshall-mn</span>
+      <span class="footer-tag">/2026-lincoln-navigator-marshall-mn</span>
+    </div>
+    <h3>Model Comparisons — 2 pages (1.2.5)</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/2026-ford-f-250vs-2026-ram-250-marshall-mn</span>
+      <span class="footer-tag">/2026-ford-f150-vs-ram-1500-marshall-mn</span>
+    </div>
+  </div>
+
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Service Area Location Pages — 24 URLs (1.10.1)</span>
+  </div>
+  <div class="footer-section">
+    <h3>Dealership Near {City} Pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/dealership-near-balaton-mn</span>
+      <span class="footer-tag">/dealership-near-benson-mn</span>
+      <span class="footer-tag">/dealership-near-canby-mn</span>
+      <span class="footer-tag">/dealership-near-gorgon-mn</span>
+      <span class="footer-tag">/dealership-near-granite-falls-mn</span>
+      <span class="footer-tag">/dealership-near-in-lynd-mn &middot; duplicate?</span>
+      <span class="footer-tag">/dealership-near-in-marshall-mn &middot; duplicate?</span>
+      <span class="footer-tag">/dealership-near-in-minneota-mn &middot; duplicate?</span>
+      <span class="footer-tag">/dealership-near-jackson-mn</span>
+      <span class="footer-tag">/dealership-near-lake-benton-mn</span>
+      <span class="footer-tag">/dealership-near-lynd-mn</span>
+      <span class="footer-tag">/dealership-near-marshall-mn</span>
+      <span class="footer-tag">/dealership-near-minneota-mn</span>
+      <span class="footer-tag">/dealership-near-morris-mn</span>
+      <span class="footer-tag">/dealership-near-new-ulm-mn</span>
+      <span class="footer-tag">/dealership-near-olivia-mn</span>
+      <span class="footer-tag">/dealership-near-pipestone-mn</span>
+      <span class="footer-tag">/dealership-near-redwood-falls-mn</span>
+      <span class="footer-tag">/dealership-near-russell-mn</span>
+      <span class="footer-tag">/dealership-near-tracy-mn</span>
+      <span class="footer-tag">/dealership-near-tyler-mn</span>
+      <span class="footer-tag">/dealership-near-willmar-mn</span>
+      <span class="footer-tag">/dealership-near-windom-mn</span>
+      <span class="footer-tag">/dealership-near-worthington-mn</span>
+    </div>
+  </div>
+
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Maintenance Tips — 9 URLs (1.7.4)</span>
+  </div>
+  <div class="footer-section">
+    <h3>/maintenance/ Pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/maintenance/battery-charging-system</span>
+      <span class="footer-tag">/maintenance/belts-and-hoses</span>
+      <span class="footer-tag">/maintenance/brake-system</span>
+      <span class="footer-tag">/maintenance/filters-cabin-engine</span>
+      <span class="footer-tag">/maintenance/fluid-checks</span>
+      <span class="footer-tag">/maintenance/regular-oil-changes</span>
+      <span class="footer-tag">/maintenance/seasonal-readiness</span>
+      <span class="footer-tag">/maintenance/tips</span>
+      <span class="footer-tag">/maintenance/tire-care-and-rotation</span>
+    </div>
+  </div>
+
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Blog Posts — 30 URLs (1.11.1)</span>
+  </div>
+  <div class="footer-section">
+    <h3>/blog/ Posts</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/blog/%22kruse%22-into-the-school-year%3A-why-getting-a-new-car-is-a-smart-back-to-school-move</span>
+      <span class="footer-tag">/blog/2023-buicks-for-sale-in-marshall-mn-on-the-ground-now!</span>
+      <span class="footer-tag">/blog/2nd-annual-kruse-motors-public-auction</span>
+      <span class="footer-tag">/blog/5-reasons-you-need-diamond-ceramic-coating</span>
+      <span class="footer-tag">/blog/an-inside-look-at-oil-changes</span>
+      <span class="footer-tag">/blog/buick-shines-a-spotlight-on-female-athletes-to-help-increase-visibility</span>
+      <span class="footer-tag">/blog/car-buying-tips%3A-finding-the-right-vehicle-in-marshall-mn</span>
+      <span class="footer-tag">/blog/don&#x27;t-let-potholes-throw-your-car-out-of-whack%3A-the-importance-of-alignment-after-pothole-encounters</span>
+      <span class="footer-tag">/blog/easter-buyback-event-2022</span>
+      <span class="footer-tag">/blog/getting-ready-for-winter-with-kruse-motors</span>
+      <span class="footer-tag">/blog/global-debut-of-lincoln-star-concept-sets-the-stage-for-the-introduction-of-3-new-evs-from-lincoln</span>
+      <span class="footer-tag">/blog/kruse-customer-wins-dollar10000-grand-prize-during-the-spring-sales-event</span>
+      <span class="footer-tag">/blog/kruse-lincoln-is-honored-with-the-2022-president&#x27;s-award</span>
+      <span class="footer-tag">/blog/kruse-motors-earns-carfax-top-rated-dealer-award</span>
+      <span class="footer-tag">/blog/kruse-motors-is-recognized-for-exceptional-customer-service-with-the-800-award</span>
+      <span class="footer-tag">/blog/lincoln-releases-the-2024-nautilus</span>
+      <span class="footer-tag">/blog/marshall-car-dealers-team-up-to-raise-money-for-stuff-the-bus-program</span>
+      <span class="footer-tag">/blog/meet-team-507-racing</span>
+      <span class="footer-tag">/blog/meet-the-2023-gmc-sierra-1500-at4</span>
+      <span class="footer-tag">/blog/once-again-kruse-motors-earns-the-carfax-top-rated-dealer-award</span>
+      <span class="footer-tag">/blog/production-begins-for-f-150-lightning-trucks</span>
+      <span class="footer-tag">/blog/scotty-biggs-bbq-visits-kruse-motors-in-marshall</span>
+      <span class="footer-tag">/blog/shocking-increase-in-number-of-automotive-theft</span>
+      <span class="footer-tag">/blog/shop-the-2023-buick-lineup-in-marshall-mn</span>
+      <span class="footer-tag">/blog/shop-the-2023-ford-lineup-in-marshall-mn</span>
+      <span class="footer-tag">/blog/the-ford-f-150-lightning-has-arrived-at-kruse-motors</span>
+      <span class="footer-tag">/blog/twin-cities-auto-show-2022</span>
+      <span class="footer-tag">/blog/what&#x27;s-new-in-the-2023-model-year</span>
+      <span class="footer-tag">/blog/what-are-buggy-bucks</span>
+      <span class="footer-tag">/blog/winter-maintenance-checklist%3A-drive-safely-this-holiday-season!</span>
+    </div>
+  </div>
+
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Inventory Search Result Pages (SRPs) — 408 Filter URLs</span>
+  </div>
+  <div class="footer-section">
+    <h3>Make / Model / Body Filters — 171 pages &middot; /inventory/…</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">1500</span>
+      <span class="footer-tag">2500</span>
+      <span class="footer-tag">4runner</span>
+      <span class="footer-tag">acadia</span>
+      <span class="footer-tag">active</span>
+      <span class="footer-tag">altima</span>
+      <span class="footer-tag">at4</span>
+      <span class="footer-tag">avenir</span>
+      <span class="footer-tag">aviator</span>
+      <span class="footer-tag">big-bend</span>
+      <span class="footer-tag">blazer</span>
+      <span class="footer-tag">bmw</span>
+      <span class="footer-tag">bronco</span>
+      <span class="footer-tag">bronco-sport</span>
+      <span class="footer-tag">buick</span>
+      <span class="footer-tag">cadillac</span>
+      <span class="footer-tag">camaro</span>
+      <span class="footer-tag">camry</span>
+      <span class="footer-tag">canyon</span>
+      <span class="footer-tag">cargo-van</span>
+      <span class="footer-tag">challenger</span>
+      <span class="footer-tag">charger</span>
+      <span class="footer-tag">cherokee</span>
+      <span class="footer-tag">chevrolet</span>
+      <span class="footer-tag">chrysler</span>
+      <span class="footer-tag">colorado</span>
+      <span class="footer-tag">commercial</span>
+      <span class="footer-tag">compass</span>
+      <span class="footer-tag">continental</span>
+      <span class="footer-tag">corsair</span>
+      <span class="footer-tag">corvette</span>
+      <span class="footer-tag">coupe</span>
+      <span class="footer-tag">cr-v</span>
+      <span class="footer-tag">crew-cab</span>
+      <span class="footer-tag">cruze</span>
+      <span class="footer-tag">ct5</span>
+      <span class="footer-tag">cx-5</span>
+      <span class="footer-tag">denali</span>
+      <span class="footer-tag">denali-ultimate</span>
+      <span class="footer-tag">dodge</span>
+      <span class="footer-tag">double-cab</span>
+      <span class="footer-tag">durango</span>
+      <span class="footer-tag">ecosport</span>
+      <span class="footer-tag">edge</span>
+      <span class="footer-tag">elevation</span>
+      <span class="footer-tag">enclave</span>
+      <span class="footer-tag">encore-gx</span>
+      <span class="footer-tag">envision</span>
+      <span class="footer-tag">envista</span>
+      <span class="footer-tag">equinox</span>
+      <span class="footer-tag">equinox-ev</span>
+      <span class="footer-tag">escalade</span>
+      <span class="footer-tag">escalade-esv</span>
+      <span class="footer-tag">escape</span>
+      <span class="footer-tag">ev</span>
+      <span class="footer-tag">expedition</span>
+      <span class="footer-tag">explorer</span>
+      <span class="footer-tag">explorer-sport-trac</span>
+      <span class="footer-tag">extended-cab</span>
+      <span class="footer-tag">f-150</span>
+      <span class="footer-tag">f-250-super-duty</span>
+      <span class="footer-tag">f-350-super-duty</span>
+      <span class="footer-tag">f-450-super-duty</span>
+      <span class="footer-tag">f-550-chassis</span>
+      <span class="footer-tag">flex</span>
+      <span class="footer-tag">focus</span>
+      <span class="footer-tag">ford</span>
+      <span class="footer-tag">forester</span>
+      <span class="footer-tag">forte</span>
+      <span class="footer-tag">frontier</span>
+      <span class="footer-tag">fusion</span>
+      <span class="footer-tag">gladiator</span>
+      <span class="footer-tag">gmc</span>
+      <span class="footer-tag">grand-cherokee</span>
+      <span class="footer-tag">grand-cherokee-4xe</span>
+      <span class="footer-tag">grand-cherokee-l</span>
+      <span class="footer-tag">hatchback</span>
+      <span class="footer-tag">honda</span>
+      <span class="footer-tag">hybrid</span>
+      <span class="footer-tag">hyundai</span>
+      <span class="footer-tag">ice</span>
+      <span class="footer-tag">impala</span>
+      <span class="footer-tag">impala-limited</span>
+      <span class="footer-tag">jeep</span>
+      <span class="footer-tag">kia</span>
+      <span class="footer-tag">king-ranch</span>
+      <span class="footer-tag">lariat</span>
+      <span class="footer-tag">legacy</span>
+      <span class="footer-tag">lincoln</span>
+      <span class="footer-tag">lucerne</span>
+      <span class="footer-tag">malibu</span>
+      <span class="footer-tag">maverick</span>
+      <span class="footer-tag">maxima</span>
+      <span class="footer-tag">mazda</span>
+      <span class="footer-tag">mini-van</span>
+      <span class="footer-tag">mitsubishi</span>
+      <span class="footer-tag">mkc</span>
+      <span class="footer-tag">mkx</span>
+      <span class="footer-tag">mustang</span>
+      <span class="footer-tag">mustang-mach-e</span>
+      <span class="footer-tag">nautilus</span>
+      <span class="footer-tag">navigator</span>
+      <span class="footer-tag">nissan</span>
+      <span class="footer-tag">outback</span>
+      <span class="footer-tag">outer-banks</span>
+      <span class="footer-tag">outlander-sport</span>
+      <span class="footer-tag">pacifica</span>
+      <span class="footer-tag">palisade</span>
+      <span class="footer-tag">passat</span>
+      <span class="footer-tag">passenger-van</span>
+      <span class="footer-tag">pickup</span>
+      <span class="footer-tag">pilot</span>
+      <span class="footer-tag">platinum</span>
+      <span class="footer-tag">preferred</span>
+      <span class="footer-tag">quad-cab</span>
+      <span class="footer-tag">ram</span>
+      <span class="footer-tag">ram-2500</span>
+      <span class="footer-tag">ranger</span>
+      <span class="footer-tag">raptor</span>
+      <span class="footer-tag">rav4</span>
+      <span class="footer-tag">rav4-hybrid</span>
+      <span class="footer-tag">regular-cab</span>
+      <span class="footer-tag">renegade</span>
+      <span class="footer-tag">reserve</span>
+      <span class="footer-tag">rogue</span>
+      <span class="footer-tag">savana-cargo</span>
+      <span class="footer-tag">sedan</span>
+      <span class="footer-tag">sienna</span>
+      <span class="footer-tag">sierra-1500</span>
+      <span class="footer-tag">sierra-2500hd</span>
+      <span class="footer-tag">silverado-1500</span>
+      <span class="footer-tag">silverado-2500hd</span>
+      <span class="footer-tag">silverado-3500hd</span>
+      <span class="footer-tag">slt</span>
+      <span class="footer-tag">sorento</span>
+      <span class="footer-tag">soul</span>
+      <span class="footer-tag">sport-touring</span>
+      <span class="footer-tag">sport-utility</span>
+      <span class="footer-tag">st</span>
+      <span class="footer-tag">st-line</span>
+      <span class="footer-tag">standard-cab</span>
+      <span class="footer-tag">subaru</span>
+      <span class="footer-tag">suburban</span>
+      <span class="footer-tag">super-duty-f-350-srw</span>
+      <span class="footer-tag">supercrew</span>
+      <span class="footer-tag">suv</span>
+      <span class="footer-tag">tacoma</span>
+      <span class="footer-tag">tahoe</span>
+      <span class="footer-tag">taurus</span>
+      <span class="footer-tag">telluride</span>
+      <span class="footer-tag">terrain</span>
+      <span class="footer-tag">town-country</span>
+      <span class="footer-tag">toyota</span>
+      <span class="footer-tag">trailblazer</span>
+      <span class="footer-tag">transit-250-cargo-van</span>
+      <span class="footer-tag">transit-350-cargo-van</span>
+      <span class="footer-tag">traverse</span>
+      <span class="footer-tag">tremor</span>
+      <span class="footer-tag">tundra</span>
+      <span class="footer-tag">utility</span>
+      <span class="footer-tag">volkswagen</span>
+      <span class="footer-tag">wagon-4-dr</span>
+      <span class="footer-tag">wrangler-4xe</span>
+      <span class="footer-tag">wrangler-unlimited</span>
+      <span class="footer-tag">x5</span>
+      <span class="footer-tag">xl</span>
+      <span class="footer-tag">xlt</span>
+      <span class="footer-tag">xt5</span>
+      <span class="footer-tag">xt6</span>
+      <span class="footer-tag">yukon</span>
+      <span class="footer-tag">yukon-xl</span>
+    </div>
+    <h3>New Filters — 59 pages &middot; /inventory/new/…</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">acadia</span>
+      <span class="footer-tag">active</span>
+      <span class="footer-tag">at4</span>
+      <span class="footer-tag">avenir</span>
+      <span class="footer-tag">aviator</span>
+      <span class="footer-tag">big-bend</span>
+      <span class="footer-tag">bronco</span>
+      <span class="footer-tag">bronco-sport</span>
+      <span class="footer-tag">buick</span>
+      <span class="footer-tag">canyon</span>
+      <span class="footer-tag">commercial</span>
+      <span class="footer-tag">crew-cab</span>
+      <span class="footer-tag">denali</span>
+      <span class="footer-tag">denali-ultimate</span>
+      <span class="footer-tag">elevation</span>
+      <span class="footer-tag">enclave</span>
+      <span class="footer-tag">encore-gx</span>
+      <span class="footer-tag">envision</span>
+      <span class="footer-tag">envista</span>
+      <span class="footer-tag">escape</span>
+      <span class="footer-tag">ev</span>
+      <span class="footer-tag">expedition</span>
+      <span class="footer-tag">explorer</span>
+      <span class="footer-tag">f-150</span>
+      <span class="footer-tag">f-250-super-duty</span>
+      <span class="footer-tag">f-350-super-duty</span>
+      <span class="footer-tag">f-550-chassis</span>
+      <span class="footer-tag">ford</span>
+      <span class="footer-tag">gmc</span>
+      <span class="footer-tag">hybrid</span>
+      <span class="footer-tag">ice</span>
+      <span class="footer-tag">lariat</span>
+      <span class="footer-tag">lincoln</span>
+      <span class="footer-tag">maverick</span>
+      <span class="footer-tag">mustang</span>
+      <span class="footer-tag">mustang-mach-e</span>
+      <span class="footer-tag">nautilus</span>
+      <span class="footer-tag">navigator</span>
+      <span class="footer-tag">outer-banks</span>
+      <span class="footer-tag">pickup</span>
+      <span class="footer-tag">platinum</span>
+      <span class="footer-tag">preferred</span>
+      <span class="footer-tag">ranger</span>
+      <span class="footer-tag">regular-cab</span>
+      <span class="footer-tag">sierra-1500</span>
+      <span class="footer-tag">slt</span>
+      <span class="footer-tag">sport-touring</span>
+      <span class="footer-tag">sport-utility</span>
+      <span class="footer-tag">super-duty-f-350-srw</span>
+      <span class="footer-tag">supercrew</span>
+      <span class="footer-tag">suv</span>
+      <span class="footer-tag">terrain</span>
+      <span class="footer-tag">transit-250-cargo-van</span>
+      <span class="footer-tag">transit-350-cargo-van</span>
+      <span class="footer-tag">tremor</span>
+      <span class="footer-tag">wagon-4-dr</span>
+      <span class="footer-tag">xlt</span>
+      <span class="footer-tag">yukon</span>
+      <span class="footer-tag">yukon-xl</span>
+    </div>
+    <h3>Used Filters — 161 pages &middot; /inventory/used/…</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">1500</span>
+      <span class="footer-tag">2500</span>
+      <span class="footer-tag">4runner</span>
+      <span class="footer-tag">acadia</span>
+      <span class="footer-tag">altima</span>
+      <span class="footer-tag">at4</span>
+      <span class="footer-tag">blazer</span>
+      <span class="footer-tag">bmw</span>
+      <span class="footer-tag">bronco</span>
+      <span class="footer-tag">bronco-sport</span>
+      <span class="footer-tag">buick</span>
+      <span class="footer-tag">cadillac</span>
+      <span class="footer-tag">camaro</span>
+      <span class="footer-tag">camry</span>
+      <span class="footer-tag">canyon</span>
+      <span class="footer-tag">cargo-van</span>
+      <span class="footer-tag">challenger</span>
+      <span class="footer-tag">charger</span>
+      <span class="footer-tag">cherokee</span>
+      <span class="footer-tag">chevrolet</span>
+      <span class="footer-tag">chrysler</span>
+      <span class="footer-tag">colorado</span>
+      <span class="footer-tag">commercial</span>
+      <span class="footer-tag">compass</span>
+      <span class="footer-tag">continental</span>
+      <span class="footer-tag">corsair</span>
+      <span class="footer-tag">corvette</span>
+      <span class="footer-tag">coupe</span>
+      <span class="footer-tag">cr-v</span>
+      <span class="footer-tag">crew-cab</span>
+      <span class="footer-tag">cruze</span>
+      <span class="footer-tag">ct5</span>
+      <span class="footer-tag">cx-5</span>
+      <span class="footer-tag">denali</span>
+      <span class="footer-tag">denali-ultimate</span>
+      <span class="footer-tag">dodge</span>
+      <span class="footer-tag">double-cab</span>
+      <span class="footer-tag">durango</span>
+      <span class="footer-tag">ecosport</span>
+      <span class="footer-tag">edge</span>
+      <span class="footer-tag">elevation</span>
+      <span class="footer-tag">enclave</span>
+      <span class="footer-tag">encore-gx</span>
+      <span class="footer-tag">envision</span>
+      <span class="footer-tag">equinox</span>
+      <span class="footer-tag">equinox-ev</span>
+      <span class="footer-tag">escalade</span>
+      <span class="footer-tag">escalade-esv</span>
+      <span class="footer-tag">escape</span>
+      <span class="footer-tag">essence</span>
+      <span class="footer-tag">ex-l</span>
+      <span class="footer-tag">expedition</span>
+      <span class="footer-tag">explorer</span>
+      <span class="footer-tag">explorer-sport-trac</span>
+      <span class="footer-tag">extended-cab</span>
+      <span class="footer-tag">f-150</span>
+      <span class="footer-tag">f-250-super-duty</span>
+      <span class="footer-tag">f-350-super-duty</span>
+      <span class="footer-tag">f-450-super-duty</span>
+      <span class="footer-tag">flex</span>
+      <span class="footer-tag">focus</span>
+      <span class="footer-tag">ford</span>
+      <span class="footer-tag">forester</span>
+      <span class="footer-tag">forte</span>
+      <span class="footer-tag">frontier</span>
+      <span class="footer-tag">fusion</span>
+      <span class="footer-tag">gladiator</span>
+      <span class="footer-tag">gmc</span>
+      <span class="footer-tag">grand-cherokee</span>
+      <span class="footer-tag">grand-cherokee-4xe</span>
+      <span class="footer-tag">grand-cherokee-l</span>
+      <span class="footer-tag">hatchback</span>
+      <span class="footer-tag">honda</span>
+      <span class="footer-tag">hybrid</span>
+      <span class="footer-tag">hyundai</span>
+      <span class="footer-tag">ice</span>
+      <span class="footer-tag">impala</span>
+      <span class="footer-tag">impala-limited</span>
+      <span class="footer-tag">jeep</span>
+      <span class="footer-tag">kia</span>
+      <span class="footer-tag">laramie</span>
+      <span class="footer-tag">lariat</span>
+      <span class="footer-tag">legacy</span>
+      <span class="footer-tag">limited</span>
+      <span class="footer-tag">lincoln</span>
+      <span class="footer-tag">lt</span>
+      <span class="footer-tag">ltz</span>
+      <span class="footer-tag">lucerne</span>
+      <span class="footer-tag">malibu</span>
+      <span class="footer-tag">maverick</span>
+      <span class="footer-tag">maxima</span>
+      <span class="footer-tag">mazda</span>
+      <span class="footer-tag">mini-van</span>
+      <span class="footer-tag">mitsubishi</span>
+      <span class="footer-tag">mkc</span>
+      <span class="footer-tag">mkx</span>
+      <span class="footer-tag">mustang</span>
+      <span class="footer-tag">nautilus</span>
+      <span class="footer-tag">nissan</span>
+      <span class="footer-tag">outback</span>
+      <span class="footer-tag">outlander-sport</span>
+      <span class="footer-tag">pacifica</span>
+      <span class="footer-tag">palisade</span>
+      <span class="footer-tag">passat</span>
+      <span class="footer-tag">passenger-van</span>
+      <span class="footer-tag">pickup</span>
+      <span class="footer-tag">pilot</span>
+      <span class="footer-tag">platinum</span>
+      <span class="footer-tag">preferred</span>
+      <span class="footer-tag">premier</span>
+      <span class="footer-tag">quad-cab</span>
+      <span class="footer-tag">ram</span>
+      <span class="footer-tag">ram-2500</span>
+      <span class="footer-tag">ranger</span>
+      <span class="footer-tag">rav4</span>
+      <span class="footer-tag">rav4-hybrid</span>
+      <span class="footer-tag">renegade</span>
+      <span class="footer-tag">reserve</span>
+      <span class="footer-tag">rogue</span>
+      <span class="footer-tag">savana-cargo</span>
+      <span class="footer-tag">sedan</span>
+      <span class="footer-tag">sel</span>
+      <span class="footer-tag">sienna</span>
+      <span class="footer-tag">sierra-1500</span>
+      <span class="footer-tag">sierra-2500hd</span>
+      <span class="footer-tag">silverado-1500</span>
+      <span class="footer-tag">silverado-2500hd</span>
+      <span class="footer-tag">silverado-3500hd</span>
+      <span class="footer-tag">slt</span>
+      <span class="footer-tag">sorento</span>
+      <span class="footer-tag">soul</span>
+      <span class="footer-tag">sport-utility</span>
+      <span class="footer-tag">standard-cab</span>
+      <span class="footer-tag">subaru</span>
+      <span class="footer-tag">suburban</span>
+      <span class="footer-tag">super-duty-f-350-srw</span>
+      <span class="footer-tag">supercrew</span>
+      <span class="footer-tag">suv</span>
+      <span class="footer-tag">sv</span>
+      <span class="footer-tag">tacoma</span>
+      <span class="footer-tag">tahoe</span>
+      <span class="footer-tag">taurus</span>
+      <span class="footer-tag">telluride</span>
+      <span class="footer-tag">terrain</span>
+      <span class="footer-tag">titanium</span>
+      <span class="footer-tag">town-country</span>
+      <span class="footer-tag">toyota</span>
+      <span class="footer-tag">trailblazer</span>
+      <span class="footer-tag">traverse</span>
+      <span class="footer-tag">tundra</span>
+      <span class="footer-tag">utility</span>
+      <span class="footer-tag">volkswagen</span>
+      <span class="footer-tag">wrangler-4xe</span>
+      <span class="footer-tag">wrangler-unlimited</span>
+      <span class="footer-tag">x5</span>
+      <span class="footer-tag">xl</span>
+      <span class="footer-tag">xlt</span>
+      <span class="footer-tag">xt5</span>
+      <span class="footer-tag">xt6</span>
+      <span class="footer-tag">yukon</span>
+      <span class="footer-tag">yukon-xl</span>
+    </div>
+    <h3>CPO Filters — 17 pages &middot; /inventory/cpo/…</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">bronco-sport</span>
+      <span class="footer-tag">chevrolet</span>
+      <span class="footer-tag">commercial</span>
+      <span class="footer-tag">crew-cab</span>
+      <span class="footer-tag">edge</span>
+      <span class="footer-tag">escape</span>
+      <span class="footer-tag">explorer</span>
+      <span class="footer-tag">f-150</span>
+      <span class="footer-tag">ford</span>
+      <span class="footer-tag">hybrid</span>
+      <span class="footer-tag">ice</span>
+      <span class="footer-tag">pickup</span>
+      <span class="footer-tag">ranger</span>
+      <span class="footer-tag">sport-utility</span>
+      <span class="footer-tag">supercrew</span>
+      <span class="footer-tag">suv</span>
+      <span class="footer-tag">tahoe</span>
+    </div>
+  </div>
+
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) — 345 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs — 144 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Ford (81)</span>
+      <span class="footer-tag">GMC (35)</span>
+      <span class="footer-tag">Buick (26)</span>
+      <span class="footer-tag">Lincoln (2)</span>
+    </div>
+    <h3>Used Vehicle VDPs — 193 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Ford (54)</span>
+      <span class="footer-tag">GMC (36)</span>
+      <span class="footer-tag">Chevrolet (29)</span>
+      <span class="footer-tag">Jeep (13)</span>
+      <span class="footer-tag">Lincoln (12)</span>
+      <span class="footer-tag">Buick (10)</span>
+      <span class="footer-tag">Ram (9)</span>
+      <span class="footer-tag">Toyota (6)</span>
+      <span class="footer-tag">Nissan (5)</span>
+      <span class="footer-tag">Honda (4)</span>
+      <span class="footer-tag">Dodge (3)</span>
+      <span class="footer-tag">Cadillac (3)</span>
+      <span class="footer-tag">Mitsubishi (2)</span>
+      <span class="footer-tag">Kia (2)</span>
+      <span class="footer-tag">Chrysler (2)</span>
+      <span class="footer-tag">Volkswagen (1)</span>
+      <span class="footer-tag">Mazda (1)</span>
+      <span class="footer-tag">Hyundai (1)</span>
+    </div>
+    <h3>Certified Pre-Owned VDPs — 8 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Ford (7)</span>
+      <span class="footer-tag">Chevrolet (1)</span>
+    </div>
+  </div>
+
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Utility &amp; AI Discovery Pages — 6 URLs</span>
+  </div>
+  <div class="footer-section">
+    <h3>Utility / Legal / AI</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/privacy-policy</span>
+      <span class="footer-tag">/rules</span>
+      <span class="footer-tag">/links</span>
+      <span class="footer-tag">/dtw-thank-you</span>
+      <span class="footer-tag">/ai-discovery</span>
+      <span class="footer-tag">/kruse-motors-llms-content-overview</span>
+    </div>
+  </div>
+
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Dealership NAP</span>
+  </div>
+  <div class="footer-section">
+    <h3>Kruse Motors</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">1651-61 East College Drive, Marshall, MN 56258</span>
+      <span class="footer-tag">Sales (507) 205-4475</span>
+      <span class="footer-tag">GM Service (507) 401-2907</span>
+      <span class="footer-tag">Ford Service (507) 537-0313</span>
+    </div>
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</div><!-- /kruse-sitemap -->
+</html>

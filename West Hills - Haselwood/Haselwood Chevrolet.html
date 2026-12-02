@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haselwood Chevrolet — Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Brand typefaces: LouisGlobal (body/UI), DDC Heading Font Face (display). Sitemap UI keeps Inter + JetBrains Mono. -->
+<style>
+:root {
+  --brand-primary: #000000; /* Chevrolet OEM black (brand guideline: gold + black + white; #0077D9 blue is the DDC UI color, not brand) */
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #F2BC18; /* Chevrolet gold, --color-accent-200 */
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header .sitemap-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="sitemap-header">
+  <div class="sitemap-title">Haselwood Chevrolet</div>
+  <p>Visual Sitemap &middot; haselwood.com &middot; Dealer.com (DDC) &middot; Generated 2026-10-31</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>626</strong> total URLs</div>
+  <div class="stat"><strong>150</strong> structural pages</div>
+  <div class="stat"><strong>98</strong> blog posts</div>
+  <div class="stat"><strong>104</strong> new VDPs</div>
+  <div class="stat"><strong>239</strong> used VDPs</div>
+  <div class="stat"><strong>35</strong> CarBravo VDPs</div>
+  <div class="stat"><strong>3</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+        <div class="node-id">1.1</div>
+        <div class="node-name">New Inventory</div>
+        <div class="node-path">/new-inventory/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">Featured New</div>
+          <div class="node-path">/featured-vehicles/new.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">Commercial Vehicles</div>
+          <div class="node-path">/commercial-vehicles.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name">Chevy Electric</div>
+          <div class="node-path">/chevy-electric.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name">EV Test Drive</div>
+          <div class="node-path">/chevy-ev-test-drive.htm</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>104</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/new/Chevrolet/{year}-Chevrolet-{model}-{hash}.htm</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+        <div class="node-id">1.2</div>
+        <div class="node-name">Chevrolet Models</div>
+        <div class="node-path">/new-chevrolet-models-bremerton.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">2026 Model Pages</div>
+          <div class="node-path">/2026-chevrolet-{model}-bremerton-wa.htm</div>
+          <span class="node-badge">9 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">2025 Model Pages</div>
+          <div class="node-path">/2025-chevrolet-{model}-bremerton-wa.htm</div>
+          <span class="node-badge">19 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">2024 Model Pages</div>
+          <div class="node-path">/2024-chevrolet-{model}-bremerton-wa.htm</div>
+          <span class="node-badge">19 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">2023 Model Pages</div>
+          <div class="node-path">/2023-chevrolet-{model}-bremerton-wa.htm</div>
+          <span class="node-badge">10 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">Comparisons</div>
+          <div class="node-path">/{model}-vs-{competitor}.htm</div>
+          <span class="node-badge">6 pages</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+        <div class="node-id">1.3</div>
+        <div class="node-name">Pre-Owned</div>
+        <div class="node-path">/used-inventory/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">Featured Pre-Owned</div>
+          <div class="node-path">/featured-vehicles/pre-owned.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">Used Chevrolet Models</div>
+          <div class="node-path">/used-chevrolet-models-bremerton.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">Used Model Landing Pages</div>
+          <div class="node-path">/used-chevrolet-{model}-for-sale-{city}-wa.htm</div>
+          <span class="node-badge">20 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.4')">
+          <div class="node-id">1.3.4</div>
+          <div class="node-name">CARFAX One-Owner</div>
+          <div class="node-path">/used-inventory/carfax-one-owner-vehicles.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.5')">
+          <div class="node-id">1.3.5</div>
+          <div class="node-name">Bargain Inventory</div>
+          <div class="node-path">/bargain-inventory/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.6')">
+          <div class="node-id">1.3.6</div>
+          <div class="node-name">About CarBravo</div>
+          <div class="node-path">/about-carbravo.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.7')">
+          <div class="node-id">1.3.7</div>
+          <div class="node-name">Courtesy Vehicles</div>
+          <div class="node-path">/courtesy-vehicles.htm</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>239</strong> used VDPs &middot; <strong>35</strong> CarBravo VDPs<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/used|carbravo/{Make}/{year}-{Make}-{model}-{hash}.htm</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+        <div class="node-id">1.4</div>
+        <div class="node-name">Finance</div>
+        <div class="node-path">/financing/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">Finance Application</div>
+          <div class="node-path">/financing/application.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Payment Calculator</div>
+          <div class="node-path">/calculator/payment.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">Value Your Trade (KBB)</div>
+          <div class="node-path">/kbb-offer.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.4')">
+          <div class="node-id">1.4.4</div>
+          <div class="node-name">Vehicle Upgrade Program</div>
+          <div class="node-path">/vehicle-upgrade-program.htm</div>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+        <div class="node-id">1.5</div>
+        <div class="node-name">Service</div>
+        <div class="node-path">/chevrolet-service-center-bremerton-wa.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">Schedule Service</div>
+          <div class="node-path">/service/scheduler.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">Mobile Service Plus</div>
+          <div class="node-path">/mobile-service-plus.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">Mobile Service Scheduler</div>
+          <div class="node-path">/mobile-service-scheduler.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.4')">
+          <div class="node-id">1.5.4</div>
+          <div class="node-name">Local Service Pages</div>
+          <div class="node-path">/chevrolet-{service}-{city}-wa.htm</div>
+          <span class="node-badge">8 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.5')">
+          <div class="node-id">1.5.5</div>
+          <div class="node-name">Certified Service: Battery</div>
+          <div class="node-path">/certified-service-battery.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.6')">
+          <div class="node-id">1.5.6</div>
+          <div class="node-name">Certified Service: Brakes</div>
+          <div class="node-path">/certified-service-brakes.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.7')">
+          <div class="node-id">1.5.7</div>
+          <div class="node-name">Certified Service: Oil Change</div>
+          <div class="node-path">/certified-service-oil-change.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.8')">
+          <div class="node-id">1.5.8</div>
+          <div class="node-name">New Tires</div>
+          <div class="node-path">/new-tires.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.9')">
+          <div class="node-id">1.5.9</div>
+          <div class="node-name">Tire Finder</div>
+          <div class="node-path">/tire-finder.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.10')">
+          <div class="node-id">1.5.10</div>
+          <div class="node-name">Collision &amp; Body Shop</div>
+          <div class="node-path">/collision-body-shop-crn.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.11')">
+          <div class="node-id">1.5.11</div>
+          <div class="node-name">New Owners Clinic</div>
+          <div class="node-path">/new-owners-clinic.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.12')">
+          <div class="node-id">1.5.12</div>
+          <div class="node-name">Service &amp; Parts Buy Now Pay Later</div>
+          <div class="node-path">/service-parts-buy-now-pay-later.htm</div>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+        <div class="node-id">1.6</div>
+        <div class="node-name">Parts &amp; Accessories</div>
+        <div class="node-path">/parts/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">Parts Order Form</div>
+          <div class="node-path">/PartsOrderForm.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">GM Parts Redirect</div>
+          <div class="node-path">/gmparts-redirect.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Auto Parts Warranty</div>
+          <div class="node-path">/auto-parts-warranty.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">Chevrolet Accessories</div>
+          <div class="node-path">/gm-accessories/chevrolet.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.5')">
+          <div class="node-id">1.6.5</div>
+          <div class="node-name">GMC Accessories</div>
+          <div class="node-path">/gm-accessories/gmc.htm</div>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+        <div class="node-id">1.7</div>
+        <div class="node-name">Ownership &amp; Protection</div>
+        <div class="node-path">(no hub URL)</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">Lifetime Warranty</div>
+          <div class="node-path">/lifetimewarranty.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Extended Warranty</div>
+          <div class="node-path">/extended-warranty.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Chevrolet Protection</div>
+          <div class="node-path">/protection-chevrolet.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Buick Protection</div>
+          <div class="node-path">/protection-buick.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">OnStar Chevrolet</div>
+          <div class="node-path">/onstar-chevrolet.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">OnStar Buick</div>
+          <div class="node-path">/onstar-buick.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">My GM Rewards</div>
+          <div class="node-path">/my-rewards-gm.htm</div>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+        <div class="node-id">1.8</div>
+        <div class="node-name">Specials</div>
+        <div class="node-path">/ChevroletSpecialOffers.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">New Vehicle Specials</div>
+          <div class="node-path">/promotions/new/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">Chevrolet Incentives</div>
+          <div class="node-path">/incentives/Chevrolet/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">Global Incentives</div>
+          <div class="node-path">/global-incentives/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.4')">
+          <div class="node-id">1.8.4</div>
+          <div class="node-name">Service &amp; Parts Specials</div>
+          <div class="node-path">/ServiceAndPartsSpecials.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.5')">
+          <div class="node-id">1.8.5</div>
+          <div class="node-name">Military Appreciation</div>
+          <div class="node-path">/military-appreciation.htm</div>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.9')" title="Click to annotate">
+        <div class="node-id">1.9</div>
+        <div class="node-name">Dealership</div>
+        <div class="node-path">/dealership/about.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.9.1')">
+          <div class="node-id">1.9.1</div>
+          <div class="node-name">Our Staff</div>
+          <div class="node-path">/dealership/staff.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.2')">
+          <div class="node-id">1.9.2</div>
+          <div class="node-name">Directions</div>
+          <div class="node-path">/dealership/directions.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.3')">
+          <div class="node-id">1.9.3</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contact.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.4')">
+          <div class="node-id">1.9.4</div>
+          <div class="node-name">Why Buy (Bremerton)</div>
+          <div class="node-path">/why-buy-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.5')">
+          <div class="node-id">1.9.5</div>
+          <div class="node-name">West Hills Auto Plex</div>
+          <div class="node-path">/west-hills-auto-plex-smart-shoppers-buy.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.6')">
+          <div class="node-id">1.9.6</div>
+          <div class="node-name">Awards &amp; Community</div>
+          <div class="node-path">/awards-and-community.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.7')">
+          <div class="node-id">1.9.7</div>
+          <div class="node-name">Technician Careers</div>
+          <div class="node-path">/technician-careers.htm</div>
+        </div>
+      </div>
+    </div>
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.10')" title="Click to annotate">
+        <div class="node-id">1.10</div>
+        <div class="node-name">Blog</div>
+        <div class="node-path">/blog/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.10.1')">
+          <div class="node-id">1.10.1</div>
+          <div class="node-name">2026 Posts</div>
+          <div class="node-path">/blog/2026/{month}/{day}/{slug}.htm</div>
+          <span class="node-badge">20 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.2')">
+          <div class="node-id">1.10.2</div>
+          <div class="node-name">2025 Posts</div>
+          <div class="node-path">/blog/2025/{month}/{day}/{slug}.htm</div>
+          <span class="node-badge">30 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.3')">
+          <div class="node-id">1.10.3</div>
+          <div class="node-name">2024 Posts</div>
+          <div class="node-path">/blog/2024/{month}/{day}/{slug}.htm</div>
+          <span class="node-badge">38 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.4')">
+          <div class="node-id">1.10.4</div>
+          <div class="node-name">2023 Posts</div>
+          <div class="node-path">/blog/2023/{month}/{day}/{slug}.htm</div>
+          <span class="node-badge">10 posts</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <!-- ── GROUPED PAGE INDEX ── -->
+  <div class="section-label-wrap">
+    <span class="section-label">Grouped Pages — Full URL Index</span>
+  </div>
+  <div class="footer-section">
+    <h3>2026 Model Pages — 9 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2026-chevrolet-corvette-stingray.htm</span>
+      <span class="footer-tag">/2026-chevrolet-equinox-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-chevrolet-silverado-1500-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-chevrolet-silverado-ev-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-chevrolet-tahoe.htm</span>
+      <span class="footer-tag">/2026-chevrolet-trailblazer-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-chevrolet-traverse-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-chevrolet-trax-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-chevrolet-trax-in-bremerton-wa.htm</span>
+    </div>
+    <h3>2025 Model Pages — 19 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2025-chevrolet-blazer-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-blazer-ev-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-colorado-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-corvette-e-ray-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-corvette-stingray-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-corvette-zo6-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-equinox-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-equinox-ev-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-malibu-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-1500-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-1500-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-2500hd-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-3500hd-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-ev-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-suburban-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-tahoe-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-trailblazer-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-traverse-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-chevrolet-trax-bremerton-wa.htm</span>
+    </div>
+    <h3>2024 Model Pages — 19 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2024-chevrolet-blazer-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-blazer-ev-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-camaro-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-colorado-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-corvette-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-corvette-e-ray-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-corvette-stingray-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-corvette-zo6-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-equinox-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-equinox-ev-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-malibu-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-silverado-1500-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-silverado-2500hd-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-silverado-3500hd-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-suburban-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-tahoe-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-trailblazer-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-traverse-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-chevrolet-trax-bremerton-wa.htm</span>
+    </div>
+    <h3>2023 Model Pages — 10 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-chevrolet-blazer-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-bolt-euv-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-bolt-ev-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-colorado-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-malibu-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-silverado-1500-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-silverado-2500hd-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-suburban-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-tahoe-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-chevrolet-traverse-bremerton-wa.htm</span>
+    </div>
+    <h3>Comparison Pages — 6 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2026-chevrolet-silverado-1500-vs-2026-toyota-tundra.htm</span>
+      <span class="footer-tag">/silverado-1500-vs-ford-f-150.htm</span>
+      <span class="footer-tag">/silverado-1500-vs-ram-1500.htm</span>
+      <span class="footer-tag">/silverado-1500-vs-toyota-tundra.htm</span>
+      <span class="footer-tag">/silverado-ev-vs-rivian-r1t.htm</span>
+      <span class="footer-tag">/silverado-ev-vs-tesla-cybertruck.htm</span>
+    </div>
+    <h3>Used Model Landing Pages — 20 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-chevrolet-blazer-ev-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-blazer-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-bolt-ev-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-corvette-e-ray-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-corvette-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-corvette-stingray-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-corvette-zo6-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-equinox-ev-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-equinox-ev-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-equinox-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-equinox-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-silverado-1500-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-silverado-1500-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-silverado-2500hd-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-silverado-3500hd-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-silverado-ev-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-suburban-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-tahoe-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-trax-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-chevrolet-trax-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Local Service Pages — 8 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/chevrolet-battery-service-bremerton-wa.htm</span>
+      <span class="footer-tag">/chevrolet-battery-service-port-orchard-wa.htm</span>
+      <span class="footer-tag">/chevrolet-brake-service-bremerton-wa.htm</span>
+      <span class="footer-tag">/chevrolet-brake-service-port-orchard-wa.htm</span>
+      <span class="footer-tag">/chevrolet-oil-change-port-orchard-wa.htm</span>
+      <span class="footer-tag">/chevrolet-oil-change-tacoma-wa.htm</span>
+      <span class="footer-tag">/chevrolet-tire-service-bremerton-wa.htm</span>
+      <span class="footer-tag">/chevrolet-tire-service-port-orchard-wa.htm</span>
+    </div>
+  </div>
+
+  <!-- ── BLOG ARCHIVE ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Blog Archive — 98 Posts</span>
+  </div>
+  <div class="footer-section">
+    <h3>2026 — 20 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2026/april/16/2026-chevrolet-blazer-ev-interior-features.htm</span>
+      <span class="footer-tag">/blog/2026/april/16/the-powerful-2026-chevrolet-silverado-1500.htm</span>
+      <span class="footer-tag">/blog/2026/august/26/2027-chevrolet-colorado-exterior-features.htm</span>
+      <span class="footer-tag">/blog/2026/august/26/2027-chevrolet-suburban-interior-features.htm</span>
+      <span class="footer-tag">/blog/2026/february/24/2026-chevrolet-trax-technology-features.htm</span>
+      <span class="footer-tag">/blog/2026/february/24/utility-features-of-the-2026-chevrolet-silverado-2500hd.htm</span>
+      <span class="footer-tag">/blog/2026/january/15/experience-unparalleled-protection-in-the-2026-chevrolet-equinox.htm</span>
+      <span class="footer-tag">/blog/2026/january/15/the-bold-and-eye-catching-exterior-of-the-2026-chevrolet-suburban.htm</span>
+      <span class="footer-tag">/blog/2026/july/28/2027-chevrolet-bolt-advanced-protection-for-every-drive.htm</span>
+      <span class="footer-tag">/blog/2026/july/28/adventure-awaits-where-will-your-2027-chevrolet-equinox-take-you.htm</span>
+      <span class="footer-tag">/blog/2026/june/17/2026-chevrolet-tahoe-bold-design-meets-commanding-presence.htm</span>
+      <span class="footer-tag">/blog/2026/june/17/2026-chevrolet-trailblazer-protection-you-can-count-on.htm</span>
+      <span class="footer-tag">/blog/2026/march/12/2026-chevrolet-colorado-interior-features.htm</span>
+      <span class="footer-tag">/blog/2026/march/13/comprehensive-safety-technology-in-the-2026-chevrolet-traverse.htm</span>
+      <span class="footer-tag">/blog/2026/may/20/2026-chevrolet-corvette-exterior-features.htm</span>
+      <span class="footer-tag">/blog/2026/may/20/2026-chevrolet-silverado-3500hd-capability-features.htm</span>
+      <span class="footer-tag">/blog/2026/october/12/captivating-design-of-the-2027-chevrolet-blazer-ev.htm</span>
+      <span class="footer-tag">/blog/2026/october/12/discover-the-2027-chevrolet-silverado-1500-interior-features.htm</span>
+      <span class="footer-tag">/blog/2026/september/21/get-to-know-the-tech-inside-the-2026-chevrolet-equinox-ev.htm</span>
+      <span class="footer-tag">/blog/2026/september/21/work-ready-utility-features-in-the-2026-chevrolet-express-2500-cargo-van.htm</span>
+    </div>
+    <h3>2025 — 30 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2025/april/10/new-2025-chevrolet-malibu-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/april/21/2025-gmc-sierra-ev-preview-electric-truck-available-in-bremerton.htm</span>
+      <span class="footer-tag">/blog/2025/april/21/get-charged-up-over-the-2025-gmc-hummer-ev-pickups-electrifying-performance.htm</span>
+      <span class="footer-tag">/blog/2025/august/12/enhance-your-gmc-with-genuine-accessories.htm</span>
+      <span class="footer-tag">/blog/2025/august/12/experience-the-advanced-technology-in-the-2025-gmc-hummer-ev-suv.htm</span>
+      <span class="footer-tag">/blog/2025/august/6/new-2025-chevrolet-traverse-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/december/12/efficient-performance-in-the-2026-chevrolet-trailblazer.htm</span>
+      <span class="footer-tag">/blog/2025/december/12/the-rugged-design-of-the-2026-chevrolet-tahoe.htm</span>
+      <span class="footer-tag">/blog/2025/february/5/experience-a-tranquil-drive-in-the-2025-buick-envista-with-quiettuning-technology.htm</span>
+      <span class="footer-tag">/blog/2025/february/6/new-2025-chevrolet-silverado-2500hd-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/january/10/visit-our-service-center-at-haselwood-chevrolet-buick-gmc.htm</span>
+      <span class="footer-tag">/blog/2025/january/2/2025-chevy-equinox-for-sale-in-bremerton-wa.htm</span>
+      <span class="footer-tag">/blog/2025/january/24/new-chevy-silverado-1500-pickups-for-sale-in-bremerton-wa.htm</span>
+      <span class="footer-tag">/blog/2025/january/6/discover-the-bold-refined-exterior-of-the-2025-gmc-acadia.htm</span>
+      <span class="footer-tag">/blog/2025/january/7/a-buyers-guide-for-the-2025-chevrolet-trax.htm</span>
+      <span class="footer-tag">/blog/2025/july/16/experience-the-future-of-pickup-trucks-with-the-2026-chevrolet-silverado-1500.htm</span>
+      <span class="footer-tag">/blog/2025/july/18/the-2025-gmc-sierra-2500-hd-elevating-your-driving-experience-with-a-refined-interior.htm</span>
+      <span class="footer-tag">/blog/2025/july/8/new-2025-chevrolet-colorado-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/june/13/the-2025-gmc-yukon-xl-delivers-impressive-capability-for-bremerton-wa.htm</span>
+      <span class="footer-tag">/blog/2025/june/5/get-ready-for-summer-with-our-road-trip-prep-services.htm</span>
+      <span class="footer-tag">/blog/2025/june/9/835189.htm</span>
+      <span class="footer-tag">/blog/2025/march/13/2025-chevrolet-corvette-head-turning-exterior-features.htm</span>
+      <span class="footer-tag">/blog/2025/march/4/explore-flexible-financing-options-at-haselwood-chevrolet-buick-gmc.htm</span>
+      <span class="footer-tag">/blog/2025/march/6/new-2025-chevrolet-silverado-3500hd-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/may/14/is-your-driving-style-damaging-your-car.htm</span>
+      <span class="footer-tag">/blog/2025/may/16/2025-chevrolet-blazer-striking-style-and-capability.htm</span>
+      <span class="footer-tag">/blog/2025/may/9/new-2026-chevrolet-equinox-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/november/13/experience-the-ultimate-utility-in-the-2026-gmc-terrain-denali.htm</span>
+      <span class="footer-tag">/blog/2025/november/15/advanced-technology-inside-the-2026-chevrolet-corvette.htm</span>
+      <span class="footer-tag">/blog/2025/september/5/new-2026-chevrolet-silverado-1500-bremerton-wa-overview.htm</span>
+    </div>
+    <h3>2024 — 38 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2024/april/23/performance-features-that-enhacne-the-2024-chevrolet-camaro.htm</span>
+      <span class="footer-tag">/blog/2024/april/25/what-you-need-to-know-about-the-2025-chevrolet-equinox.htm</span>
+      <span class="footer-tag">/blog/2024/april/26/lets-explore-the-2024-buick-envisions-interior-features.htm</span>
+      <span class="footer-tag">/blog/2024/april/4/up-close-and-personal-with-the-2024-gmc-acadia.htm</span>
+      <span class="footer-tag">/blog/2024/august/11/heres-why-were-excited-about-the-2025-buick-encore-gx.htm</span>
+      <span class="footer-tag">/blog/2024/august/28/discover-what-the-2024-chevrolet-traverse-has-to-offer.htm</span>
+      <span class="footer-tag">/blog/2024/august/29/2024-chevrolet-equinox-ev-utility-features-overview.htm</span>
+      <span class="footer-tag">/blog/2024/august/29/discover-the-cutting-edge-technology-in-the-2025-buick-envision.htm</span>
+      <span class="footer-tag">/blog/2024/december/12/experience-the-exhilarating-performance-of-the-2024-buick-enclave.htm</span>
+      <span class="footer-tag">/blog/2024/december/4/elevate-your-driving-experience-with-the-2025-gmc-sierra-1500.htm</span>
+      <span class="footer-tag">/blog/2024/december/6/new-2025-chevrolet-equinox-ev-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/february/12/new-2023-gmc-acadia-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/february/22/what-the-2024-chevrolet-silverado-ev-has-to-offer.htm</span>
+      <span class="footer-tag">/blog/2024/february/29/utility-functions-of-the-2024-gmc-sierra-3500-hd.htm</span>
+      <span class="footer-tag">/blog/2024/january/11/new-2024-chevrolet-equinox-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/january/29/2024-gmc-terrain-denali-exterior-features.htm</span>
+      <span class="footer-tag">/blog/2024/january/3/three-things-to-know-about-the-new-2024-chevy-blazer-ev-available-now.htm</span>
+      <span class="footer-tag">/blog/2024/january/31/the-2024-buick-encore-gx-safety-at-your-fingertips.htm</span>
+      <span class="footer-tag">/blog/2024/january/8/fix-that-fuel-injector-new-fix-for-2023-chevy-colorado-fuel-injector.htm</span>
+      <span class="footer-tag">/blog/2024/july/16/make-your-ride-smooth-efficient-and-fun.htm</span>
+      <span class="footer-tag">/blog/2024/july/25/amazing-safety-features-the-2024-gmc-hummer-ev-suv.htm</span>
+      <span class="footer-tag">/blog/2024/july/9/say-hello-to-the-2024-gmc-terrain.htm</span>
+      <span class="footer-tag">/blog/2024/june/21/2024-chevrolet-colorado-capability-features.htm</span>
+      <span class="footer-tag">/blog/2024/june/21/is-the-tech-forward-2024-buick-envista-right-for-you.htm</span>
+      <span class="footer-tag">/blog/2024/june/24/new-2024-chevrolet-traverse-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/june/5/a-buyer-s-guide-for-the-2024-buick-enclave.htm</span>
+      <span class="footer-tag">/blog/2024/june/5/seabeck-loop-meets-the-silverado-1500-bremerton-wa.htm</span>
+      <span class="footer-tag">/blog/2024/march/20/explore-the-2024-gmc-lineup-in-bremerton.htm</span>
+      <span class="footer-tag">/blog/2024/march/27/2024-chevrolet-gas-powered-suv-lineup-for-the-models.htm</span>
+      <span class="footer-tag">/blog/2024/may/28/stand-out-in-bremerton-in-the-2024-buick-enclave.htm</span>
+      <span class="footer-tag">/blog/2024/may/30/the-2024-chevrolet-blazer-delivers-many-capability-benefits.htm</span>
+      <span class="footer-tag">/blog/2024/november/12/2024-buick-envista-interior-features.htm</span>
+      <span class="footer-tag">/blog/2024/november/9/new-2025-chevrolet-silverado-1500-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/october/16/new-2024-chevrolet-equinox-ev-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/october/23/discover-the-unrivaled-capability-of-the-2025-gmc-yukon.htm</span>
+      <span class="footer-tag">/blog/2024/october/29/cruz-by-the-bay-car-show-chevy-corvette-port-orchard-wa.htm</span>
+      <span class="footer-tag">/blog/2024/october/3/discover-the-impressive-capability-of-the-2025-gmc-acadia.htm</span>
+      <span class="footer-tag">/blog/2024/october/8/discover-the-impressive-capability-of-the-2025-gmc-canyon.htm</span>
+    </div>
+    <h3>2023 — 10 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2023/august/31/the-comfortability-of-the-2023-buick-enclave.htm</span>
+      <span class="footer-tag">/blog/2023/december/24/new-2024-gmc-sierra-1500-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/november/11/new-2024-buick-encore-gx-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/november/15/2024-gmc-yukon-capability-features.htm</span>
+      <span class="footer-tag">/blog/2023/november/29/2024-chevrolet-trax-technology-features.htm</span>
+      <span class="footer-tag">/blog/2023/november/30/the-gmc-sierra-2500-hd-showcases-amazing-performance.htm</span>
+      <span class="footer-tag">/blog/2023/november/30/why-choose-the-2024-buick-envista-as-your-next-suv.htm</span>
+      <span class="footer-tag">/blog/2023/october/23/new-2024-chevrolet-silverado-1500-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/september/28/tech-features-of-the-2023-chevrolet-malibu.htm</span>
+      <span class="footer-tag">/blog/2023/september/30/2023-chevrolet-blazer-capability-features.htm</span>
+    </div>
+  </div>
+
+  <!-- ── VDP SUMMARY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) — 378 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs — 104 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Chevrolet Bolt (15)</span>
+      <span class="footer-tag">Chevrolet Colorado (13)</span>
+      <span class="footer-tag">Chevrolet Silverado 1500 (12)</span>
+      <span class="footer-tag">Chevrolet Trax (12)</span>
+      <span class="footer-tag">Chevrolet Silverado 2500 HD (11)</span>
+      <span class="footer-tag">Chevrolet Silverado 3500 HD (8)</span>
+      <span class="footer-tag">Chevrolet Traverse (8)</span>
+      <span class="footer-tag">Chevrolet Equinox (6)</span>
+      <span class="footer-tag">Chevrolet Trailblazer (6)</span>
+      <span class="footer-tag">Chevrolet Suburban (5)</span>
+      <span class="footer-tag">Chevrolet Express Cargo (2)</span>
+      <span class="footer-tag">Chevrolet Tahoe (2)</span>
+      <span class="footer-tag">Chevrolet Blazer (1)</span>
+      <span class="footer-tag">Chevrolet Blazer EV (1)</span>
+      <span class="footer-tag">Chevrolet Corvette Grand Sport (1)</span>
+      <span class="footer-tag">Chevrolet Equinox EV (1)</span>
+    </div>
+    <h3>Used Vehicle VDPs — 239 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Ford (41)</span>
+      <span class="footer-tag">Toyota (34)</span>
+      <span class="footer-tag">Honda (25)</span>
+      <span class="footer-tag">Kia (18)</span>
+      <span class="footer-tag">Jeep (14)</span>
+      <span class="footer-tag">Subaru (12)</span>
+      <span class="footer-tag">Chevrolet (11)</span>
+      <span class="footer-tag">Ram (10)</span>
+      <span class="footer-tag">Volkswagen (10)</span>
+      <span class="footer-tag">Dodge (7)</span>
+      <span class="footer-tag">Hyundai (7)</span>
+      <span class="footer-tag">Mazda (7)</span>
+      <span class="footer-tag">Nissan (7)</span>
+      <span class="footer-tag">BMW (6)</span>
+      <span class="footer-tag">GMC (6)</span>
+      <span class="footer-tag">Lexus (5)</span>
+      <span class="footer-tag">Acura (2)</span>
+      <span class="footer-tag">CADILLAC (2)</span>
+      <span class="footer-tag">Chrysler (2)</span>
+      <span class="footer-tag">Porsche (2)</span>
+      <span class="footer-tag">Volvo (2)</span>
+      <span class="footer-tag">Genesis (1)</span>
+      <span class="footer-tag">INFINITI (1)</span>
+      <span class="footer-tag">Land Rover (1)</span>
+      <span class="footer-tag">Lincoln (1)</span>
+      <span class="footer-tag">Lucid (1)</span>
+      <span class="footer-tag">Mercedes Benz (1)</span>
+      <span class="footer-tag">MINI (1)</span>
+      <span class="footer-tag">Mitsubishi (1)</span>
+      <span class="footer-tag">Tesla (1)</span>
+    </div>
+    <h3>CarBravo VDPs — 35 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Chevrolet (12)</span>
+      <span class="footer-tag">GMC (10)</span>
+      <span class="footer-tag">Buick (3)</span>
+      <span class="footer-tag">Jeep (2)</span>
+      <span class="footer-tag">Nissan (2)</span>
+      <span class="footer-tag">Dodge (1)</span>
+      <span class="footer-tag">Ford (1)</span>
+      <span class="footer-tag">Hyundai (1)</span>
+      <span class="footer-tag">Jaguar (1)</span>
+      <span class="footer-tag">Toyota (1)</span>
+      <span class="footer-tag">Volkswagen (1)</span>
+    </div>
+  </div>
+
+  <!-- ── DEALERSHIP NAP ── -->
+  <div class="footer-section">
+    <h3>Haselwood Chevrolet</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">501 West Hills Blvd, Bremerton, WA 98312</span>
+      <span class="footer-tag">Main (360) 479-4910</span>
+      <span class="footer-tag">Dealer.com (DDC)</span>
+    </div>
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

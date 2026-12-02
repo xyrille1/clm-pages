@@ -1,0 +1,853 @@
+<!-- ============================================================
+     SCHEMA 1: LocalBusiness / AutoDealer
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "AutoDealer",
+    "LocalBusiness",
+    "WebPage"
+  ],
+  "name": "Nick Mayer Chevrolet of Dickson",
+  "legalName": "Nick Mayer Chevrolet of Dickson",
+  "telephone": "+1-615-570-4106",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2211 Highway 46 South",
+    "addressLocality": "Dickson",
+    "addressRegion": "TN",
+    "postalCode": "37055",
+    "addressCountry": "US"
+  },
+  "hasMap": "https://maps.google.com/maps?q=2211%20Highway%2046%20South%2C%20Dickson%2C%20TN%2037055",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Dickson"
+    },
+    {
+      "@type": "City",
+      "name": "Burns"
+    },
+    {
+      "@type": "City",
+      "name": "White Bluff"
+    },
+    {
+      "@type": "City",
+      "name": "Charlotte"
+    },
+    {
+      "@type": "City",
+      "name": "Fairview"
+    },
+    {
+      "@type": "City",
+      "name": "Kingston Springs"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/NickMayerChevroletBuickGMCofDickson",
+    "https://www.youtube.com/channel/UCa4fDYxcaAd79hgqQQ_25Lg"
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 2: Organization
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Nick Mayer Chevrolet of Dickson",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "telephone": "+1-615-570-4106",
+    "areaServed": "TN"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2211 Highway 46 South",
+    "addressLocality": "Dickson",
+    "addressRegion": "TN",
+    "postalCode": "37055",
+    "addressCountry": "US"
+  }
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 3: Vehicle Listing - Car
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Car",
+  "name": "2027 Chevrolet Equinox",
+  "description": "The Equinox uses a 1.5L turbocharged four-cylinder engine producing 175 horsepower and 203 lb-ft of torque.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Chevrolet"
+  },
+  "model": "Equinox",
+  "modelDate": "2027",
+  "bodyType": "SUV",
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "Chevrolet"
+  },
+  "driveWheelConfiguration": [
+    "FWD",
+    "AWD"
+  ],
+  "vehicleEngine": [
+    {
+      "@type": "EngineSpecification",
+      "engineType": "Gas",
+      "name": "1.5L turbocharged four-cylinder",
+      "enginePower": {
+        "@type": "QuantitativeValue",
+        "value": "175",
+        "unitCode": "BHP"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 4: Product (Model-Line Level — No Unit-Level Facts)
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "New 2027 Chevrolet Equinox Models",
+  "description": "The 2027 Equinox offers a turbocharged engine, an eight-speed automatic transmission, available towing capability and a choice of LT, RS and ACTIV configurations.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Chevrolet"
+  },
+  "category": "New Vehicles"
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 8: FAQPage
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much horsepower does the 2027 Chevrolet Equinox produce?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 2027 Equinox produces 175 horsepower and 203 lb-ft of torque from its 1.5L turbocharged four-cylinder engine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the 2027 Chevrolet Equinox offer all-wheel drive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Front-wheel drive is standard, and all-wheel drive is available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much can the 2027 Equinox and CR-V tow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Equinox can tow up to 1,500 pounds when properly equipped. The CR-V is rated for up to 1,500 pounds with gas models and 1,000 pounds with hybrid models."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I find a 2027 Chevrolet Equinox in Dickson, TN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Visit Nick Mayer Chevrolet Buick GMC at 2211 Highway 46 South, Dickson, TN 37055, to explore available Equinox models and arrange a test drive."
+      }
+    }
+  ]
+}
+</script>
+
+
+
+<style>
+        /*
+          CRITICAL FIX: 
+          Many dealership CMS platforms wrap injected content in container divs 
+          that have max-widths (like .container) or side padding.
+          To ensure #nm-seo-page breaks out of those constraints and goes full-width,
+          we use viewport units (100vw) and negative margins. 
+          
+          Warning: if the CMS has 'overflow-x: hidden' on the body or a master wrapper, 
+          this will work perfectly. If not, it could cause horizontal scrolling. 
+          It's usually safe on modern platforms.
+        */
+        #nm-seo-page {
+            /* Applied Nick Mayer Chevrolet of Dickson Brand Guidelines */
+            --brand-primary: #262626; /* Primary (site main) */
+            --brand-secondary: #333333; /* Neutral dark */
+            --brand-accent: #006dc7; /* CTA blue */
+            --brand-accent-hover: #0e4180; /* CTA hover */
+            --text-main: #333333; /* Body text (neutral dark) */
+            --text-light: #777777; /* Neutral grey (4.48:1 on white, below AA body 4.5:1; owner decision pending) */
+            --bg-light: #eeeeee; /* Neutral lightest */
+            --white: #ffffff;
+            --border: #dddddd; /* Neutral light */
+            
+            /* Full Width Reset */
+            width: 100vw;
+            position: relative;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            
+            font-family: inherit;
+            color: var(--text-main);
+            line-height: 1.7;
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        #nm-seo-page blockquote {
+            margin: 24px 0;
+            padding: 32px;
+            background: var(--bg-light);
+            border-left: 6px solid var(--brand-primary);
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+            font-size: 18px;
+            color: var(--brand-primary);
+        }
+
+        #nm-seo-page *, #nm-seo-page *::before, #nm-seo-page *::after {
+            box-sizing: border-box;
+        }
+
+        /* The inner container constraints the actual content so it's readable */
+        #nm-seo-page .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        #nm-seo-page section {
+            padding: 64px 0;
+            border-bottom: 1px solid var(--border);
+            width: 100%; /* Ensure sections take full width */
+        }
+
+        #nm-seo-page section:last-child {
+            border-bottom: none;
+        }
+
+        #nm-seo-page .bg-light-section {
+            background-color: var(--bg-light);
+            border-bottom: none;
+            width: 100%; /* Ensure background spans full width */
+        }
+
+        #nm-seo-page .content-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            #nm-seo-page .content-grid.two-col {
+                grid-template-columns: repeat(2, 1fr);
+                align-items: stretch; /* Guaranteed equal height rows */
+            }
+        }
+
+        /* Forced font-weights based on brand guidelines policy */
+        #nm-seo-page .hero-title, 
+        #nm-seo-page h2, 
+        #nm-seo-page h3, 
+        #nm-seo-page h4, 
+        #nm-seo-page h5, 
+        #nm-seo-page h6 {
+            font-family: inherit;
+            font-weight: normal !important;
+        }
+
+        #nm-seo-page .hero-title {
+            font-size: clamp(36px, 5vw, 48px);
+            color: var(--white);
+            line-height: 1.2;
+            margin: 0;
+            text-align: center;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+        }
+
+       
+
+        #nm-seo-page h2 {
+            font-size: clamp(28px, 4vw, 35px);
+            color: var(--text-main);
+            margin: 0 0 24px 0;
+            line-height: 1.3;
+        }
+
+        #nm-seo-page h3 {
+            font-size: 22px;
+            color: var(--text-main);
+            margin-top: 0;
+            margin-bottom: 16px;
+        }
+
+        #nm-seo-page p {
+            margin: 0 0 16px 0;
+            font-size: 17px;
+            color: var(--text-light);
+            font-family: inherit;
+        }
+
+        #nm-seo-page .nm-img-fluid {
+            width: 100%;
+            height: auto; 
+            max-height: 460px; 
+            object-fit: cover; 
+            border-radius: 10px; /* Aligned to brand guidelines */
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: block;
+        }
+
+        #nm-seo-page .hero-title-section {
+            position: relative;
+            background-color: var(--brand-primary);
+            /* APPLIED FIX: Bumped mobile min-height to 600px and padding to 140px */
+            min-height: 600px;
+            padding: 140px 24px; 
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            width: 100%;
+        }
+        
+        #nm-seo-page .hero-title-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicles/2027/suvs/equinox/gallery/exterior/gallery-exterior-23.png?imwidth=1920') center center / cover no-repeat;
+            z-index: 0;
+        }
+
+        #nm-seo-page .hero-title-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            /* Gradient scrim adjusted from brand guidelines */
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)); 
+            z-index: 1;
+        }
+
+        @media (max-width: 991px) {
+            #nm-seo-page .hero-title-section::after {
+                background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4));
+            }
+        }
+
+        #nm-seo-page .hero-title-section .container {
+            position: relative;
+            z-index: 2;
+        }
+        
+        @media (min-width: 992px) {
+             #nm-seo-page .hero-title-section {
+                 /* APPLIED FIX: Bumped desktop min-height to 750px and padding to 200px */
+                 min-height: 750px;
+                 padding: 200px 24px;
+             }
+        }
+
+        #nm-seo-page .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+
+        /* Primary CTA Buttons */
+        #nm-seo-page .nm-btn {
+            display: inline-block;
+            font-family: inherit;
+            background-color: var(--brand-accent);
+            color: var(--white);
+            padding: 10px 30px;
+            font-size: 18px;
+            font-weight: normal !important;
+            text-transform: uppercase;
+            text-align: center;
+            text-decoration: none;
+            border: 2px solid var(--brand-accent);
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        #nm-seo-page .nm-btn:hover {
+            background-color: var(--brand-accent-hover); 
+            color: var(--white);
+            border-color: var(--brand-accent-hover);
+        }
+
+        #nm-seo-page .table-responsive {
+            width: 100%;
+            overflow-x: auto !important;
+            -webkit-overflow-scrolling: touch;
+            margin: 40px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            position: relative;
+        }
+
+        @media (max-width: 767px) {
+            #nm-seo-page .table-responsive::after {
+                content: 'Swipe to compare \2192';
+                display: block;
+                text-align: center;
+                font-size: 13px;
+                color: var(--text-light);
+                padding: 8px 0 0 0;
+            }
+        }
+
+        #nm-seo-page .comparison-table {
+            width: 100%;
+            min-width: 700px;
+            border-collapse: collapse;
+            background-color: var(--white);
+        }
+
+        #nm-seo-page .comparison-table th, 
+        #nm-seo-page .comparison-table td {
+            padding: 20px 24px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            font-size: 16px;
+            color: var(--text-main);
+        }
+
+        #nm-seo-page .comparison-table th {
+            background-color: var(--brand-primary);
+            color: var(--white);
+            font-weight: bold; /* Table headers allowed to be bold */
+            vertical-align: middle;
+        }
+
+        #nm-seo-page .comparison-table th:first-child {
+            text-align: left;
+            font-size: 22px;
+            font-family: inherit;
+            font-weight: normal !important;
+        }
+
+        #nm-seo-page .comparison-table td:first-child {
+            font-weight: bold;
+            text-align: left;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            width: 25%;
+        }
+
+        #nm-seo-page .comparison-table td:nth-child(2) {
+            color: var(--text-main);
+        }
+        
+        #nm-seo-page .comp-box {
+            background: var(--white);
+            padding: 40px 32px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            border: 2px solid transparent; /* Prepare for outline hover */
+            transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+
+        #nm-seo-page .comp-box.lincoln:hover {
+            border-color: var(--brand-primary);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: scale(1.03);
+        }
+
+        #nm-seo-page .comp-box.competitor:hover {
+            border-color: var(--brand-secondary);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: scale(1.03);
+        }
+
+        #nm-seo-page .comp-img {
+            width: 100%;
+            height: 200px;
+            min-height: 200px; /* Maintains equal layout structure even if image URL is blocked/broken */
+            object-fit: cover;
+            border-radius: 10px; /* Aligned to brand guidelines */
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: block;
+            background-color: var(--border); /* Gray background if image fails */
+            color: var(--text-light); /* Font color for broken image alt text */
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        
+        #nm-seo-page .comp-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            flex-grow: 1; /* Pushes content down to keep cards even if content varies */
+        }
+
+        #nm-seo-page .comp-box ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 16px;
+            color: var(--text-light);
+            font-family: inherit;
+        }
+
+        #nm-seo-page .comp-box.lincoln ul li::before {
+            content: '•';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            color: var(--brand-primary);
+            font-weight: bold;
+        }
+
+        #nm-seo-page .comp-box.competitor ul li::before {
+            content: '•';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            color: var(--brand-secondary);
+            font-weight: bold;
+        }
+
+        #nm-seo-page .faq-container {
+            margin-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        #nm-seo-page details {
+            border-bottom: 1px solid var(--border);
+        }
+
+        #nm-seo-page summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            font-size: 19px;
+            font-family: inherit;
+            font-weight: normal !important;
+            color: var(--text-main);
+            cursor: pointer;
+            list-style: none;
+            transition: color 0.2s ease;
+        }
+
+        #nm-seo-page summary::-webkit-details-marker {
+            display: none;
+        }
+
+        #nm-seo-page summary::after {
+            content: "+";
+            font-size: 28px;
+            font-weight: 300;
+            color: var(--brand-primary);
+            transition: transform 0.3s ease;
+            margin-left: 16px;
+            line-height: 1;
+        }
+
+        #nm-seo-page details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        #nm-seo-page .faq-answer {
+            padding: 0 40px 24px 0;
+        }
+
+        #nm-seo-page .faq-answer p {
+            margin: 0;
+            font-size: 16px;
+        }
+</style>
+
+<article id="nm-seo-page">
+
+    <header class="hero-title-section">
+        <div class="container">
+            <h1 class="hero-title">2027 Chevrolet Equinox vs. 2027 Honda CR-V <br/> In Dickson, TN</h1>
+    <div class="hero-buttons" style="margin-top: 16px;">
+                <a href="https://www.nickmayerchevybuickgmc.com/searchnew.aspx?Make=Chevrolet&ModelAndTrim=Equinox&yearrange=2027-2027" class="nm-btn">View Inventory</a>
+                <a href="https://www.nickmayerchevybuickgmc.com/contactus.aspx" class="nm-btn">Contact Us</a>
+                </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="container" style="text-align: center;">
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">The 2027 Chevrolet Equinox and 2027 Honda CR-V offer compact SUV versatility for drivers who need comfortable passenger space, practical cargo capacity, modern technology and available all-wheel drive. The Equinox features a 175-horsepower 1.5L turbocharged engine, while the CR-V offers a 190-horsepower turbocharged engine and an available 204-horsepower hybrid powertrain.</p>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">For drivers in Dickson, Burns, White Bluff, Charlotte, Fairview, Kingston Springs and surrounding Middle Tennessee communities, comparing these SUVs involves engine performance, fuel economy, cargo requirements, technology and everyday comfort. At Nick Mayer Chevrolet Buick GMC of Dickson, we help SUV shoppers explore the 2027 Equinox and compare its features with competing compact SUVs.</p>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">Key Highlights</h2>
+            
+            <div class="table-responsive">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>2027 Chevrolet Equinox</th>
+                            <th>2027 Honda CR-V</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Standard gas engine</td>
+                            <td>1.5L turbocharged four-cylinder</td>
+                            <td>1.5L turbocharged four-cylinder</td>
+                        </tr>
+                        <tr>
+                            <td>Gas-engine horsepower</td>
+                            <td>175 hp</td>
+                            <td>190 hp</td>
+                        </tr>
+                        <tr>
+                            <td>Gas-engine torque</td>
+                            <td>203 lb-ft</td>
+                            <td>179 lb-ft</td>
+                        </tr>
+                        <tr>
+                            <td>Transmission</td>
+                            <td>8-speed automatic</td>
+                            <td>CVT (gas); direct-drive system (hybrid)</td>
+                        </tr>
+                        <tr>
+                            <td>Drivetrain</td>
+                            <td>FWD; available AWD</td>
+                            <td>FWD; available AWD</td>
+                        </tr>
+                        <tr>
+                            <td>Maximum towing</td>
+                            <td>Up to 1,500 lbs.</td>
+                            <td>Up to 1,500 lbs. on gas models; 1,000 lbs. on hybrid models</td>
+                        </tr>
+                        <tr>
+                            <td>Maximum cargo volume</td>
+                            <td>63.5 cu. ft.</td>
+                            <td>Up to 76.5 cu. ft.</td>
+                        </tr>
+                        <tr>
+                            <td>Seating capacity</td>
+                            <td>5</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <td>Infotainment touchscreen</td>
+                            <td>11.3 inches</td>
+                            <td>9 inches</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 style="text-align: center;">2027 Chevrolet Equinox Provides Turbocharged Performance</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The Equinox uses a 1.5L turbocharged four-cylinder engine producing 175 horsepower and 203 lb-ft of torque. For 2027, front-wheel-drive and all-wheel-drive versions use an eight-speed automatic transmission. Front-wheel drive is standard, while available all-wheel drive provides additional traction when road conditions change.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box lincoln">
+                    <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicles/2027/suvs/equinox/gallery/exterior/gallery-exterior-22.png?imwidth=1200" alt="Equinox performance highlights" class="comp-img" loading="lazy">
+                    <h3>Equinox performance highlights</h3>
+                    <ul>
+                        <li>1.5L turbocharged four-cylinder engine.</li>
+                        <li>175 hp and 203 lb-ft of torque.</li>
+                        <li>Eight-speed automatic transmission.</li>
+                        <li>Standard front-wheel drive and available all-wheel drive.</li>
+                        <li>Standard Drive Mode Selector.</li>
+                        <li>Maximum towing capacity of 1,500 pounds when properly equipped.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2027/CR-V/Gallery/Exterior/07/Modal/2027-honda-cr-v-ash-green-metallic-front-mountain-road.jpg?sc_lang=en&mw=2000&hash=D9CF942CEC5C931EB06D3175B9958F77" alt="Honda CR-V performance highlights" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">Honda CR-V performance highlights</h3>
+                    <ul>
+                        <li>1.5L turbocharged four-cylinder producing 190 hp and 179 lb-ft of torque.</li>
+                        <li>Available 2.0L Atkinson-cycle four-cylinder hybrid powertrain.</li>
+                        <li>Hybrid system producing 204 total system horsepower.</li>
+                        <li>Continuously variable transmission on gas models.</li>
+                        <li>Direct-drive hybrid system.</li>
+                        
+                    </ul>
+                </div>
+            </div>
+            <p style="display: none;"></p>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">2027 Chevrolet Equinox Supports Everyday Passenger and Cargo Needs</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The Equinox accommodates five passengers across two rows and offers up to 63.5 cubic feet of maximum cargo space with the rear seats folded. Its LT, RS and ACTIV trims provide different styling and equipment combinations. The ACTIV adds all-terrain tires and a uniquely tuned suspension, while the RS features distinctive exterior accents and a sportier appearance.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box lincoln">
+                    <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicles/2027/suvs/equinox/gallery/interior/2027-equinox-gal-int-06.png?imwidth=1920" alt="Equinox utility highlights" class="comp-img" loading="lazy">
+                    <h3>Equinox utility highlights</h3>
+                    <ul>
+                        <li>Five-passenger, two-row cabin.</li>
+                        <li>Up to 63.5 cubic feet of maximum cargo volume.</li>
+                        <li>LT, RS and ACTIV trim choices.</li>
+                        <li>Available all-wheel drive.</li>
+                        <li>Available HD Surround Vision.</li>
+                        <li>60/40 split-folding rear seatbacks.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2027/CR-V/Gallery/Interior/12/Modal/2027-honda-cr-v-cargo-area-with-luggage.jpg?sc_lang=en&mw=2000&hash=6B165C98A8D3B232221189F9647A20CA" alt="Honda CR-V utility highlights" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">Honda CR-V utility highlights</h3>
+                    <ul>
+                        <li>Five-passenger seating.</li>
+                        <li>Up to 76.5 cubic feet of maximum cargo space in gas models.</li>
+                        <li>Up to 71.8 cubic feet of maximum cargo space in hybrid models.</li>
+                        <li>LX, EX and EX-L gas trims.</li>
+                        <li>Sport, TrailSport, Sport-L and Sport Touring hybrid trims.</li>
+                        
+                    </ul>
+                </div>
+            </div>
+            <p style="display: none;"></p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 style="text-align: center;">2027 Chevrolet Equinox Connects Technology With Everyday Convenience</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The Equinox features an 11.3-inch diagonal infotainment touchscreen with Apple CarPlay and Android Auto compatibility. OnStar connectivity supports connected services, while available wireless phone charging adds convenience. New for 2027, an available interior camera allows cabin viewing and security recordings.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box lincoln">
+                    <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/vehicles/2027/suvs/equinox/gallery/exterior/news/gallery-interior-13.png?imwidth=1920" alt="Equinox technology highlights" class="comp-img" loading="lazy">
+                    <h3>Equinox technology highlights</h3>
+                    <ul>
+                        <li>11.3-inch diagonal infotainment touchscreen.</li>
+                        <li>Apple CarPlay and Android Auto compatibility.</li>
+                        <li>OnStar connectivity.</li>
+                        <li>Available wireless phone charging.</li>
+                        <li>Google built-in compatibility.</li>
+                        <li>Available interior camera for cabin viewing and security recordings.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2027/CR-V/Gallery/Interior/06/Modal/2027-honda-cr-v-dashboard-steering-wheel.jpg?sc_lang=en&mw=2000&hash=93564909E3E00C7B183D02AF9CCBC7A4" alt="Honda CR-V technology highlights" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">Honda CR-V technology highlights</h3>
+                    <ul>
+                        <li>Standard 9-inch color touchscreen.</li>
+                        <li>Wireless Apple CarPlay and Android Auto.</li>
+                        <li>Available 10.2-inch digital instrument cluster.</li>
+                        <li>Available Google built-in on Sport Touring Hybrid.</li>
+                        <li>Available Bose premium audio system with 12 speakers.</li>
+                        
+                    </ul>
+                </div>
+            </div>
+            <p style="display: none;"></p>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+    <div class="container">
+    <h2>What Do Automotive Experts Say About the 2027 Chevrolet Equinox?</h2>
+    <p>Car and Driver recognizes the Equinox's contemporary styling, standard technology and safety equipment. Its review identifies these features as important strengths in the compact SUV segment.</p>
+    <blockquote>
+    "Contemporary styling inside and out, smart pricing, decent standard tech and safety content."
+    </blockquote>
+    <cite>Source: <a style="text-decoration: none; color:inherit" href="https://www.caranddriver.com/chevrolet/equinox-2027">Car and Driver: 2027 Chevrolet Equinox Review</a></cite>
+</div>
+</section>
+
+    <section class="bg-light-section">
+    <div class="container">
+    <h2>What Do SUV Owners Say About the 2027 Chevrolet Equinox?</h2>
+    <p>Cars.com publishes consumer reviews that offer firsthand perspectives from Equinox owners. One 2027 Equinox owner highlighted the vehicle's comfort and safety features, writing:</p>
+    <blockquote>
+    "Bought the equinox 4 months ago and am so happy I did. Above my expectations."
+    </blockquote>
+    <cite>Source: <a style="text-decoration: none; color:inherit" href="https://www.cars.com/research/chevrolet-equinox-2027/consumer-reviews/">Cars.com: 2027 Chevrolet Equinox Consumer Reviews</a></cite>
+</div>
+</section>
+
+    <section class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">We Help Dickson Drivers Explore the 2027 Chevrolet Equinox</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">At Nick Mayer Chevrolet Buick GMC of Dickson, we help SUV shoppers compare Equinox trims, engine performance, available all-wheel drive, passenger space and technology. The 2027 Equinox offers a turbocharged engine, an eight-speed automatic transmission, available towing capability and a choice of LT, RS and ACTIV configurations.</p>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">Our dealership is located at 2211 Highway 46 South, Dickson, TN 37055. We serve drivers throughout Dickson County and surrounding Middle Tennessee communities, including Burns, White White Bluff, Charlotte, Fairview and Kingston Springs.</p>
+            
+            <p style="text-align: center; max-width: 900px; margin: 20px auto 0 auto;">Whether you need a compact SUV for commuting, family transportation, shopping or weekend travel, our team can help you explore available Equinox inventory, financing options, trade-ins and test-drive availability.</p>
+            <div class="hero-buttons" style="margin-top: 32px;">
+                <a href="https://www.nickmayerchevybuickgmc.com/searchnew.aspx?Make=Chevrolet&ModelAndTrim=Equinox&yearrange=2027-2027" class="nm-btn">View Inventory</a>
+                <a href="https://www.nickmayerchevybuickgmc.com/contactus.aspx" class="nm-btn">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <section >
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <details>
+                    <summary>How much horsepower does the 2027 Chevrolet Equinox produce?</summary>
+                    <div class="faq-answer"><p>The 2027 Equinox produces 175 horsepower and 203 lb-ft of torque from its 1.5L turbocharged four-cylinder engine.</p></div>
+                </details>
+                <details>
+                    <summary>Does the 2027 Chevrolet Equinox offer all-wheel drive?</summary>
+                    <div class="faq-answer"><p>Yes. Front-wheel drive is standard, and all-wheel drive is available.</p></div>
+                </details>
+                <details>
+                    <summary>How much can the 2027 Equinox and CR-V tow?</summary>
+                    <div class="faq-answer"><p>The Equinox can tow up to 1,500 pounds when properly equipped. The CR-V is rated for up to 1,500 pounds with gas models and 1,000 pounds with hybrid models.</p></div>
+                </details>
+                <details style="border-bottom: none;">
+                    <summary>Where can I find a 2027 Chevrolet Equinox in Dickson, TN?</summary>
+                    <div class="faq-answer"><p>Visit Nick Mayer Chevrolet Buick GMC at 2211 Highway 46 South, Dickson, TN 37055, to explore available Equinox models and arrange a test drive.</p></div>
+                </details>
+            </div>
+        </div>
+    </section>
+    
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3226.784237514105!2d-87.34292602364583!3d36.02556191098118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8864a444c4a7755f%3A0x428df323a7de4505!2sNick%20Mayer%20Chevrolet%20of%20Dickson!5e0!3m2!1sen!2sus!4v1794392292271!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</article>

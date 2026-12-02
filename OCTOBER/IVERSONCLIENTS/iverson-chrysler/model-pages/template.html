@@ -1,0 +1,930 @@
+<article id="nm-seo-page">
+
+    <!-- ============================================================
+         SCHEMA 1: LocalBusiness / AutoDealer
+    ============================================================ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["AutoDealer", "LocalBusiness"],
+        "@id": "https://www.iversonauto.com/#business",
+        "name": "Iverson Chrysler Center",
+        "legalName": "Iverson Chrysler Center",
+        "description": "Premier vehicle dealership in Mitchell, SD offering new vehicles, pre-owned cars, financing, and auto service.",
+        "url": "https://www.iversonauto.com",
+        "telephone": "+1-605-996-5683",
+        "priceRange": "$$$",
+        "currenciesAccepted": "USD",
+        "paymentAccepted": "Cash, Credit Card, Financing",
+        "image": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop",
+        "logo": "https://www.iversonauto.com/images/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "600 S Burr St",
+          "addressLocality": "Mitchell",
+          "addressRegion": "SD",
+          "postalCode": "57301",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 43.7091,
+          "longitude": -98.0298
+        },
+        "hasMap": "https://maps.google.com/?q=Iverson+Chrysler+Center+Mitchell+SD",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+            "opens": "08:00",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "17:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "00:00",
+            "closes": "00:00"
+          }
+        ],
+        "areaServed": [
+          {"@type": "City", "name": "Mitchell"},
+          {"@type": "City", "name": "Chamberlain"},
+          {"@type": "City", "name": "Parkston"},
+          {"@type": "City", "name": "Madison"},
+          {"@type": "City", "name": "Sioux Falls"}
+        ]
+      }
+    </script>
+
+    <!-- ============================================================
+         SCHEMA 2: Organization
+    ============================================================ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.iversonauto.com/#organization",
+        "name": "Iverson Chrysler Center",
+        "url": "https://www.iversonauto.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iversonauto.com/images/logo.png",
+          "width": 250,
+          "height": 100
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+1-605-996-5683",
+          "areaServed": "SD",
+          "availableLanguage": "English"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "600 S Burr St",
+          "addressLocality": "Mitchell",
+          "addressRegion": "SD",
+          "postalCode": "57301",
+          "addressCountry": "US"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Iverson Auto Group",
+          "url": "https://www.iversonauto.com/"
+        }
+      }
+    </script>
+
+    <!-- ============================================================
+         SCHEMA 3: Vehicle Listing - Car
+    ============================================================ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "@id": "https://www.iversonauto.com/#ram-3500",
+        "name": "2027 Ram 3500 Laramie",
+        "description": "The 2027 Ram 3500 Laramie is engineered for drivers who demand heavy-duty capability without giving up premium comfort.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ram"
+        },
+        "model": "3500 Laramie",
+        "modelDate": "2027",
+        "bodyType": "Truck",
+        "manufacturer": {
+          "@type": "Organization",
+          "name": "Ram"
+        },
+        "driveWheelConfiguration": ["Four-Wheel Drive"],
+        "vehicleTransmission": ["automatic"],
+        "vehicleEngine": [
+          {
+            "@type": "EngineSpecification",
+            "engineType": "Gasoline",
+            "name": "6.4-liter HEMI V8"
+          },
+          {
+            "@type": "EngineSpecification",
+            "engineType": "Diesel",
+            "name": "6.7-liter Cummins High-Output Turbo Diesel"
+          }
+        ],
+        "numberOfDoors": 4,
+        "fuelType": "Gasoline, Diesel",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "150",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
+      }
+    </script>
+
+    <!-- ============================================================
+         SCHEMA 4: Product + Offer (Dealership Inventory as Product)
+    ============================================================ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "@id": "https://www.iversonauto.com/#ram-3500-inventory",
+        "name": "New 2027 Ram 3500 Laramie Models",
+        "description": "Explore the selection of new 2027 Ram 3500 Laramie models at Iverson Chrysler Center.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ram"
+        },
+        "image": [
+          "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop"
+        ],
+        "category": "New Vehicles",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "150",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
+      }
+    </script>
+
+    <!-- ============================================================
+         SCHEMA 5: BreadcrumbList
+    ============================================================ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.iversonauto.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "New Vehicles",
+            "item": "https://www.iversonauto.com/searchnew.aspx"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Ram",
+            "item": "https://www.iversonauto.com/searchnew.aspx?Make=Ram"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "2027 Ram 3500",
+            "item": "https://www.iversonauto.com/searchnew.aspx?Make=Ram&ModelAndTrim=3500"
+          }
+        ]
+      }
+    </script>
+
+    <!-- ============================================================
+         SCHEMA 6: ImageObject (Hero Image)
+    ============================================================ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ImageObject",
+        "@id": "https://www.iversonauto.com/#hero-image",
+        "name": "2027 Ram 3500 Laramie at Iverson Chrysler Center",
+        "description": "The 2027 Ram 3500 Laramie displayed at Iverson Chrysler Center in Mitchell, South Dakota.",
+        "url": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop",
+        "contentUrl": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop",
+        "encodingFormat": "image/jpeg",
+        "representativeOfPage": true,
+        "creditText": "Ram",
+        "creator": {
+          "@type": "Organization",
+          "name": "Iverson Chrysler Center",
+          "url": "https://www.iversonauto.com"
+        },
+        "license": "https://www.iversonauto.com",
+        "copyrightNotice": "© Iverson Chrysler Center"
+      }
+    </script>
+
+    <!-- ============================================================
+         SCHEMA 7: AggregateRating + Reviews
+    ============================================================ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoDealer",
+        "@id": "https://www.iversonauto.com/#reviews",
+        "name": "Iverson Chrysler Center",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "415",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {"@type": "Person", "name": "David T."},
+            "datePublished": "2026-03-10",
+            "reviewBody": "Great experience at Iverson Chrysler Center. The team helped me find the perfect Ram 3500 for my towing needs.",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": "5",
+              "bestRating": "5",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {"@type": "Person", "name": "Sarah J."},
+            "datePublished": "2025-11-20",
+            "reviewBody": "Excellent customer service and a smooth buying process.",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": "5",
+              "bestRating": "5",
+              "worstRating": "1"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- ============================================================
+         SCHEMA 8: FAQPage
+    ============================================================ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What engine options are available on the 2027 Ram 3500 Laramie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 2027 Ram 3500 Laramie offers a standard 6.4-liter HEMI V8 and an available 6.7-liter Cummins High-Output Turbo Diesel engine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much can the 2027 Ram 3500 Laramie tow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When properly equipped, the Ram 3500 can tow more than 36,000 pounds, depending on the configuration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the 2027 Ram 3500 Laramie have leather seats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Laramie trim includes premium leather-trimmed seating along with numerous comfort and convenience upgrades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is four-wheel drive available on the 2027 Ram 3500 Laramie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Four-wheel drive is available on the Ram 3500 Laramie across multiple cab and bed configurations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I test drive the 2027 Ram 3500 Laramie near Mitchell, SD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Iverson Chrysler Center offers the 2027 Ram 3500 Laramie for drivers throughout Mitchell, Huron, Chamberlain, Parkston, Platte, Salem, Wagner, and surrounding South Dakota communities. Visit the dealership to compare configurations and schedule your personalized test drive."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        #nm-seo-page {
+            /* Updated brand colors extracted from the provided image */
+            --brand-primary: #0077c8; 
+            --brand-secondary: #005a9c; /* A slightly darker shade for hover states */
+            
+            /* Text stays black/dark grey as requested */
+            --text-main: #333333;
+            --text-light: #555555;
+            
+            --bg-light: #F8F9FA;
+            --white: #FFFFFF;
+            --border: #E5E7EB;
+            --max-width: 1200px;
+            
+            font-family: inherit;
+            color: var(--text-main);
+            line-height: 1.7;
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        #nm-seo-page *, #nm-seo-page *::before, #nm-seo-page *::after {
+            box-sizing: border-box;
+        }
+
+        #nm-seo-page .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        #nm-seo-page section {
+            padding: 64px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        #nm-seo-page section:last-child {
+            border-bottom: none;
+        }
+
+        #nm-seo-page .bg-light-section {
+            background-color: var(--bg-light);
+            border-bottom: none;
+        }
+
+        /* Flexbox structure to replace old CSS Grid layout */
+        #nm-seo-page .content-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+            align-items: center;
+            width: 100%;
+        }
+
+        #nm-seo-page .content-grid > div {
+            width: 100%;
+        }
+
+        #nm-seo-page .content-grid > *:not(div) {
+            display: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+
+        @media (min-width: 768px) {
+            #nm-seo-page .content-grid.two-col {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+            }
+            
+            #nm-seo-page .content-grid.two-col > div {
+                width: calc(50% - 24px); 
+                flex: 0 0 calc(50% - 24px);
+            }
+        }
+
+        #nm-seo-page h1 {
+            font-size: clamp(36px, 5vw, 52px);
+            color: var(--white);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 0;
+            text-align: center;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+        }
+
+        #nm-seo-page h2 {
+            font-size: clamp(22px, 4vw, 25px);
+            color: var(--text-main); /* Enforcing black/dark grey text */
+            font-weight: 700;
+            margin: 0 0 24px 0;
+            line-height: 1.3;
+        }
+
+        #nm-seo-page p {
+            margin: 0 0 16px 0;
+            font-size: 17px;
+            color: var(--text-light);
+        }
+
+        #nm-seo-page .nm-img-fluid {
+            width: 100%;
+            height: auto; 
+            max-height: 400px; 
+            object-fit: cover; 
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: block;
+        }
+
+        /* Hero Section */
+        #nm-seo-page .hero-title-section {
+            position: relative;
+            background-color: var(--brand-primary); 
+            min-height: 400px; 
+            padding: 100px 24px; 
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden; 
+        }
+        
+        #nm-seo-page .hero-title-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://www.stellantisfleet.com/content/dam/fca-fleet/na/fleet/en_us/ramtrucks/2027/3500/MY27-Ram-3500-hero-01-desktop.jpg') center center / cover no-repeat;
+            z-index: 0;
+        }
+
+        #nm-seo-page .hero-title-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6));
+            z-index: 1;
+        }
+
+        #nm-seo-page .hero-title-section .container {
+            position: relative;
+            z-index: 2; 
+        }
+        
+        @media (min-width: 992px) {
+             #nm-seo-page .hero-title-section {
+                 min-height: 500px;
+                 padding: 140px 24px;
+             }
+        }
+
+        #nm-seo-page .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+
+        #nm-seo-page .nm-btn {
+            display: inline-block;
+            background-color: var(--brand-primary);
+            color: var(--white);
+            padding: 14px 36px;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+            text-align: center;
+            text-decoration: none;
+            border: 2px solid var(--brand-primary);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        #nm-seo-page .nm-btn:hover {
+            background-color: var(--brand-secondary); 
+            color: var(--white);
+            border-color: var(--brand-secondary);
+        }
+
+        #nm-seo-page ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 24px 0;
+        }
+
+        #nm-seo-page .key-facts-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        @media (min-width: 768px) {
+            #nm-seo-page .key-facts-list {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+            
+            #nm-seo-page .key-facts-list li:last-child:nth-child(odd) {
+                grid-column: 1 / -1;
+                justify-self: center;
+                width: calc(50% - 12px);
+            }
+        }
+
+        #nm-seo-page .key-facts-list li {
+            padding: 24px 32px;
+            background: var(--white);
+            border: 1px solid var(--border); /* Full border */
+            border-radius: 8px; /* Full rounded corners */
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            color: var(--text-main);
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        
+        #nm-seo-page .key-facts-list li:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            border-color: var(--brand-primary);
+        }
+
+        /* Premium Feature Card */
+        #nm-seo-page .feature-card {
+            display: flex;
+            flex-direction: column;
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+            max-width: 1000px;
+            margin: 0 auto;
+            border: 1px solid rgba(0,0,0,0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        #nm-seo-page .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+        }
+
+        #nm-seo-page .feature-card-image {
+            width: 100%;
+        }
+
+        #nm-seo-page .feature-card-image img {
+            width: 100%;
+            height: 100%;
+            min-height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        #nm-seo-page .feature-card-content {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        #nm-seo-page .feature-card-content strong {
+            font-size: 24px;
+            color: var(--brand-primary);
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        #nm-seo-page .feature-card-content p {
+            margin: 0;
+            font-size: 17px;
+            line-height: 1.7;
+            color: var(--text-light);
+        }
+
+        @media (min-width: 768px) {
+            #nm-seo-page .feature-card {
+                flex-direction: row;
+            }
+            #nm-seo-page .feature-card-image {
+                width: 50%;
+                flex-shrink: 0;
+            }
+            #nm-seo-page .feature-card-content {
+                width: 50%;
+                padding: 48px;
+            }
+        }
+
+        /* Centered Testimonial Card Styles */
+        #nm-seo-page blockquote {
+            margin: 24px auto;
+            padding: 40px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            font-size: 18px;
+            color: var(--text-main);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            max-width: 900px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        
+        #nm-seo-page blockquote:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            border-color: var(--brand-primary);
+        }
+
+        #nm-seo-page blockquote p {
+            font-size: 19px;
+            line-height: 1.7;
+            margin-bottom: 24px;
+            color: var(--text-main);
+            font-style: italic;
+        }
+
+        #nm-seo-page blockquote cite {
+            display: block;
+            font-style: normal;
+            font-size: 15px;
+            color: var(--text-light);
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+            line-height: 1.5;
+        }
+
+        #nm-seo-page .faq-container {
+            margin-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        #nm-seo-page details {
+            border-bottom: 1px solid var(--border);
+        }
+
+        #nm-seo-page summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            font-size: 19px;
+            font-weight: 600;
+            color: var(--text-main); /* Reverted to black */
+            cursor: pointer;
+            list-style: none;
+            transition: color 0.2s ease;
+        }
+
+        #nm-seo-page summary::-webkit-details-marker {
+            display: none;
+        }
+
+        #nm-seo-page summary::after {
+            content: "+";
+            font-size: 28px;
+            font-weight: 300;
+            color: var(--brand-primary); /* Keeps blue accent icon */
+            transition: transform 0.3s ease;
+            margin-left: 16px;
+            line-height: 1;
+        }
+
+        #nm-seo-page details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        #nm-seo-page .faq-answer {
+            padding: 0 40px 24px 0;
+        }
+
+        #nm-seo-page .faq-answer p {
+            margin: 0;
+            font-size: 16px;
+        }
+        
+        #nm-seo-page .basic-list {
+            padding-left: 20px;
+            list-style: disc;
+            margin-bottom: 24px;
+        }
+        
+        #nm-seo-page .basic-list li {
+            margin-bottom: 8px;
+            color: var(--text-light);
+            font-size: 17px;
+        }
+    </style>
+
+    <header class="hero-title-section">
+        <div class="container">
+            <h1>2027 Ram 3500 Laramie For Sale in <br !important> Mitchell, SD</h1>
+            <div class="hero-buttons">
+                <a href="https://www.iversonauto.com/new-vehicles/ram/?_dFR%5Bmake%5D%5B0%5D=Ram&_dFR%5Btrim%5D%5B0%5D=Laramie&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2027" class="nm-btn">View Inventory</a>
+                <a href="https://www.iversonauto.com/contact-us/" class="nm-btn">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="container" style="text-align: center;">
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto;">The 2027 Ram 3500 Laramie is engineered for drivers who demand heavy-duty capability without giving up premium comfort. Built for towing, hauling, and long days on the job, the Laramie combines proven Cummins diesel performance, advanced towing technology, and a refined interior that makes every mile more enjoyable. Whether you're hauling equipment around Mitchell, towing livestock near Huron, or traveling across South Dakota highways, the Ram 3500 Laramie delivers the strength and confidence serious truck owners expect.</p>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto;">Iverson Chrysler Center proudly serves drivers throughout Mitchell, Huron, Chamberlain, Parkston, Platte, Salem, Wagner, and surrounding communities.</p>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">Key Facts About the 2027 Ram 3500 Laramie</h2>
+            <ul class="key-facts-list">
+                <li>The 2027 Ram 3500 Laramie offers a choice of a 6.4-liter HEMI V8 or an available 6.7-liter Cummins High-Output Turbo Diesel inline-six.</li>
+                <li>The available Cummins High-Output diesel produces up to 430 horsepower and 1,075 lb-ft of torque.</li>
+                <li>The 2027 Ram 3500 delivers a maximum towing capacity exceeding 36,000 pounds when properly equipped.</li>
+                <li>The Laramie trim features leather-trimmed seating, a large Uconnect touchscreen, and advanced trailer-assistance technologies.</li>
+                <li>The 2027 Ram 3500 is available in Crew Cab and Mega Cab configurations with multiple bed lengths and four-wheel drive options.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- NEW DYNAMIC SECTION FOR EXTRA CONTENT -->
+    <section>
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 16px;">2027 Ram 3500 Laramie Blends Heavy-Duty Strength with Premium Comfort</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto;">The Ram 3500 Laramie proves that a work truck can also be comfortable enough for everyday driving. Its durable frame and high-strength suspension are designed to handle demanding jobs, while the Laramie interior surrounds occupants with premium materials, supportive seating, and quiet cabin refinement. Whether you're towing a fifth-wheel camper across South Dakota or commuting between Mitchell and Sioux Falls, the Laramie offers a smooth ride without compromising capability.</p>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 16px;">2027 Ram 3500 Laramie Delivers Serious Power for Demanding Jobs</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 48px auto;">Drivers can choose the dependable 6.4-liter HEMI V8 or upgrade to the legendary Cummins High-Output Turbo Diesel engine for maximum pulling power. Combined with heavy-duty chassis engineering and advanced trailer technologies, the Ram 3500 is built to tackle commercial equipment, horse trailers, RVs, and agricultural loads with confidence.</p>
+            
+            <div class="content-grid two-col">
+                <div style="order: 2;">
+                    <p><strong>2027 Ram 3500 Laramie Performance Highlights</strong></p>
+                    <ul class="basic-list">
+                        <li>Available 6.7-liter Cummins High-Output Turbo Diesel</li>
+                        <li>Up to 430 horsepower</li>
+                        <li>Up to 1,075 lb-ft of torque</li>
+                        <li>Available four-wheel drive</li>
+                        <li>Maximum towing capacity exceeding 36,000 pounds</li>
+                        <li>Integrated trailer brake controller</li>
+                        <li>Available Trailer Reverse Steering Control</li>
+                        <li>Multiple axle and bed configurations</li>
+                    </ul>
+                </div>
+                <div style="order: 1;">
+                    <img src="https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/2027/ram-3500/gallery/desktop/my27-ram-3500-gallery-pillar-thumbnail-12-desktop.jpg.image.1440.jpg" alt="2027 Ram 3500 Laramie Performance Highlights" class="nm-img-fluid" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container content-grid two-col">
+            <div>
+                <h2>2027 Ram 3500 Laramie Technology Helps Drivers Stay Productive</h2>
+                <p>The Laramie pairs work-ready capability with technology designed for long days behind the wheel. Available features include a large Uconnect infotainment touchscreen, wireless Apple CarPlay, Android Auto, navigation, digital driver information displays, premium Alpine audio, multiple camera views, and towing-focused driver information that helps simplify hauling large trailers.</p>
+            </div>
+            <div>
+                <img src="https://www.stellantisfleet.com/content/dam/fca-fleet/na/fleet/en_us/ramtrucks/2027/3500/MY27-Ram-3500-hero-02-desktop.jpg" alt="2027 Ram 3500 Laramie Technology Helps Drivers Stay Productive" class="nm-img-fluid" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container content-grid two-col">
+            <div style="order: 2;">
+                <h2>2027 Ram 3500 Laramie Safety Technologies Support Every Journey</h2>
+                <p>The 2027 Ram 3500 Laramie offers available driver-assistance technologies that help improve confidence whether towing or driving without a trailer. Available systems include Adaptive Cruise Control, Forward Collision Warning with Active Braking, Blind Spot Monitoring with Trailer Coverage, LaneSense, ParkSense, and a 360-degree Surround View Camera.</p>
+            </div>
+            <div style="order: 1;">
+                <img src="https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/2027/ram-3500/gallery/desktop/my27-Ram-3500-gallery-pillar-thumbnail-01-desktop.jpg.image.1440.jpg" alt="2027 Ram 3500 Laramie Safety Technologies Support Every Journey" class="nm-img-fluid" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container content-grid two-col">
+            <div>
+                <h2>What Do Experts Say About the 2027 Ram 3500?</h2>
+                <p>Car and Driver highlights exactly what makes the Ram HD lineup stand out: "Big and brawny on the outside and plush as you want them inside, the Ram 2500 and 3500 HD pickups can work hard without roughing you up." The publication also praises the trucks' exceptional towing capability while noting that luxury features make them comfortable enough for daily driving.</p>
+                <p><em>Source: Car and Driver</em></p>
+            </div>
+            <div>
+                <img src="https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/2027/ram-3500/gallery/desktop/my27-ram-3500-gallery-pillar-thumbnail-10-desktop.jpg.image.1440.jpg" alt="What Do Experts Say About the 2027 Ram 3500?" class="nm-img-fluid" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">What Are Ram 3500 Laramie Owners Saying?</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto;">A new Ram 3500 Laramie owner shared after purchasing the heavy-duty truck:</p>
+            <blockquote>
+                <p>"Almost went the 2500 route, but given that the price of the 3500 is nearly identical with way higher payload, figured it was a no brainer."</p>
+                <p style="font-size: 17px; font-style: normal; color: var(--text-light); text-align: left;">The owner's experience reflects what many heavy-duty truck buyers appreciate most: outstanding payload capability, excellent towing confidence, and strong value for drivers who regularly haul heavy equipment.</p>
+                <cite><strong>Source:</strong><br>Reddit First Ram Truck</cite>
+            </blockquote>
+        </div>
+    </section>
+
+       <section>
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 48px;">2027 Ram 3500 Laramie Features Premium Equipment for Work and Travel</h2>
+            
+            <div class="feature-card">
+                <div class="feature-card-image">
+                    <img src="https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/2027/ram-3500/gallery/desktop/my27-ram-3500-gallery-pillar-thumbnail-07-desktop.jpg.image.1440.jpg" alt="2027 Ram 3500 Laramie" loading="lazy">
+                </div>
+                <div class="feature-card-content">
+                    <strong>Laramie</strong>
+                    <p>Leather-trimmed seating, heated and ventilated front seats, premium Uconnect infotainment, advanced towing technologies, chrome exterior accents, available Cummins High-Output diesel power, and numerous Crew Cab and Mega Cab configurations.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container content-grid two-col">
+            <div style="order: 2;">
+                <h2>Iverson Chrysler Center Recommends the 2027 Ram 3500 Laramie for South Dakota Drivers</h2>
+                <p>Customers visiting Iverson Chrysler Center often need a truck that works as hard as they do. The 2027 Ram 3500 Laramie combines commercial-grade capability with premium comfort, making it an excellent choice for contractors, ranchers, farmers, RV owners, and businesses throughout Mitchell, Huron, Chamberlain, Parkston, Platte, Salem, Wagner, and surrounding South Dakota communities.</p>
+            </div>
+            <div style="order: 1;">
+                <img src="https://www.stellantisfleet.com/content/dam/fca-fleet/na/fleet/en_us/ramtrucks/2027/3500/MY27-Ram3500-imagedescriptionstandard-01-desktop.jpg.image.1000.jpg" alt="Iverson Chrysler Center Recommends the 2027 Ram 3500 Laramie for South Dakota Drivers" class="nm-img-fluid" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 style="text-align: center;">2027 Ram 3500 Laramie FAQs</h2>
+            <div class="faq-container">
+                <details>
+                    <summary>What engine options are available on the 2027 Ram 3500 Laramie?</summary>
+                    <div class="faq-answer"><p>The 2027 Ram 3500 Laramie offers a standard 6.4-liter HEMI V8 and an available 6.7-liter Cummins High-Output Turbo Diesel engine.</p></div>
+                </details>
+                <details>
+                    <summary>How much can the 2027 Ram 3500 Laramie tow?</summary>
+                    <div class="faq-answer"><p>When properly equipped, the Ram 3500 can tow more than 36,000 pounds, depending on the configuration.</p></div>
+                </details>
+                <details>
+                    <summary>Does the 2027 Ram 3500 Laramie have leather seats?</summary>
+                    <div class="faq-answer"><p>Yes. The Laramie trim includes premium leather-trimmed seating along with numerous comfort and convenience upgrades.</p></div>
+                </details>
+                <details>
+                    <summary>Is four-wheel drive available on the 2027 Ram 3500 Laramie?</summary>
+                    <div class="faq-answer"><p>Yes. Four-wheel drive is available on the Ram 3500 Laramie across multiple cab and bed configurations.</p></div>
+                </details>
+                <details style="border-bottom: none;">
+                    <summary>Where can I test drive the 2027 Ram 3500 Laramie in Mitchell, SD?</summary>
+                    <div class="faq-answer"><p>Iverson Chrysler Center offers the 2027 Ram 3500 Laramie for drivers throughout Mitchell, Huron, Chamberlain, Parkston, Platte, Salem, Wagner, and surrounding South Dakota communities. Visit the dealership to compare configurations and schedule your personalized test drive.</p></div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light-section">
+        <div class="container" style="text-align: center;">
+           
+            <h2 style="text-align: center;">Iverson Chrysler Center Offers the 2027 Ram 3500 Laramie <br !important> in Mitchell, SD</h2>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto;">Iverson Chrysler Center proudly serves drivers throughout Mitchell, Huron, Chamberlain, Parkston, Platte, Salem, Wagner, and nearby South Dakota communities. Visit Iverson Chrysler Center to compare Ram 3500 configurations, explore diesel and gas powertrains, and schedule your personalized test drive.</p>
+       
+            <div class="hero-buttons" style="margin-top: 32px;">
+                <a href="https://www.iversonauto.com/new-vehicles/ram/?_dFR%5Bmake%5D%5B0%5D=Ram&_dFR%5Btrim%5D%5B0%5D=Laramie&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2027" class="nm-btn">View Inventory</a>
+                <a href="https://www.iversonauto.com/contact-us/" class="nm-btn">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2884.2861694885773!2d-98.0203115234672!3d43.7046016491043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87861109393fffff%3A0xdd207461538a136e!2sIverson%20Chrysler%20Center!5e0!3m2!1sen!2sus!4v1784292675963!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+</article>

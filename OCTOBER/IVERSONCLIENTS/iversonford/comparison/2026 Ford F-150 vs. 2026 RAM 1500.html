@@ -1,0 +1,938 @@
+<!-- ============================================================
+     SCHEMA 1: LocalBusiness / AutoDealer
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "AutoDealer",
+    "LocalBusiness",
+    "WebPage"
+  ],
+  "@id": "https://www.iversonford.com/#business",
+  "name": "Iverson Ford",
+  "description": "At Iverson Ford, drivers can explore available 2026 F-150 models in Huron, South Dakota.",
+  "url": "https://www.iversonford.com/",
+  "telephone": "+1-605-352-6464",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2500 Dakota Avenue S.",
+    "addressLocality": "Huron",
+    "addressRegion": "SD",
+    "postalCode": "57350",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.336540,
+    "longitude": -98.213827
+  },
+  "hasMap": "https://www.google.com/maps/place/Iverson+Ford/",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Huron"
+    }
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 2: Organization
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.iversonford.com/#organization",
+  "name": "Iverson Ford",
+  "url": "https://www.iversonford.com/",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "telephone": "+1-605-514-0002",
+    "areaServed": "SD",
+    "availableLanguage": "English"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2500 Dakota Avenue S.",
+    "addressLocality": "Huron",
+    "addressRegion": "SD",
+    "postalCode": "57350",
+    "addressCountry": "US"
+  }
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 3: Vehicle Listing - Car
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Car",
+  "@id": "https://www.iversonford.com/#ford-f-150",
+  "name": "2026 Ford F-150",
+  "description": "The 2026 F-150 combines its available engine lineup with a 10-speed automatic transmission to support different driving and hauling requirements. Its standard 2.7-liter EcoBoost V6 generates 325 horsepower and 400 lb-ft of torque.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Ford"
+  },
+  "model": "F-150",
+  "modelDate": "2026",
+  "bodyType": "Pickup Truck",
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "Ford"
+  },
+  "vehicleTransmission": [
+    "10-speed automatic"
+  ],
+  "vehicleEngine": [
+    {
+      "@type": "EngineSpecification",
+      "name": "2.7L EcoBoost V6",
+      "enginePower": {
+        "@type": "QuantitativeValue",
+        "value": "325",
+        "unitCode": "BHP"
+      },
+      "torque": {
+        "@type": "QuantitativeValue",
+        "value": "400",
+        "unitCode": "F17"
+      }
+    },
+    {
+      "@type": "EngineSpecification",
+      "name": "3.5L EcoBoost V6",
+      "enginePower": {
+        "@type": "QuantitativeValue",
+        "value": "400",
+        "unitCode": "BHP"
+      },
+      "torque": {
+        "@type": "QuantitativeValue",
+        "value": "500",
+        "unitCode": "F17"
+      }
+    },
+    {
+      "@type": "EngineSpecification",
+      "name": "5.0L V8",
+      "enginePower": {
+        "@type": "QuantitativeValue",
+        "value": "400",
+        "unitCode": "BHP"
+      },
+      "torque": {
+        "@type": "QuantitativeValue",
+        "value": "410",
+        "unitCode": "F17"
+      }
+    },
+    {
+      "@type": "EngineSpecification",
+      "name": "PowerBoost hybrid",
+      "enginePower": {
+        "@type": "QuantitativeValue",
+        "value": "420",
+        "unitCode": "BHP"
+      },
+      "torque": {
+        "@type": "QuantitativeValue",
+        "value": "570",
+        "unitCode": "F17"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 4: Product + Offer (Dealership Inventory as Product)
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://www.iversonford.com/#f-150-inventory",
+  "name": "New 2026 Ford F-150 Models",
+  "description": "Our team can assist with reviewing available inventory, arranging a test drive, discussing financing, and evaluating trade-in options.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Ford"
+  },
+  "category": "New Vehicles"
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 5: BreadcrumbList
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.iversonford.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "2026 Ford F-150 vs. 2026 RAM 1500 in Huron, SD"
+    }
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 7: FAQPage
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much horsepower does the 2026 Ford F-150 produce?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The standard 2.7L EcoBoost V6 produces 325 horsepower and 400 lb-ft of torque. Other engines provide different output levels, including the available 5.0L V8 and PowerBoost hybrid."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the F-150 compare with the RAM 1500 for towing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The F-150 can tow up to 13,500 pounds, while the RAM 1500 can tow up to 11,610 pounds when each is properly equipped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the 2026 Ford F-150 offer a V8 engine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The available 5.0-liter V8 produces 400 horsepower and 410 lb-ft of torque."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a hybrid available for the 2026 Ford F-150?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The available PowerBoost hybrid produces 420 horsepower and 570 lb-ft of torque."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much payload can the 2026 Ford F-150 carry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Maximum payload reaches 2,440 pounds on a properly configured model. Actual capacity depends on the truck's equipment and configuration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What technology is available in the 2026 Ford F-150?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Features include SYNC 4, available BlueCruise, a 360-degree camera, and Pro Power Onboard, depending on configuration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I find the 2026 Ford F-150 in Huron, SD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Iverson Ford serves Huron and surrounding South Dakota communities. Contact our team to check current inventory and arrange a test drive."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<style>
+        body {
+            /* Prevent horizontal scroll if the negative margins push out too far */
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        #nm-seo-page {
+            --brand-primary: #102B4E; /* Primary brand navy per Iverson Ford brand guideline */
+            --brand-secondary: #333333; 
+            --text-main: #333333; /* Neutral body text per Iverson Ford brand guideline */
+            --text-light: #666666; /* Not in Iverson Ford guideline: kept from template, see flags */
+            --bg-light: #F4F4F4; /* Neutral light grey per Iverson Ford brand guideline */
+            --white: #FFFFFF;
+            --border: #EEEEEE;
+            --max-width: 1200px;
+            
+            font-family: inherit;
+            color: var(--text-main);
+            line-height: 1.7;
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        #nm-seo-page *, #nm-seo-page *::before, #nm-seo-page *::after {
+            box-sizing: border-box;
+        }
+
+        #nm-seo-page .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        #nm-seo-page section {
+            padding: 64px 0;
+            border-bottom: 1px solid var(--border);
+            width: 100%; /* Ensure sections take full width */
+        }
+
+        #nm-seo-page section:last-child {
+            border-bottom: none;
+        }
+
+        #nm-seo-page .bg-light-section {
+            background-color: var(--bg-light);
+            border-bottom: none;
+            width: 100%; /* Ensure background spans full width */
+        }
+
+        #nm-seo-page .content-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            #nm-seo-page .content-grid.two-col {
+                grid-template-columns: repeat(2, 1fr);
+                align-items: stretch; /* Guaranteed equal height rows */
+            }
+        }
+
+        #nm-seo-page h1 {
+            font-family: inherit;
+            font-size: clamp(36px, 5vw, 52px);
+            color: var(--white);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 0;
+            text-align: center;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+        }
+
+        #nm-seo-page h2 {
+            font-family: inherit;
+            font-size: clamp(28px, 4vw, 35px);
+            color: var(--text-main);
+            font-weight: 700;
+            margin: 0 0 24px 0;
+            line-height: 1.3;
+        }
+
+        #nm-seo-page h3 {
+            font-family: inherit;
+            font-size: 22px;
+            color: var(--text-main);
+            margin-top: 0;
+            margin-bottom: 16px;
+        }
+
+        #nm-seo-page p {
+            margin: 0 0 16px 0;
+            font-size: 17px;
+            color: var(--text-light);
+            font-family: inherit;
+        }
+
+        #nm-seo-page .nm-img-fluid {
+            width: 100%;
+            height: auto; 
+            max-height: 400px; 
+            object-fit: cover; 
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: block;
+        }
+
+        #nm-seo-page .hero-title-section {
+            position: relative;
+            background-color: var(--brand-primary);
+            /* Increased minimum height from 500px to 650px */
+            min-height: 650px;
+            /* Adjusted padding to visually center the content within the taller section */
+            padding: 120px 24px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            width: 100%; /* Force full width */
+        }
+        
+        #nm-seo-page .hero-title-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://www.assets.ford.com/adobe/assets/urn:aaid:aem:e66fd8eb-5b77-4421-8e30-9ac337991d1f/as/26_FRD_F15_51106_XLT.webp?max-quality=75&crop-names=1_3x2&width=1920') center center / cover no-repeat;
+            z-index: 0;
+        }
+
+        #nm-seo-page .hero-title-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5));
+            z-index: 1;
+        }
+
+        #nm-seo-page .hero-title-section .container {
+            position: relative;
+            z-index: 2;
+        }
+        
+        @media (min-width: 992px) {
+             #nm-seo-page .hero-title-section {
+                 /* Increased desktop minimum height from 500px to 750px */
+                 min-height: 750px;
+                 padding: 160px 24px;
+             }
+        }
+
+        #nm-seo-page .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+
+        /* Buttons get the blue color */
+        #nm-seo-page .nm-btn {
+            display: inline-block;
+            background-color: var(--brand-primary);
+            color: var(--white);
+            padding: 14px 36px;
+            border-radius: 4px;
+            font-size: 18px;
+            font-family: inherit;
+            font-weight: 700;
+            text-transform: uppercase;
+            text-align: center;
+            text-decoration: none;
+            border: 2px solid var(--brand-primary);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        #nm-seo-page .nm-btn:hover {
+            background-color: var(--text-main); 
+            color: var(--white);
+            border-color: var(--text-main);
+        }
+
+        #nm-seo-page .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 40px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+
+        #nm-seo-page .comparison-table {
+            width: 100%;
+            min-width: 800px;
+            border-collapse: collapse;
+            background-color: var(--white);
+        }
+
+        #nm-seo-page .comparison-table th, 
+        #nm-seo-page .comparison-table td {
+            padding: 20px 24px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            font-size: 16px;
+            font-family: inherit;
+            color: var(--text-main);
+        }
+
+        #nm-seo-page .comparison-table th {
+            background-color: var(--brand-primary);
+            color: var(--white);
+            font-weight: 700;
+            vertical-align: middle;
+            font-family: inherit;
+        }
+
+        #nm-seo-page .comparison-table th:first-child {
+            text-align: left;
+            font-size: 22px;
+        }
+
+        #nm-seo-page .comparison-table td:first-child {
+            font-weight: 700;
+            text-align: left;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            width: 25%;
+        }
+
+        #nm-seo-page .comparison-table td:nth-child(2) {
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        
+        #nm-seo-page .comp-box {
+            background: var(--white);
+            padding: 40px 32px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            border: 2px solid transparent; /* Prepare for outline hover */
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+        }
+
+        #nm-seo-page .comp-box.primary:hover {
+            border-color: var(--brand-primary);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: scale(1.03);
+        }
+
+        #nm-seo-page .comp-box.competitor:hover {
+            border-color: var(--text-light);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: scale(1.03);
+        }
+
+        #nm-seo-page .comp-img {
+            width: 100%;
+            height: 200px;
+            min-height: 200px; /* Maintains equal layout structure even if image URL is blocked/broken */
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: block;
+            background-color: var(--border); /* Gray background if image fails */
+            color: var(--text-light); /* Font color for broken image alt text */
+            font-size: 14px;
+            line-height: 1.4;
+            font-family: inherit;
+        }
+        
+        #nm-seo-page .comp-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            flex-grow: 1; /* Pushes content down to keep cards even if content varies */
+        }
+
+        #nm-seo-page .comp-box ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 16px;
+            color: var(--text-light);
+            font-family: inherit;
+        }
+
+        #nm-seo-page .comp-box.primary ul li::before {
+            content: '•';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            color: var(--brand-primary);
+            font-weight: bold;
+        }
+
+        #nm-seo-page .comp-box.competitor ul li::before {
+            content: '•';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            color: var(--text-light);
+            font-weight: bold;
+        }
+
+        #nm-seo-page .faq-container {
+            margin-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        #nm-seo-page details {
+            border-bottom: 1px solid var(--border);
+        }
+
+        #nm-seo-page summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            font-size: 19px;
+            font-family: inherit;
+            font-weight: 600;
+            color: var(--text-main);
+            cursor: pointer;
+            list-style: none;
+            transition: color 0.2s ease;
+        }
+
+        #nm-seo-page summary::-webkit-details-marker {
+            display: none;
+        }
+
+        #nm-seo-page summary::after {
+            content: "+";
+            font-size: 28px;
+            font-weight: 300;
+            color: var(--brand-primary);
+            transition: transform 0.3s ease;
+            margin-left: 16px;
+            line-height: 1;
+        }
+
+        #nm-seo-page details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        #nm-seo-page .faq-answer {
+            padding: 0 40px 24px 0;
+        }
+
+        #nm-seo-page .faq-answer p {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        #nm-seo-page .h2-line {
+        display: block;
+        }
+        
+</style>
+
+<article id="nm-seo-page">
+
+    <header id="hero" class="hero-title-section">
+        <div class="container">
+            <h1 class="title-hero">2026 Ford F-150 vs. 2026 RAM 1500 <br />in Huron, SD</h1>
+            <div class="hero-buttons">
+                <a href="https://www.iversonford.com/new-vehicles/f-150/?_dFR%5Bmake%5D%5B0%5D=Ford&_dFR%5Bmodel_slug%5D%5B0%5D=F-150&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026" class="nm-btn">View Inventory</a>
+                <a href="https://www.iversonford.com/contact-us/" class="nm-btn">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="preamble">
+        <div class="container" style="text-align: center;">
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">The 2026 Ford F-150 and 2026 RAM 1500 give Huron-area truck shoppers two full-size pickups with multiple powertrains, towing capability, flexible cab configurations, and available technology for work and recreation. The F-150 offers a 2.7-liter EcoBoost V6 producing 325 horsepower and 400 lb-ft of torque, while the RAM 1500 features a 3.6-liter Pentastar V6 producing 305 horsepower and 269 lb-ft. Both offer more powerful engines, with maximum towing capacities of 13,500 pounds for the F-150 and 11,610 pounds for the RAM 1500 when properly equipped. At Iverson Ford, drivers can explore available 2026 F-150 models in Huron, South Dakota.</p>
+        </div>
+    </section>
+
+    <section id="key-highlights" class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford F-150 and 2026 RAM 1500 <span class="h2-line">Key Highlights</span></h2>
+            
+            <div class="table-responsive">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>2026 Ford F-150</th>
+                            <th>2026 RAM 1500</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Standard engine</td>
+                            <td>2.7L EcoBoost V6</td>
+                            <td>3.6L Pentastar V6</td>
+                        </tr>
+                        <tr>
+                            <td>Standard output</td>
+                            <td>325 hp / 400 lb-ft</td>
+                            <td>305 hp / 269 lb-ft</td>
+                        </tr>
+                        <tr>
+                            <td>Available V8</td>
+                            <td>5.0L V8</td>
+                            <td>5.7L HEMI V8</td>
+                        </tr>
+                        <tr>
+                            <td>Maximum available output</td>
+                            <td>720 hp / 640 lb-ft</td>
+                            <td>540 hp / 521 lb-ft</td>
+                        </tr>
+                        <tr>
+                            <td>Transmission</td>
+                            <td>10-speed automatic</td>
+                            <td>8-speed automatic</td>
+                        </tr>
+                        <tr>
+                            <td>Maximum towing</td>
+                            <td>13,500 lbs.</td>
+                            <td>11,610 lbs.</td>
+                        </tr>
+                        <tr>
+                            <td>Maximum payload</td>
+                            <td>2,440 lbs.</td>
+                            <td>2,360 lbs.</td>
+                        </tr>
+                        <tr>
+                            <td>Cab configurations</td>
+                            <td>Regular Cab, SuperCab, SuperCrew</td>
+                            <td>Quad Cab and Crew Cab</td>
+                        </tr>
+                        <tr>
+                            <td>Infotainment</td>
+                            <td>SYNC 4</td>
+                            <td>Uconnect 5</td>
+                        </tr>
+                        <tr>
+                            <td>Off-road models</td>
+                            <td>Tremor, Raptor, Raptor R</td>
+                            <td>Rebel and RHO</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="text-align: center; max-width: 900px; margin: 16px auto 0 auto; font-style: italic;">Specifications vary by engine, drivetrain, cab, bed, and installed equipment.</p>
+        </div>
+    </section>
+
+    <section id="powertrain">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford F-150 Delivers Versatile Engine Performance</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The 2026 F-150 combines its available engine lineup with a 10-speed automatic transmission to support different driving and hauling requirements. Its standard 2.7-liter EcoBoost V6 generates 325 horsepower and 400 lb-ft of torque.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box primary">
+                    <img src="https://www.assets.ford.com/adobe/assets/urn:aaid:aem:add020b4-cdb9-4cd6-96f6-810172208c75/as/26_FRD_F15_64541.webp?max-quality=75&crop-names=1_3x2&width=1920" alt="2026 Ford F-150 Provides Key Performance Features" class="comp-img" loading="lazy">
+                    <h3>2026 Ford F-150 Provides Key Performance Features</h3>
+                    <ul>
+                        <li>2.7L EcoBoost V6 produces 325 hp and 400 lb-ft.</li>
+                        <li>3.5L EcoBoost V6 produces 400 hp and 500 lb-ft.</li>
+                        <li>5.0L V8 produces 400 hp and 410 lb-ft.</li>
+                        <li>Available PowerBoost hybrid produces 420 hp and 570 lb-ft.</li>
+                        <li>10-speed automatic transmission.</li>
+                        <li>Maximum towing reaches 13,500 pounds when properly equipped.</li>
+                        <li>Maximum payload reaches 2,440 pounds on properly configured models.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://tmna.aemassets.toyota.com/is/image/toyota/toyota/vehicles/2026/4runner/galleries/FRN_MY26_0024_V001.png:tcom_gallery_1x1?ts=1791408176907&amp;fmt=jpg&amp;fit=crop&amp;dpr=on,2" alt="2026 RAM 1500 Performance Features" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">2026 RAM 1500 Performance Features</h3>
+                    <ul>
+                        <li>3.6L Pentastar V6 produces 305 hp and 269 lb-ft.</li>
+                        <li>Available 5.7L HEMI V8 produces 395 hp and 410 lb-ft.</li>
+                        <li>3.0L Hurricane inline-six produces 420 hp and 469 lb-ft.</li>
+                        <li>High-output Hurricane produces 540 hp and 521 lb-ft.</li>
+                        <li>Eight-speed automatic transmission.</li>
+                        <li>Maximum towing reaches 11,610 pounds when properly equipped.</li>
+                        <li>Maximum payload reaches 2,360 pounds.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="utility" class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford F-150 Provides Flexible Work and Cargo Capability</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The F-150 offers Regular Cab, SuperCab, and SuperCrew configurations, with bed choices varying by model. Its available towing equipment and Pro Power Onboard system support drivers who transport equipment, tow trailers, or need electricity for compatible tools and devices.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box primary">
+                    <img src="https://www.assets.ford.com/adobe/assets/urn:aaid:aem:7e9e65da-dc4f-4f46-a88f-9e2fed187278/as/FRDNTRKT0016_Ford_F-Series_W2_3W0A7752_01_K_RGB.webp?max-quality=75&crop-names=1_16x9&width=1920" alt="2026 Ford F-150 Combines Utility and Hauling Features" class="comp-img" loading="lazy">
+                    <h3>2026 Ford F-150 Combines Utility and Hauling Features</h3>
+                    <ul>
+                        <li>Regular Cab, SuperCab, and SuperCrew configurations.</li>
+                        <li>Maximum towing capacity of 13,500 pounds.</li>
+                        <li>Maximum payload capacity of 2,440 pounds.</li>
+                        <li>Available Pro Power Onboard electrical power.</li>
+                        <li>Available trailer-assistance technology.</li>
+                        <li>Tremor and Raptor models with specialized off-road equipment.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://cdn.phototourl.com/member/2026-10-15-e157f475-9a10-4db9-a3e0-8897c21d08b1.webp" alt="2026 RAM 1500 Utility Features" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">2026 RAM 1500 Utility Features</h3>
+                    <ul>
+                        <li>Quad Cab and Crew Cab configurations.</li>
+                        <li>Maximum towing capacity of 11,610 pounds.</li>
+                        <li>Maximum payload capacity of 2,360 pounds.</li>
+                        <li>Available Active-Level Four Corner Air Suspension on select models.</li>
+                        <li>Available trailer-related technology.</li>
+                        <li>Rebel and RHO off-road models.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="technology">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford F-150 Integrates Digital Technology</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The F-150 uses Ford SYNC 4 infotainment technology to provide access to vehicle information, entertainment, and compatible smartphone features. Depending on configuration, drivers can also choose additional camera technology, hands-free highway driving assistance, and onboard electrical power.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box primary">
+                    <img src="https://www.assets.ford.com/adobe/assets/urn:aaid:aem:e3d2ce7c-f580-412f-8491-681e04c9adfa/as/25_FRD_F15_49152_KingRanch.webp?max-quality=75&crop-names=1_16x7&width=1920" alt="2026 Ford F-150 Technology Highlights" class="comp-img" loading="lazy">
+                    <h3>2026 Ford F-150 Technology Highlights</h3>
+                    <ul>
+                        <li>SYNC 4 infotainment system.</li>
+                        <li>Available BlueCruise hands-free highway driving.</li>
+                        <li>Available 360-degree camera.</li>
+                        <li>Available Pro Power Onboard.</li>
+                        <li>Available driver-assistance technologies.</li>
+                        <li>Available towing and trailer-monitoring features.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/2026/ram-1500/gallery/desktop/my26-ram-1500-gallery-pillar-thumbnail6-desktop.jpg.image.1440.jpg" alt="2026 RAM 1500 Technology Features" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">2026 RAM 1500 Technology Features</h3>
+                    <ul>
+                        <li>Uconnect 5 infotainment system.</li>
+                        <li>Available large-format touchscreen displays.</li>
+                        <li>Available digital instrument cluster.</li>
+                        <li>Available trailer-assistance technology.</li>
+                        <li>Available driver-assistance features.</li>
+                        <li>Available four-corner air suspension on select configurations.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work-recreation">
+    <div class="container" style="text-align: center;">
+        <h2 style="text-align: center;">2026 Ford F-150 Supports Huron-Area Work and Recreation</h2>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">The F-150's engine choices, available four-wheel drive, towing capacity, and flexible cab and bed configurations suit a range of South Dakota driving needs. Drivers can use the truck for hauling supplies, transporting work equipment, towing recreational trailers, and traveling between Huron, Mitchell, Aberdeen, and nearby rural communities.</p>
+    </div>
+</section>
+
+    <section id="expert-reviews" class="bg-light-section">
+    <div class="container" style="text-align: center;">
+        <h2 style="text-align: center;">What Do Automotive Experts Say About the 2026 Ford F-150?</h2>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">Car and Driver highlights the F-150's broad engine selection and versatility across different truck configurations.</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-style: italic; font-size: 19px;">"Ford's full-size pickup comes very close to being all things to all people."</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; color: var(--text-light);">Source: <a href="https://www.caranddriver.com/ford/f-150" target="_blank" style="color: var(--text-light); text-decoration: underline;">Car and Driver, Ford F-150 Review</a>.</p>
+    </div>
+</section>
+
+    <section id="owner-reviews">
+    <div class="container" style="text-align: center;">
+        <h2 style="text-align: center;">What Are 2026 Ford F-150 Owners Saying?</h2>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">A 2026 Ford F-150 owner writing on Cars.com praised the truck's power, comfort, and available features after driving it for the first few hundred miles.</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-style: italic; font-size: 19px;">"It is very comfortable and powerful. I like the ruby red color. We've only put a couple hundred miles on it so far, but everything works great."</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; color: var(--text-light);">Source: <a href="https://www.cars.com/research/ford-f_150-2026/consumer-reviews/" target="_blank" style="color: var(--text-light); text-decoration: underline;">Cars.com, 2026 Ford F-150 Consumer Reviews</a></p>
+    </div>
+</section>
+
+    <section id="faq" class="bg-light-section">
+        <div class="container">
+            <h2>FAQs</h2>
+            <div class="faq-container">
+                <details>
+                    <summary>How much horsepower does the 2026 Ford F-150 produce?</summary>
+                    <div class="faq-answer"><p>The standard 2.7L EcoBoost V6 produces 325 horsepower and 400 lb-ft of torque. Other engines provide different output levels, including the available 5.0L V8 and PowerBoost hybrid.</p></div>
+                </details>
+
+                <details>
+                    <summary>How does the F-150 compare with the RAM 1500 for towing?</summary>
+                    <div class="faq-answer"><p>The F-150 can tow up to 13,500 pounds, while the RAM 1500 can tow up to 11,610 pounds when each is properly equipped.</p></div>
+                </details>
+
+                <details>
+                    <summary>Does the 2026 Ford F-150 offer a V8 engine?</summary>
+                    <div class="faq-answer"><p>Yes. The available 5.0-liter V8 produces 400 horsepower and 410 lb-ft of torque.</p></div>
+                </details>
+
+                <details>
+                    <summary>Is a hybrid available for the 2026 Ford F-150?</summary>
+                    <div class="faq-answer"><p>Yes. The available PowerBoost hybrid produces 420 horsepower and 570 lb-ft of torque.</p></div>
+                </details>
+
+                <details>
+                    <summary>How much payload can the 2026 Ford F-150 carry?</summary>
+                    <div class="faq-answer"><p>Maximum payload reaches 2,440 pounds on a properly configured model. Actual capacity depends on the truck's equipment and configuration.</p></div>
+                </details>
+
+                <details>
+                    <summary>What technology is available in the 2026 Ford F-150?</summary>
+                    <div class="faq-answer"><p>Features include SYNC 4, available BlueCruise, a 360-degree camera, and Pro Power Onboard, depending on configuration.</p></div>
+                </details>
+
+                <details style="border-bottom: none;">
+                    <summary>Where can I find the 2026 Ford F-150 in Huron, SD?</summary>
+                    <div class="faq-answer"><p>Iverson Ford serves Huron and surrounding South Dakota communities. Contact our team to check current inventory and arrange a test drive.</p></div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta">
+        <div class="container" style="text-align: center;">
+            <h2 style="text-align: center;">We Help Huron Drivers Explore the 2026 Ford F-150</h2>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">At Iverson Ford, we help drivers compare the 2026 F-150's engine options, towing and payload ratings, cab configurations, technology, and available four-wheel drive. Our team can assist with reviewing available inventory, arranging a test drive, discussing financing, and evaluating trade-in options.</p>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">Visit Iverson Ford in Huron, South Dakota, to explore available F-150 models and find a configuration that suits your work, hauling, and driving needs.</p>
+            <div class="hero-buttons" style="margin-top: 32px;">
+                <a href="https://www.iversonford.com/new-vehicles/f-150/?_dFR%5Bmake%5D%5B0%5D=Ford&_dFR%5Bmodel_slug%5D%5B0%5D=F-150&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026" class="nm-btn">View Inventory</a>
+                <a href="https://www.iversonford.com/contact-us/" class="nm-btn">Contact Us</a>
+            </div>
+        </div>
+    </section>
+    
+    <section id="map" style="padding: 0;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2853.697799280525!2d-98.2155852!3d44.3367146!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8787be81332af5c3%3A0x71839b7e52a31da3!2sIverson%20Ford!5e0!3m2!1sen!2sus!4v1792074545177!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Iverson Ford Location Map"></iframe>
+    </section>
+
+</article>

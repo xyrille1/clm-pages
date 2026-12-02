@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iverson Auto Group — Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!--
+  Brand notes (Iverson Auto Group brand guideline, reconstructed 2026-10-19):
+  - --brand-primary set to #000000 fallback: the guideline records no declared Iverson
+    colour; #007EB0 / #15679B are Dealer Inspire --primary fallbacks, not brand values (OI-03).
+  - Brand faces loaded on site: Phudu (likely headings), Plus Jakarta Sans (likely body).
+    Sitemap UI keeps Inter + JetBrains Mono as an internal tool.
+  - Platform: Dealer Inspire (WordPress, DealerInspireCommonTheme).
+-->
+<style>
+:root {
+  --brand-primary: #000000;
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #5a5a5a;
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="sitemap-header">
+  <h1>Iverson Auto Group</h1>
+  <p>Visual Sitemap &middot; iversonauto.com &middot; Dealer Inspire (WordPress) &middot; Generated 2026-10-19</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>553</strong> total URLs</div>
+  <div class="stat"><strong>77</strong> structural pages</div>
+  <div class="stat"><strong>30</strong> blog posts</div>
+  <div class="stat"><strong>298</strong> new VDPs</div>
+  <div class="stat"><strong>147</strong> used VDPs</div>
+  <div class="stat"><strong>0</strong> certified VDPs</div>
+  <div class="stat"><strong>4</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <!-- NEW VEHICLES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+          <div class="node-id">1.1</div>
+          <div class="node-name">New Vehicles</div>
+          <div class="node-path">/new-vehicles/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')" title="Click to annotate">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">Chrysler</div>
+          <div class="node-path">/new-vehicles/chrysler/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')" title="Click to annotate">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">Dodge</div>
+          <div class="node-path">/new-vehicles/dodge/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')" title="Click to annotate">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name">Jeep</div>
+          <div class="node-path">/new-vehicles/jeep/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')" title="Click to annotate">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name">Ram</div>
+          <div class="node-path">/new-vehicles/ram/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.5')" title="Click to annotate">
+          <div class="node-id">1.1.5</div>
+          <div class="node-name">Ford</div>
+          <div class="node-path">/new-vehicles/ford/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.6')" title="Click to annotate">
+          <div class="node-id">1.1.6</div>
+          <div class="node-name">Trucks</div>
+          <div class="node-path">/new-vehicles/trucks/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.7')" title="Click to annotate">
+          <div class="node-id">1.1.7</div>
+          <div class="node-name">SUVs</div>
+          <div class="node-path">/new-vehicles/suvs/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.8')" title="Click to annotate">
+          <div class="node-id">1.1.8</div>
+          <div class="node-name">Cars</div>
+          <div class="node-path">/new-vehicles/cars/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.9')" title="Click to annotate">
+          <div class="node-id">1.1.9</div>
+          <div class="node-name">Compacts</div>
+          <div class="node-path">/new-vehicles/compacts/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.10')" title="Click to annotate">
+          <div class="node-id">1.1.10</div>
+          <div class="node-name">Coupes</div>
+          <div class="node-path">/new-vehicles/coupes/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.11')" title="Click to annotate">
+          <div class="node-id">1.1.11</div>
+          <div class="node-name">Convertibles</div>
+          <div class="node-path">/new-vehicles/convertibles/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.12')" title="Click to annotate">
+          <div class="node-id">1.1.12</div>
+          <div class="node-name">Vans</div>
+          <div class="node-path">/new-vehicles/vans/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.13')" title="Click to annotate">
+          <div class="node-id">1.1.13</div>
+          <div class="node-name">New Vehicle Specials</div>
+          <div class="node-path">/new-vehicles/new-vehicle-specials/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.14')" title="Click to annotate">
+          <div class="node-id">1.1.14</div>
+          <div class="node-name">All Vehicles</div>
+          <div class="node-path">/all-vehicles/</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>298</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/inventory/new-{year}-{make}-{model}-{trim}-{vin}/</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRE-OWNED VEHICLES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+          <div class="node-id">1.2</div>
+          <div class="node-name">Pre-Owned Vehicles</div>
+          <div class="node-path">/used-vehicles/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')" title="Click to annotate">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">Used Cars</div>
+          <div class="node-path">/used-vehicles/used-cars/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')" title="Click to annotate">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">Used SUVs</div>
+          <div class="node-path">/used-vehicles/used-suvs/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')" title="Click to annotate">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">Used Trucks</div>
+          <div class="node-path">/used-vehicles/used-trucks/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3.1')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.2.3.1</div>
+          <div class="node-name">Used Diesel Trucks</div>
+          <div class="node-path">/used-vehicles/used-trucks/used-diesel-truck/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')" title="Click to annotate">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">Used Ram</div>
+          <div class="node-path">/used-vehicles/used-ram/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')" title="Click to annotate">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">Used Jeep</div>
+          <div class="node-path">/used-vehicles/used-jeep/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.6')" title="Click to annotate">
+          <div class="node-id">1.2.6</div>
+          <div class="node-name">Used Ford</div>
+          <div class="node-path">/used-vehicles/used-ford/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.7')" title="Click to annotate">
+          <div class="node-id">1.2.7</div>
+          <div class="node-name">Priced Under $20K</div>
+          <div class="node-path">/used-vehicles/priced-under-20k/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.8')" title="Click to annotate">
+          <div class="node-id">1.2.8</div>
+          <div class="node-name">Pre-Owned Specials</div>
+          <div class="node-path">/used-vehicles/pre-owned-vehicle-specials/</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>147</strong> pre-owned vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/inventory/used-{year}-{make}-{model}-{trim}-{vin}/</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- POWERSPORTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+          <div class="node-id">1.3</div>
+          <div class="node-name">Powersports</div>
+          <div class="node-path">/powersports/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')" title="Click to annotate">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">Trailer Sales</div>
+          <div class="node-path">/trailer-sales/</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESEARCH -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+          <div class="node-id">1.4</div>
+          <div class="node-name">Research</div>
+          <div class="node-path">/manufacturer-research/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')" title="Click to annotate">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">Models Sitemap</div>
+          <div class="node-path">/models-sitemap/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')" title="Click to annotate">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Comparisons Sitemap</div>
+          <div class="node-path">/comparisons-sitemap/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')" title="Click to annotate">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">Vehicle Finder Service</div>
+          <div class="node-path">/vehicle-finder-service/</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINANCE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+          <div class="node-id">1.5</div>
+          <div class="node-name">Finance</div>
+          <div class="node-path">/finance/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')" title="Click to annotate">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">Payment Calculator</div>
+          <div class="node-path">/payment-calculator/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')" title="Click to annotate">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">Car Buying Tips</div>
+          <div class="node-path">/finance/car-buying-tips/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2.1')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.5.2.1</div>
+          <div class="node-name">How to Buy a New Car</div>
+          <div class="node-path">/finance/car-buying-tips/how-to-buy-a-new-car/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2.2')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.5.2.2</div>
+          <div class="node-name">How to Buy a Used Car</div>
+          <div class="node-path">/finance/car-buying-tips/how-to-buy-a-used-car/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2.3')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.5.2.3</div>
+          <div class="node-name">Should I Buy or Lease?</div>
+          <div class="node-path">/finance/car-buying-tips/should-i-buy-or-lease/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2.4')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.5.2.4</div>
+          <div class="node-name">Trade In a Financed Car</div>
+          <div class="node-path">/finance/car-buying-tips/can-you-trade-in-a-financed-car/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2.5')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.5.2.5</div>
+          <div class="node-name">Good Mileage on a Used Car</div>
+          <div class="node-path">/finance/car-buying-tips/what-is-good-mileage-on-a-used-car/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2.6')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.5.2.6</div>
+          <div class="node-name">AWD vs 4WD</div>
+          <div class="node-path">/finance/car-buying-tips/whats-the-difference-between-awd-4wd/</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SELL / TRADE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+          <div class="node-id">1.6</div>
+          <div class="node-name">Sell / Trade</div>
+          <div class="node-path">/value-your-trade/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')" title="Click to annotate">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">Value Your Trade: CDJR Mitchell</div>
+          <div class="node-path">/value-your-trade-cdjr-mitchell/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')" title="Click to annotate">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">Value Your Trade: CDJR Huron</div>
+          <div class="node-path">/value-your-trade-cdjr-huron/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')" title="Click to annotate">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Value Your Trade: Ford Huron</div>
+          <div class="node-path">/value-your-trade-ford-huron/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')" title="Click to annotate">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">Value Your Trade: Powersports</div>
+          <div class="node-path">/value-your-trade-iverson-powersports/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.5')" title="Click to annotate">
+          <div class="node-id">1.6.5</div>
+          <div class="node-name">Sell Us Your Car</div>
+          <div class="node-path">/sell-us-your-car/</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICE &AMP; PARTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+          <div class="node-id">1.7</div>
+          <div class="node-name">Service &amp; Parts</div>
+          <div class="node-path">/service/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')" title="Click to annotate">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">Service Specials</div>
+          <div class="node-path">/service/service-specials/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')" title="Click to annotate">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Schedule Service: Mitchell</div>
+          <div class="node-path">/service/schedule-service-mitchell/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')" title="Click to annotate">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Schedule Service: Huron</div>
+          <div class="node-path">/service/schedule-service-huron/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')" title="Click to annotate">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Service &amp; Parts Tips</div>
+          <div class="node-path">/service/service-and-parts-tips/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4.1')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.7.4.1</div>
+          <div class="node-name">Winter Driving Tips</div>
+          <div class="node-path">/service/service-and-parts-tips/winter-driving-tips/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4.2')" title="Click to annotate" style="margin-left:14px;">
+          <div class="node-id">1.7.4.2</div>
+          <div class="node-name">Fuel-Efficient Driving</div>
+          <div class="node-path">/service/service-and-parts-tips/how-to-be-fuel-efficient-when-driving/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')" title="Click to annotate">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">Parts</div>
+          <div class="node-path">/parts/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')" title="Click to annotate">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">Detail Services</div>
+          <div class="node-path">/detail-services/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')" title="Click to annotate">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">Auto Body Repair</div>
+          <div class="node-path">/auto-body-repair/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.8')" title="Click to annotate">
+          <div class="node-id">1.7.8</div>
+          <div class="node-name">ABRA Auto Body of Mitchell</div>
+          <div class="node-path">/abra-auto-body-of-mitchell/</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RENTALS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+          <div class="node-id">1.8</div>
+          <div class="node-name">Rentals</div>
+          <div class="node-path">/rental-cars/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')" title="Click to annotate">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">New Reservation: Mitchell</div>
+          <div class="node-path">/new-reservation-mitchell/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')" title="Click to annotate">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">New Reservation: Huron</div>
+          <div class="node-path">/new-reservation-huron/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')" title="Click to annotate">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">Manage Reservations: Mitchell</div>
+          <div class="node-path">/manage-reservations-mitchell/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.4')" title="Click to annotate">
+          <div class="node-id">1.8.4</div>
+          <div class="node-name">Manage Reservations: Huron</div>
+          <div class="node-path">/manage-reservations-huron/</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.9')" title="Click to annotate">
+          <div class="node-id">1.9</div>
+          <div class="node-name">About Us</div>
+          <div class="node-path">/about-us/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.9.1')" title="Click to annotate">
+          <div class="node-id">1.9.1</div>
+          <div class="node-name">Staff</div>
+          <div class="node-path">/about-us/staff/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.2')" title="Click to annotate">
+          <div class="node-id">1.9.2</div>
+          <div class="node-name">Reviews</div>
+          <div class="node-path">/about-us/reviews/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.3')" title="Click to annotate">
+          <div class="node-id">1.9.3</div>
+          <div class="node-name">Customer Testimonials</div>
+          <div class="node-path">/about-us/customer-testimonials/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.4')" title="Click to annotate">
+          <div class="node-id">1.9.4</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contact-us/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.5')" title="Click to annotate">
+          <div class="node-id">1.9.5</div>
+          <div class="node-name">Careers</div>
+          <div class="node-path">/careers/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.6')" title="Click to annotate">
+          <div class="node-id">1.9.6</div>
+          <div class="node-name">In the Community</div>
+          <div class="node-path">/in-the-community/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.7')" title="Click to annotate">
+          <div class="node-id">1.9.7</div>
+          <div class="node-name">Request a Sponsorship</div>
+          <div class="node-path">/request-a-sponsorship/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.8')" title="Click to annotate">
+          <div class="node-id">1.9.8</div>
+          <div class="node-name">AI Discovery Page</div>
+          <div class="node-path">/ai-discovery-page/</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.10')" title="Click to annotate">
+          <div class="node-id">1.10</div>
+          <div class="node-name">Blog</div>
+          <div class="node-path">/blog/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.10.1')" title="Click to annotate">
+          <div class="node-id">1.10.1</div>
+          <div class="node-name">New Model Spotlights</div>
+          <div class="node-path">/{year}-{make}-{model}-…/</div>
+          <span class="node-badge">16 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.2')" title="Click to annotate">
+          <div class="node-id">1.10.2</div>
+          <div class="node-name">Head-to-Head Comparisons</div>
+          <div class="node-path">/…-vs-…/</div>
+          <span class="node-badge">5 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.3')" title="Click to annotate">
+          <div class="node-id">1.10.3</div>
+          <div class="node-name">Pre-Owned Inventory Posts</div>
+          <div class="node-path">/…used-…/</div>
+          <span class="node-badge">9 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.4')" title="Click to annotate">
+          <div class="node-id">1.10.4</div>
+          <div class="node-name">Blog Posts Sitemap</div>
+          <div class="node-path">/blog-posts-sitemap/</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <!-- ── UTILITY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Utility &amp; Footer Pages</span>
+  </div>
+  <div class="footer-section">
+    <h3>Legal &amp; Navigation</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/sitemap/</span>
+      <span class="footer-tag">/terms-of-use/</span>
+      <span class="footer-tag">/privacy-policy/</span>
+    </div>
+    <h3>Geo Sitemap (KML Feed)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/dealer-inspire-inventory/locations_kml</span>
+    </div>
+    <h3>Events Sitemap</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">events-sitemap.xml (0 URLs, empty)</span>
+    </div>
+  </div>
+
+  <!-- ── BLOG POSTS ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Blog Posts &mdash; 30 Articles</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Model Spotlights &mdash; 16 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/learn-more-about-the-2024-ford-explorer-available-at-iverson-auto-group-in-mitchell-sd/</span>
+      <span class="footer-tag">/unveiling-the-power-packed-excellence-of-the-2024-ram-1500/</span>
+      <span class="footer-tag">/explore-the-2024-jeep-grand-cherokee-for-sale-in-mitchell-sd/</span>
+      <span class="footer-tag">/upgrade-your-hauls-with-the-2023-ford-f-150/</span>
+      <span class="footer-tag">/explore-and-test-drive-the-latest-2025-ram-1500-at-iverson-auto-group-in-mitchell-sd/</span>
+      <span class="footer-tag">/new-2023-ford-edge-in-mitchell-sd/</span>
+      <span class="footer-tag">/get-behind-the-wheel-of-the-bold-new-2024-jeep-renegade-for-sale-here-at-iverson-auto-group/</span>
+      <span class="footer-tag">/unleash-the-future-of-adventure-with-the-2024-jeep-wrangler-4xe/</span>
+      <span class="footer-tag">/explore-the-2024-ram-3500-with-us-at-iverson-auto-group/</span>
+      <span class="footer-tag">/the-2024-ram-3500-delivers-exceptional-power/</span>
+      <span class="footer-tag">/the-2024-ford-edge-is-redefining-excellence-in-style-and-substance-in-mitchell-sd/</span>
+      <span class="footer-tag">/features-of-the-2023-jeep-grand-cherokee/</span>
+      <span class="footer-tag">/potential-details-of-the-2023-jeep-gladiator/</span>
+      <span class="footer-tag">/the-2023-jeep-wrangler-off-roading-excellence-in-mitchell-sd/</span>
+      <span class="footer-tag">/explore-the-2023-ford-f-150-at-iverson-auto-group/</span>
+      <span class="footer-tag">/shop-the-2023-ram-1500-at-iverson-auto-group/</span>
+    </div>
+    <h3>Head-to-Head Comparisons &mdash; 5 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-ram-1500-vs-2023-toyota-tundra/</span>
+      <span class="footer-tag">/the-2023-jeep-grand-cherokee-vs-the-2023-toyota-highlander-which-suv-reigns-supreme/</span>
+      <span class="footer-tag">/the-2023-jeep-wrangler-vs-the-2023-ford-bronco-which-off-road-suv-is-the-better-overall-for-mitchell-sd-shoppers/</span>
+      <span class="footer-tag">/compare-our-new-2023-ford-f-150-to-the-rival-2023-toyota-tundra/</span>
+      <span class="footer-tag">/2022-ram-1500-vs-2022-toyota-tundra-who-comes-out-on-top/</span>
+    </div>
+    <h3>Pre-Owned Inventory Posts &mdash; 9 posts</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/explore-pre-owned-suvs-for-sale-at-iverson-auto-group/</span>
+      <span class="footer-tag">/browse-top-tier-used-trucks-for-sale-in-mitchell-sd/</span>
+      <span class="footer-tag">/used-cadillac-models-for-sale-in-mitchell-sd/</span>
+      <span class="footer-tag">/why-buy-a-used-ford-mustang-from-iverson-auto-group/</span>
+      <span class="footer-tag">/purchasing-used-trucks-in-mitchell-sd/</span>
+      <span class="footer-tag">/used-suv-inventory-for-sale-near-mitchell-sd/</span>
+      <span class="footer-tag">/used-honda-vehicles-for-sale-in-mitchell-sd-at-iverson-auto-group/</span>
+      <span class="footer-tag">/bring-home-a-quality-pre-owned-lexus-from-iverson-auto-group/</span>
+      <span class="footer-tag">/learn-how-a-used-hyundai-can-improve-your-daily-driving/</span>
+    </div>
+  </div>
+
+  <!-- ── VDP SUMMARY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) &mdash; 445 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs &mdash; 298 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Ram (122)</span>
+      <span class="footer-tag">Ford (89)</span>
+      <span class="footer-tag">Jeep (74)</span>
+      <span class="footer-tag">Dodge (6)</span>
+      <span class="footer-tag">Chrysler (6)</span>
+      <span class="footer-tag">H&amp;W Trailer (1)</span>
+    </div>
+    <h3>Used Vehicle VDPs &mdash; 147 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Ram (37)</span>
+      <span class="footer-tag">Ford (33)</span>
+      <span class="footer-tag">Jeep (25)</span>
+      <span class="footer-tag">Chevrolet (20)</span>
+      <span class="footer-tag">Chrysler (7)</span>
+      <span class="footer-tag">Dodge (5)</span>
+      <span class="footer-tag">Kia (4)</span>
+      <span class="footer-tag">GMC (4)</span>
+      <span class="footer-tag">Hyundai (3)</span>
+      <span class="footer-tag">Nissan (3)</span>
+      <span class="footer-tag">Subaru (2)</span>
+      <span class="footer-tag">Lincoln (2)</span>
+      <span class="footer-tag">Pontiac (1)</span>
+      <span class="footer-tag">Toyota (1)</span>
+    </div>
+  </div>
+
+  <!-- ── STORE LOCATIONS ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Store Locations (as displayed on site)</span>
+  </div>
+  <div class="footer-section">
+    <h3>Iverson Auto Group &middot; 4 Stores</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Iverson CDJR, Mitchell &middot; 600 S Burr St, Mitchell, SD 57301 &middot; 605-996-5683</span>
+      <span class="footer-tag">Iverson CDJR, Huron &middot; 2500 Dakota Ave S, Huron, SD 57350 &middot; 605-352-8686</span>
+      <span class="footer-tag">Iverson Ford &middot; 2500 Dakota Ave S, Huron, SD 57350 &middot; 605-352-6464</span>
+      <span class="footer-tag">Iverson Powersports &middot; 680 S Burr St, Mitchell, SD 57301 &middot; 605-996-6282</span>
+    </div>
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

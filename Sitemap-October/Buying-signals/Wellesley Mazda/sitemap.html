@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wellesley Mazda — Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --brand-primary: #000000;
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #5a5a5a;
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header .site-name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+</head>
+<body>
+<!-- Brand note (Wellesley Mazda guideline): brand headings Mazda Type Medium, body Mazda Type Regular. Sitemap UI intentionally keeps Inter + JetBrains Mono. Palette is OEM monochrome, so --brand-primary is #000000. -->
+
+<div class="sitemap-header">
+  <h2 class="site-name">Wellesley Mazda</h2>
+  <p>Visual Sitemap &middot; wellesleymazda.com &middot; Dealer.com (DDC) v9 &middot; Generated 2026-10-19</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>388</strong> total URLs</div>
+  <div class="stat"><strong>145</strong> structural pages</div>
+  <div class="stat"><strong>100</strong> dated blog posts</div>
+  <div class="stat"><strong>184</strong> new VDPs</div>
+  <div class="stat"><strong>33</strong> used VDPs</div>
+  <div class="stat"><strong>26</strong> certified VDPs</div>
+  <div class="stat"><strong>3</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <!-- NEW INVENTORY -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+        <div class="node-id">1.1</div>
+        <div class="node-name">New Inventory</div>
+        <div class="node-path">/new-inventory/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">Featured New</div>
+          <div class="node-path">/featured-vehicles/new.htm</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>184</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/new/Mazda/{year}-Mazda-{model}-boston-{hash}.htm</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAZDA MODELS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+        <div class="node-id">1.2</div>
+        <div class="node-name">Mazda Models</div>
+        <div class="node-path">(section group)</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">CX-5 Configurations &amp; Trims</div>
+          <div class="node-path">/mazda-cx-5-configurations-trims.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">2026 CX-5 Trim Levels</div>
+          <div class="node-path">/2026-mazda-cx-5-trim-levels.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">CX-50</div>
+          <div class="node-path">/mazda-models/new-mazda-cx50.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">CX-70</div>
+          <div class="node-path">/mazda-models/new-mazda-cx70.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">CX-90</div>
+          <div class="node-path">/mazda-models/new-mazda-cx90.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.6')">
+          <div class="node-id">1.2.6</div>
+          <div class="node-name">CX-9 SP</div>
+          <div class="node-path">/mazda-cx9-sp.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.7')">
+          <div class="node-id">1.2.7</div>
+          <div class="node-name">2026 MX-5</div>
+          <div class="node-path">/2026-mazda-mx-5.htm</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRE-OWNED INVENTORY -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+        <div class="node-id">1.3</div>
+        <div class="node-name">Pre-Owned Inventory</div>
+        <div class="node-path">/used-inventory/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">Featured Pre-Owned</div>
+          <div class="node-path">/featured-vehicles/pre-owned.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">Certified Inventory</div>
+          <div class="node-path">/certified-inventory/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">Why Buy Mazda CPO</div>
+          <div class="node-path">/why-buy-mazda-certified-pre-owned.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.4')">
+          <div class="node-id">1.3.4</div>
+          <div class="node-name">Bargain Inventory</div>
+          <div class="node-path">/bargain-inventory/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.5')">
+          <div class="node-id">1.3.5</div>
+          <div class="node-name">KBB Instant Cash Offer</div>
+          <div class="node-path">/kbb/instant-cash-offer.htm</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>33</strong> used vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/used/{make}/{year}-{make}-{model}-boston-{hash}.htm</span>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>26</strong> certified pre-owned detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/certified/Mazda/{year}-Mazda-{model}-boston-{hash}.htm</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINANCE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+        <div class="node-id">1.4</div>
+        <div class="node-name">Finance</div>
+        <div class="node-path">/financing/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">700 Credit Application</div>
+          <div class="node-path">/700-credit-application.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Express Checkout</div>
+          <div class="node-path">/wellesley-mazda-express-checkout.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">Vehicle Protection Products</div>
+          <div class="node-path">/vehicle-protection-products.htm</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICE &amp; PARTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+        <div class="node-id">1.5</div>
+        <div class="node-name">Service &amp; Parts</div>
+        <div class="node-path">(section group)</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">Service Center</div>
+          <div class="node-path">/service/center.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">Mazda Service Center</div>
+          <div class="node-path">/MazdaServiceCenter.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">Schedule Service</div>
+          <div class="node-path">/schedule-service.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.4')">
+          <div class="node-id">1.5.4</div>
+          <div class="node-name">Parts Center</div>
+          <div class="node-path">/parts/center.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.5')">
+          <div class="node-id">1.5.5</div>
+          <div class="node-name">Genuine Mazda Parts</div>
+          <div class="node-path">/GenuineMazdaParts.htm</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPECIALS &amp; INCENTIVES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+        <div class="node-id">1.6</div>
+        <div class="node-name">Specials &amp; Incentives</div>
+        <div class="node-path">/promotions/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">New Vehicle Specials</div>
+          <div class="node-path">/promotions/new/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">Service Specials</div>
+          <div class="node-path">/specials/service.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Parts Specials</div>
+          <div class="node-path">/promotions/parts/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">Mazda Incentives</div>
+          <div class="node-path">/incentives/Mazda/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.5')">
+          <div class="node-id">1.6.5</div>
+          <div class="node-name">Global Incentives</div>
+          <div class="node-path">/global-incentives/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.6')">
+          <div class="node-id">1.6.6</div>
+          <div class="node-name">Global Incentives Search</div>
+          <div class="node-path">/global-incentives-search/index.htm</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT &amp; CONTACT -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+        <div class="node-id">1.7</div>
+        <div class="node-name">About &amp; Contact</div>
+        <div class="node-path">(section group)</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">About Us</div>
+          <div class="node-path">/dealership/about.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Staff</div>
+          <div class="node-path">/dealership/staff.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contact.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Careers</div>
+          <div class="node-path">/careers.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">FAQs</div>
+          <div class="node-path">/faqs.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">How We Are Different</div>
+          <div class="node-path">/how-we-are-different.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">Reviews &amp; Testimonials</div>
+          <div class="node-path">/reviews-and-testimonials.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.8')">
+          <div class="node-id">1.7.8</div>
+          <div class="node-name">COVID-19 Update</div>
+          <div class="node-path">/covid-19-update.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.9')">
+          <div class="node-id">1.7.9</div>
+          <div class="node-name">Privacy Policy</div>
+          <div class="node-path">/privacypolicy/index.htm</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+        <div class="node-id">1.8</div>
+        <div class="node-name">Blog</div>
+        <div class="node-path">/blog/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">Mazda Blog (alt. hub)</div>
+          <div class="node-path">/mazda-blog.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">How Long Should My Brakes Last</div>
+          <div class="node-path">/blog/how-long-should-my-brakes-last.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">Winter-Proof Your Car</div>
+          <div class="node-path">/blog/winter-proof-your-car.htm</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>100</strong> dated blog posts<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/blog/{yyyy}/{month}/{day}/{slug}.htm</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <!-- ── BLOG ARCHIVE ── -->
+  <div class="section-label-wrap">
+    <span class="section-label">Blog Archive — 100 Dated Posts</span>
+  </div>
+  <div class="footer-section">
+    <h3>Posts by Month (2025–2026)</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">2025 Mar (6)</span>
+      <span class="footer-tag">2025 Apr (5)</span>
+      <span class="footer-tag">2025 May (5)</span>
+      <span class="footer-tag">2025 Jun (5)</span>
+      <span class="footer-tag">2025 Jul (5)</span>
+      <span class="footer-tag">2025 Aug (5)</span>
+      <span class="footer-tag">2025 Sep (5)</span>
+      <span class="footer-tag">2025 Oct (5)</span>
+      <span class="footer-tag">2025 Nov (4)</span>
+      <span class="footer-tag">2025 Dec (5)</span>
+      <span class="footer-tag">2026 Jan (5)</span>
+      <span class="footer-tag">2026 Feb (5)</span>
+      <span class="footer-tag">2026 Mar (5)</span>
+      <span class="footer-tag">2026 Apr (5)</span>
+      <span class="footer-tag">2026 May (5)</span>
+      <span class="footer-tag">2026 Jun (5)</span>
+      <span class="footer-tag">2026 Jul (5)</span>
+      <span class="footer-tag">2026 Aug (5)</span>
+      <span class="footer-tag">2026 Sep (5)</span>
+      <span class="footer-tag">2026 Oct (5)</span>
+    </div>
+  </div>
+
+  <!-- ── VDP SUMMARY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) — 243 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs — 184 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">CX-5 (75)</span>
+      <span class="footer-tag">CX-50 Hybrid (36)</span>
+      <span class="footer-tag">CX-30 (27)</span>
+      <span class="footer-tag">CX-50 (26)</span>
+      <span class="footer-tag">CX-90 (11)</span>
+      <span class="footer-tag">Mazda3 Sedan (5)</span>
+      <span class="footer-tag">CX-70 (2)</span>
+      <span class="footer-tag">MX-5 Miata RF (1)</span>
+      <span class="footer-tag">Mazda3 Hatchback (1)</span>
+    </div>
+    <h3>Used Vehicle VDPs — 33 pages (by make)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Mazda (15)</span>
+      <span class="footer-tag">Honda (6)</span>
+      <span class="footer-tag">Toyota (5)</span>
+      <span class="footer-tag">Subaru (2)</span>
+      <span class="footer-tag">BMW (1)</span>
+      <span class="footer-tag">Chevrolet (1)</span>
+      <span class="footer-tag">Kia (1)</span>
+      <span class="footer-tag">Mercedes-Benz (1)</span>
+      <span class="footer-tag">Volkswagen (1)</span>
+    </div>
+    <h3>Certified Pre-Owned VDPs — 26 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">CX-5 (17)</span>
+      <span class="footer-tag">CX-30 (3)</span>
+      <span class="footer-tag">CX-50 (2)</span>
+      <span class="footer-tag">CX-90 (2)</span>
+      <span class="footer-tag">CX-50 Hybrid (1)</span>
+      <span class="footer-tag">CX-70 PHEV (1)</span>
+    </div>
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

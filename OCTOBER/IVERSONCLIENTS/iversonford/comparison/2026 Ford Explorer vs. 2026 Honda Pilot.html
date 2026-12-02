@@ -1,0 +1,921 @@
+<!-- ============================================================
+     SCHEMA 1: LocalBusiness / AutoDealer
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "AutoDealer",
+    "LocalBusiness",
+    "WebPage"
+  ],
+  "@id": "https://www.iversonford.com/#business",
+  "name": "Iverson Ford",
+  "description": "For drivers in Huron, Mitchell, Aberdeen, Redfield, and surrounding South Dakota communities, choosing between these SUVs depends on performance, seating flexibility, cargo space, technology, and travel needs. At Iverson Ford in Huron, we help shoppers explore the Explorer and compare its features with competing three-row SUVs.",
+  "url": "https://www.iversonford.com/",
+  "telephone": "+1-605-352-6464",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2500 Dakota Avenue S.",
+    "addressLocality": "Huron",
+    "addressRegion": "SD",
+    "postalCode": "57350",
+    "addressCountry": "US"
+  },
+  "hasMap": "https://maps.google.com/maps?q=Iverson+Ford+Huron+SD",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Huron"
+    },
+    {
+      "@type": "City",
+      "name": "Mitchell"
+    },
+    {
+      "@type": "City",
+      "name": "Aberdeen"
+    },
+    {
+      "@type": "City",
+      "name": "Redfield"
+    },
+    {
+      "@type": "City",
+      "name": "Sioux Falls"
+    }
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 2: Organization
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.iversonford.com/#organization",
+  "name": "Iverson Ford",
+  "url": "https://www.iversonford.com/",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "telephone": "+1-605-514-0002",
+    "areaServed": "SD"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2500 Dakota Avenue S.",
+    "addressLocality": "Huron",
+    "addressRegion": "SD",
+    "postalCode": "57350",
+    "addressCountry": "US"
+  }
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 3: Vehicle Listing - Car
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Car",
+  "@id": "https://www.iversonford.com/#ford-explorer",
+  "name": "2026 Ford Explorer",
+  "description": "The Explorer pairs its standard 2.3-liter EcoBoost engine with a 10-speed automatic transmission. Drivers seeking additional performance can select the available 3.0-liter EcoBoost V6 on eligible trims. Rear-wheel drive is standard on most configurations, while all-wheel drive is available and standard on the Tremor.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Ford"
+  },
+  "model": "Explorer",
+  "modelDate": "2026",
+  "bodyType": "SUV",
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "Ford"
+  },
+  "driveWheelConfiguration": [
+    "RWD",
+    "AWD"
+  ],
+  "vehicleTransmission": [
+    "10-speed automatic"
+  ],
+  "vehicleEngine": [
+    {
+      "@type": "EngineSpecification",
+      "name": "2.3L EcoBoost I-4",
+      "enginePower": {
+        "@type": "QuantitativeValue",
+        "value": "300",
+        "unitCode": "BHP"
+      },
+      "torque": {
+        "@type": "QuantitativeValue",
+        "value": "310",
+        "unitCode": "F17"
+      }
+    },
+    {
+      "@type": "EngineSpecification",
+      "name": "3.0L EcoBoost V6",
+      "enginePower": {
+        "@type": "QuantitativeValue",
+        "value": "400",
+        "unitCode": "BHP"
+      },
+      "torque": {
+        "@type": "QuantitativeValue",
+        "value": "415",
+        "unitCode": "F17"
+      }
+    }
+  ],
+  "seatingCapacity": {
+    "@type": "QuantitativeValue",
+    "minValue": 6,
+    "maxValue": 7
+  }
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 4: Product + Offer (Dealership Inventory as Product)
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://www.iversonford.com/#explorer-inventory",
+  "name": "New 2026 Ford Explorer Models",
+  "description": "At Iverson Ford, we help drivers compare Explorer trims, engine options, seating arrangements, cargo capacity, towing capability, and available technology. Visit us at 2500 Dakota Avenue S. in Huron, South Dakota, to review available models, arrange a test drive, discuss financing, and explore trade-in options.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Ford"
+  },
+  "category": "New Vehicles"
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 5: BreadcrumbList
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.iversonford.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "2026 Ford Explorer vs. 2026 Honda Pilot"
+    }
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA 6: FAQPage
+============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much horsepower does the 2026 Ford Explorer produce?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The standard 2.3L EcoBoost engine produces 300 horsepower and 310 lb-ft of torque. The available 3.0L EcoBoost V6 generates 400 horsepower and 415 lb-ft."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Explorer towing compare with the Honda Pilot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both SUVs can tow up to 5,000 pounds when properly equipped. Honda specifies this maximum for AWD Pilot models."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the 2026 Ford Explorer offer AWD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. All-wheel drive is available on applicable trims and standard on the Explorer Tremor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many passengers can the 2026 Ford Explorer accommodate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Explorer seats six or seven passengers, depending on its second-row configuration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What technology comes with the 2026 Explorer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard technology includes a 13.2-inch touchscreen, a 12.3-inch digital instrument cluster, and wireless Apple CarPlay® and Android Auto™."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What engine powers the 2026 Honda Pilot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every 2026 Honda Pilot uses a 3.5-liter V6 producing 285 horsepower and 262 lb-ft of torque."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I find the 2026 Ford Explorer in Huron, SD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Iverson Ford is located at 2500 Dakota Avenue S., Huron, SD 57350. Contact our team to check inventory and schedule a test drive."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+        body {
+            /* Prevent horizontal scroll if the negative margins push out too far */
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        #nm-seo-page {
+            --brand-primary: #102B4E; /* Primary brand navy per Iverson Ford brand guideline */
+            --brand-secondary: #333333; 
+            --text-main: #333333; /* Body text per Iverson Ford brand guideline */
+            --text-light: #333333; /* Guideline body-text neutral; guideline greys #A6A6A6/#AFAFAF fail contrast for text */
+            --bg-light: #F4F4F4; /* Light grey per Iverson Ford brand guideline */
+            --white: #FFFFFF;
+            --border: #EEEEEE;
+            --max-width: 1200px;
+            
+            font-family: inherit;
+            color: var(--text-main);
+            line-height: 1.7;
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        #nm-seo-page *, #nm-seo-page *::before, #nm-seo-page *::after {
+            box-sizing: border-box;
+        }
+
+        #nm-seo-page .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        #nm-seo-page section {
+            padding: 64px 0;
+            border-bottom: 1px solid var(--border);
+            width: 100%; /* Ensure sections take full width */
+        }
+
+        #nm-seo-page section:last-child {
+            border-bottom: none;
+        }
+
+        #nm-seo-page .bg-light-section {
+            background-color: var(--bg-light);
+            border-bottom: none;
+            width: 100%; /* Ensure background spans full width */
+        }
+
+        #nm-seo-page .content-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            #nm-seo-page .content-grid.two-col {
+                grid-template-columns: repeat(2, 1fr);
+                align-items: stretch; /* Guaranteed equal height rows */
+            }
+        }
+
+        #nm-seo-page h1 {
+            font-family: inherit;
+            font-size: clamp(36px, 5vw, 52px);
+            color: var(--white);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 0;
+            text-align: center;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+        }
+
+        #nm-seo-page h2 {
+            font-family: inherit;
+            font-size: clamp(28px, 4vw, 35px);
+            color: var(--text-main);
+            font-weight: 700;
+            margin: 0 0 24px 0;
+            line-height: 1.3;
+        }
+
+        #nm-seo-page h3 {
+            font-family: inherit;
+            font-size: 22px;
+            color: var(--text-main);
+            margin-top: 0;
+            margin-bottom: 16px;
+        }
+
+        #nm-seo-page p {
+            margin: 0 0 16px 0;
+            font-size: 17px;
+            color: var(--text-light);
+            font-family: inherit;
+        }
+
+        #nm-seo-page .nm-img-fluid {
+            width: 100%;
+            height: auto; 
+            max-height: 400px; 
+            object-fit: cover; 
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: block;
+        }
+
+        #nm-seo-page .hero-title-section {
+            position: relative;
+            background-color: var(--brand-primary);
+            /* Increased minimum height from 500px to 650px */
+            min-height: 650px;
+            /* Adjusted padding to visually center the content within the taller section */
+            padding: 120px 24px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            width: 100%; /* Force full width */
+        }
+        
+        #nm-seo-page .hero-title-section::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("https://www.assets.ford.com/adobe/assets/urn:aaid:aem:02630ee7-a06e-47ba-aaa2-0505668c117a/as/FMDV0755100_Journey_Key_Visual_5_RED_EXPLORER_HERO_1_00.webp?max-quality=75&crop-names=1_2x1&width=1920"); /* hero image needed: url('...') center center / cover no-repeat */
+            z-index: 0;
+        }
+
+        #nm-seo-page .hero-title-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5));
+            z-index: 1;
+        }
+
+        #nm-seo-page .hero-title-section .container {
+            position: relative;
+            z-index: 2;
+        }
+        
+        @media (min-width: 992px) {
+             #nm-seo-page .hero-title-section {
+                 /* Increased desktop minimum height from 500px to 750px */
+                 min-height: 750px;
+                 padding: 160px 24px;
+             }
+        }
+
+        #nm-seo-page .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+
+        /* Buttons get the blue color */
+        #nm-seo-page .nm-btn {
+            display: inline-block;
+            background-color: var(--brand-primary);
+            color: var(--white);
+            padding: 14px 36px;
+            border-radius: 4px;
+            font-size: 18px;
+            font-family: inherit;
+            font-weight: 700;
+            text-transform: uppercase;
+            text-align: center;
+            text-decoration: none;
+            border: 2px solid var(--brand-primary);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        #nm-seo-page .nm-btn:hover {
+            background-color: var(--text-main); 
+            color: var(--white);
+            border-color: var(--text-main);
+        }
+
+        #nm-seo-page .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            margin: 40px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+
+        #nm-seo-page .comparison-table {
+            width: 100%;
+            min-width: 800px;
+            border-collapse: collapse;
+            background-color: var(--white);
+        }
+
+        #nm-seo-page .comparison-table th, 
+        #nm-seo-page .comparison-table td {
+            padding: 20px 24px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            font-size: 16px;
+            font-family: inherit;
+            color: var(--text-main);
+        }
+
+        #nm-seo-page .comparison-table th {
+            background-color: var(--brand-primary);
+            color: var(--white);
+            font-weight: 700;
+            vertical-align: middle;
+            font-family: inherit;
+        }
+
+        #nm-seo-page .comparison-table th:first-child {
+            text-align: left;
+            font-size: 22px;
+        }
+
+        #nm-seo-page .comparison-table td:first-child {
+            font-weight: 700;
+            text-align: left;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            width: 25%;
+        }
+
+        #nm-seo-page .comparison-table td:nth-child(2) {
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        
+        #nm-seo-page .comp-box {
+            background: var(--white);
+            padding: 40px 32px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            border: 2px solid transparent; /* Prepare for outline hover */
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+        }
+
+        #nm-seo-page .comp-box.primary:hover {
+            border-color: var(--brand-primary);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: scale(1.03);
+        }
+
+        #nm-seo-page .comp-box.competitor:hover {
+            border-color: var(--text-light);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: scale(1.03);
+        }
+
+        #nm-seo-page .comp-img {
+            width: 100%;
+            height: 200px;
+            min-height: 200px; /* Maintains equal layout structure even if image URL is blocked/broken */
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: block;
+            background-color: var(--border); /* Gray background if image fails */
+            color: var(--text-light); /* Font color for broken image alt text */
+            font-size: 14px;
+            line-height: 1.4;
+            font-family: inherit;
+        }
+        
+        #nm-seo-page .comp-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            flex-grow: 1; /* Pushes content down to keep cards even if content varies */
+        }
+
+        #nm-seo-page .comp-box ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 16px;
+            color: var(--text-light);
+            font-family: inherit;
+        }
+
+        #nm-seo-page .comp-box.primary ul li::before {
+            content: '•';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            color: var(--brand-primary);
+            font-weight: bold;
+        }
+
+        #nm-seo-page .comp-box.competitor ul li::before {
+            content: '•';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            color: var(--text-light);
+            font-weight: bold;
+        }
+
+        #nm-seo-page .faq-container {
+            margin-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        #nm-seo-page details {
+            border-bottom: 1px solid var(--border);
+        }
+
+        #nm-seo-page summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            font-size: 19px;
+            font-family: inherit;
+            font-weight: 600;
+            color: var(--text-main);
+            cursor: pointer;
+            list-style: none;
+            transition: color 0.2s ease;
+        }
+
+        #nm-seo-page summary::-webkit-details-marker {
+            display: none;
+        }
+
+        #nm-seo-page summary::after {
+            content: "+";
+            font-size: 28px;
+            font-weight: 300;
+            color: var(--brand-primary);
+            transition: transform 0.3s ease;
+            margin-left: 16px;
+            line-height: 1;
+        }
+
+        #nm-seo-page details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        #nm-seo-page .faq-answer {
+            padding: 0 40px 24px 0;
+        }
+
+        #nm-seo-page .faq-answer p {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        #nm-seo-page .h2-line {
+        display: block;
+        }
+        
+</style>
+
+<article id="nm-seo-page">
+
+    <header id="hero" class="hero-title-section">
+        <div class="container">
+            <h1 class="title-hero">2026 Ford Explorer vs. 2026 Honda Pilot <br />in Huron, SD</h1>
+            <div class="hero-buttons">
+                <a href="https://www.iversonford.com/new-vehicles/explorer/?_dFR%5Bmake%5D%5B0%5D=Ford&_dFR%5Bmodel_slug%5D%5B0%5D=Explorer&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026" class="nm-btn">View Inventory</a>
+                <a href="https://www.iversonford.com/contact-us/" class="nm-btn">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="preamble">
+        <div class="container" style="text-align: center;">
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">The 2026 Ford Explorer and 2026 Honda Pilot give families two three-row SUVs with versatile interiors, available all-wheel drive, and towing capability. The Explorer features a 2.3-liter EcoBoost four-cylinder engine producing 300 horsepower and 310 lb-ft of torque, with an available 3.0-liter EcoBoost V6 generating 400 horsepower and 415 lb-ft. The Honda Pilot uses a 3.5-liter V6 producing 285 horsepower and 262 lb-ft of torque.</p>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">For drivers in Huron, Mitchell, Aberdeen, Redfield, and surrounding South Dakota communities, choosing between these SUVs depends on performance, seating flexibility, cargo space, technology, and travel needs. At Iverson Ford in Huron, we help shoppers explore the Explorer and compare its features with competing three-row SUVs.</p>
+        </div>
+    </section>
+
+    <section id="key-highlights" class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford Explorer and 2026 Honda Pilot <span class="h2-line">Key Highlights</span></h2>
+            
+            <div class="table-responsive">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>2026 Ford Explorer</th>
+                            <th>2026 Honda Pilot</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Standard engine</td>
+                            <td>2.3L EcoBoost I-4</td>
+                            <td>3.5L V6</td>
+                        </tr>
+                        <tr>
+                            <td>Standard output</td>
+                            <td>300 hp / 310 lb-ft</td>
+                            <td>285 hp / 262 lb-ft</td>
+                        </tr>
+                        <tr>
+                            <td>Available engine</td>
+                            <td>3.0L EcoBoost V6</td>
+                            <td>3.5L V6</td>
+                        </tr>
+                        <tr>
+                            <td>Transmission</td>
+                            <td>10-speed automatic</td>
+                            <td>10-speed automatic</td>
+                        </tr>
+                        <tr>
+                            <td>Standard drivetrain</td>
+                            <td>RWD</td>
+                            <td>2WD</td>
+                        </tr>
+                        <tr>
+                            <td>Available drivetrain</td>
+                            <td>AWD</td>
+                            <td>i-VTM4 AWD</td>
+                        </tr>
+                        <tr>
+                            <td>Maximum cargo volume</td>
+                            <td>Up to 85.8 cu. ft.</td>
+                            <td>Up to 87.0 cu. ft. behind first row on most trims</td>
+                        </tr>
+                        <tr>
+                            <td>Maximum towing</td>
+                            <td>5,000 lbs.</td>
+                            <td>5,000 lbs. with AWD</td>
+                        </tr>
+                        <tr>
+                            <td>Seating</td>
+                            <td>6 or 7</td>
+                            <td>7 or 8</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="text-align: center; max-width: 900px; margin: 16px auto 0 auto; font-style: italic;">Specifications and equipment vary by trim and configuration.</p>
+        </div>
+    </section>
+
+    <section id="powertrain">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford Explorer Delivers Turbocharged Performance</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The Explorer pairs its standard 2.3-liter EcoBoost engine with a 10-speed automatic transmission. Drivers seeking additional performance can select the available 3.0-liter EcoBoost V6 on eligible trims. Rear-wheel drive is standard on most configurations, while all-wheel drive is available and standard on the Tremor.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box primary">
+                    <img src="https://hips.hearstapps.com/hmg-prod/images/2026-ford-explorer-tremor-exterior-pr-107-6859993060b07.jpg?crop=0.920xw:0.775xh;0.0176xw,0.225xh&resize=2048:*" alt="2026 Ford Explorer Performance Highlights" class="comp-img" loading="lazy">
+                    <h3>2026 Ford Explorer Performance Highlights</h3>
+                    <ul>
+                        <li>2.3L EcoBoost four-cylinder producing 300 hp and 310 lb-ft.</li>
+                        <li>Available 3.0L EcoBoost V6 producing 400 hp and 415 lb-ft.</li>
+                        <li>Standard 10-speed automatic transmission.</li>
+                        <li>Standard rear-wheel drive on applicable trims.</li>
+                        <li>Available all-wheel drive.</li>
+                        <li>Maximum towing capacity of 5,000 pounds when properly equipped.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2026/Pilot/Gallery-OP/Exterior/Thumb/MY26_Honda_Pilot_Gallery_Exterior_07_Thumb.jpg?sc_lang=en&mw=665&hash=BACCCE9AD35233BE6C43BE4CCB5A8D7A" alt="2026 Honda Pilot Performance Highlights" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">2026 Honda Pilot Performance Highlights</h3>
+                    <ul>
+                        <li>3.5L V6 producing 285 hp and 262 lb-ft.</li>
+                        <li>Standard 10-speed automatic transmission.</li>
+                        <li>Standard two-wheel drive on Sport and EX-L.</li>
+                        <li>Available i-VTM4 AWD, standard on TrailSport and higher trims.</li>
+                        <li>Maximum towing capacity of 5,000 pounds on properly equipped AWD models.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="utility" class="bg-light-section">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford Explorer Provides Adaptable Three-Row Space</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The Explorer accommodates six or seven occupants, depending on the second-row configuration. Its three-row cabin offers 16.3 cubic feet of cargo space behind the third row and up to 85.8 cubic feet of maximum cargo volume on specified trims. Available PowerFold third-row seats make it easier to adjust the cabin for passengers or larger items.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box primary">
+                    <img src="https://content.fordpro.com/content/dam/fordpro/us/images/showroom/suvs/explorer/2026/gallery/exterior-gallery/26_FRD_EPR_63654_plt_stwh_900x600.jpg" alt="2026 Ford Explorer Passenger and Cargo Highlights" class="comp-img" loading="lazy">
+                    <h3>2026 Ford Explorer Passenger and Cargo Highlights</h3>
+                    <ul>
+                        <li>Six- or seven-passenger seating.</li>
+                        <li>Three-row cabin layout.</li>
+                        <li>16.3 cu. ft. behind the third row.</li>
+                        <li>Up to 85.8 cu. ft. of cargo capacity on applicable trims.</li>
+                        <li>Available PowerFold third-row seating.</li>
+                        <li>Available second-row bench seating.</li>
+                        <li>Up to 152.9 cu. ft. of total passenger volume.</li>
+               
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2026/Pilot/Gallery-OP/Exterior/v2/MY26_Honda_Pilot_Gallery_Exterior_10_Thumb.jpg?sc_lang=en&mw=1331&hash=A8954915B976418EE75FFAF4851B441D" alt="2026 Honda Pilot Passenger and Cargo Highlights" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">2026 Honda Pilot Passenger and Cargo Highlights</h3>
+                    <ul>
+                        <li>Seven- or eight-passenger seating, depending on configuration.</li>
+                        <li>Three-row seating.</li>
+                        <li>Up to 87.0 cu. ft. behind the first row on most trims.</li>
+                        <li>Multi-function second-row seating with a removable center seat.</li>
+                        <li>40.8 inches of second-row legroom.</li>
+                        <li>32.5 inches of third-row legroom.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="technology">
+        <div class="container">
+            <h2 style="text-align: center;">2026 Ford Explorer Integrates Digital Technology</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto;">The Explorer features a 13.2-inch touchscreen and a 12.3-inch digital instrument cluster. Ford Digital Experience supports connected infotainment, while wireless Apple CarPlay® and Android Auto™ simplify smartphone integration. Available BlueCruise, a 360-degree camera, and a B&amp;O Sound System add convenience on appropriately equipped models.</p>
+            
+            <div class="content-grid two-col">
+                <div class="comp-box primary">
+                    <img src="https://content.fordpro.com/content/dam/fordpro/us/images/showroom/suvs/explorer/2026/gallery/interior-gallery/26_FRD_EPR_61860_stline_onyx_900x600.jpg"  alt="2026 Ford Explorer Technology Highlights" class="comp-img" loading="lazy">
+                    <h3>2026 Ford Explorer Technology Highlights</h3>
+                    <ul>
+                        <li>13.2-inch touchscreen.</li>
+                        <li>12.3-inch digital instrument cluster.</li>
+                        <li>Ford Digital Experience.</li>
+                        <li>Wireless Apple CarPlay® and Android Auto™.</li>
+                        <li>Available BlueCruise hands-free highway driving.</li>
+                        <li>Available 360-degree camera and B&amp;O audio.</li>
+                        <li>5G connectivity with Wi-Fi hotspot capability.</li>
+                        <li>Available Ford Co-Pilot360™ driver-assistance technologies.</li>
+                    </ul>
+                </div>
+                <div class="comp-box competitor">
+                    <img src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2026/Pilot/Gallery-OP/Interior/Thumb/MY26_Honda_Pilot_Gallery_Interior_13_Thumb.jpg?sc_lang=en&mw=1331&hash=38766FBFC3556EE5DD11CF881FAB45BA" alt="2026 Honda Pilot Technology Highlights" class="comp-img" loading="lazy">
+                    <h3 style="color: var(--text-light);">2026 Honda Pilot Technology Highlights</h3>
+                    <ul>
+                        <li>12.3-inch color touchscreen.</li>
+                        <li>Google built-in.</li>
+                        <li>Wireless Apple CarPlay® and Android Auto™.</li>
+                        <li>Available Bose premium audio.</li>
+                        <li>Available head-up display.</li>
+                        <li>Available multiview camera with TrailWatch.</li>
+                        <li>Honda Sensing® driver-assistance technologies.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="everyday-travel">
+        <div class="container" style="text-align: center;">
+            <h2 style="text-align: center;">2026 Ford Explorer Supports Everyday Travel Around Huron</h2>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">The Explorer combines three-row seating, turbocharged performance, available AWD, and towing capability for everyday driving and family travel across South Dakota. It can accommodate school transportation, shopping, road trips, and recreational equipment while providing the flexibility of a midsize SUV.</p>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">Iverson Ford serves drivers from Huron, Mitchell, Aberdeen, Redfield, Sioux Falls, and neighboring communities. Our team can help you explore Explorer configurations for your family's transportation and recreation needs.</p>
+        </div>
+    </section>
+
+    <section id="expert-reviews" class="bg-light-section">
+    <div class="container" style="text-align: center;">
+        <h2 style="text-align: center;">What Do Automotive Experts Say About the 2026 Ford Explorer?</h2>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">Car and Driver highlights the Explorer's cabin ergonomics, available V6 performance, and technology in its evaluation of the 2026 model:</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-style: italic; font-size: 19px;">"Comfy and ergonomically sound cabin, available with a full-bodied V-6, praiseworthy tech."</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; color: var(--text-light);">Source: <a href="https://www.caranddriver.com/ford/explorer" target="_blank" style="color: var(--text-light); text-decoration: underline;">Car and Driver, 2026 Ford Explorer Review</a>.</p>
+    </div>
+</section>
+
+    <section id="owner-reviews">
+    <div class="container" style="text-align: center;">
+        <h2 style="text-align: center;">What Are 2026 Ford Explorer Owners Saying?</h2>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">A 2026 Ford Explorer ST-Line owner reviewing the SUV on Edmunds praised its technology, driving characteristics, and styling:</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-style: italic; font-size: 19px;">"The tech in this vehicle is amazing. The ride and handling are also great."</p>
+        <p style="max-width: 900px; margin-left: auto; margin-right: auto; color: var(--text-light);">Source: <a href="https://www.edmunds.com/ford/explorer/2026/suv/consumer-reviews/" target="_blank" style="color: var(--text-light); text-decoration: underline;">Edmunds, 2026 Ford Explorer Consumer Reviews</a>.</p>
+    </div>
+</section>
+
+    <section id="faq" class="bg-light-section">
+        <div class="container">
+            <h2>FAQs</h2>
+            <div class="faq-container">
+                <details>
+                    <summary>How much horsepower does the 2026 Ford Explorer produce?</summary>
+                    <div class="faq-answer"><p>The standard 2.3L EcoBoost engine produces 300 horsepower and 310 lb-ft of torque. The available 3.0L EcoBoost V6 generates 400 horsepower and 415 lb-ft.</p></div>
+                </details>
+
+                          
+
+                <details>
+                    <summary>Does the 2026 Ford Explorer offer AWD?</summary>
+                    <div class="faq-answer"><p>Yes. All-wheel drive is available on applicable trims and standard on the Explorer Tremor.</p></div>
+                </details>
+
+                <details>
+                    <summary>How many passengers can the 2026 Ford Explorer accommodate?</summary>
+                    <div class="faq-answer"><p>The Explorer seats six or seven passengers, depending on its second-row configuration.</p></div>
+                </details>
+
+                <details>
+                    <summary>What technology comes with the 2026 Explorer?</summary>
+                    <div class="faq-answer"><p>Standard technology includes a 13.2-inch touchscreen, a 12.3-inch digital instrument cluster, and wireless Apple CarPlay® and Android Auto™.</p></div>
+                </details>
+
+                
+
+                <details style="border-bottom: none;">
+                    <summary>Where can I find the 2026 Ford Explorer in Huron, SD?</summary>
+                    <div class="faq-answer"><p>Iverson Ford is located at 2500 Dakota Avenue S., Huron, SD 57350. Contact our team to check inventory and schedule a test drive.</p></div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta">
+        <div class="container" style="text-align: center;">
+            <h2 style="text-align: center;">Explore the 2026 Ford Explorer at Iverson Ford</h2>
+            <p style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;">At Iverson Ford, we help drivers compare Explorer trims, engine options, seating arrangements, cargo capacity, towing capability, and available technology. Visit us at 2500 Dakota Avenue S. in Huron, South Dakota, to review available models, arrange a test drive, discuss financing, and explore trade-in options.</p>
+            <div class="hero-buttons" style="margin-top: 32px;">
+                <a href="https://www.iversonford.com/new-vehicles/explorer/?_dFR%5Bmake%5D%5B0%5D=Ford&_dFR%5Bmodel_slug%5D%5B0%5D=Explorer&_dFR%5Btype%5D%5B0%5D=New&_dFR%5Byear%5D%5B0%5D=2026" class="nm-btn">View Inventory</a>
+                <a href="https://www.iversonford.com/contact-us/" class="nm-btn">Contact Us</a>
+            </div>
+        </div>
+    </section>
+    
+    <section id="map" style="padding: 0;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2853.697799280525!2d-98.2155852!3d44.3367146!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8787be81332af5c3%3A0x71839b7e52a31da3!2sIverson%20Ford!5e0!3m2!1sen!2sus!4v1792074545177!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Iverson Ford Location Map"></iframe>
+    </section>
+
+</article>

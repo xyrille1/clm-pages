@@ -1,0 +1,1138 @@
+<meta name="keywords" content="description" /><meta
+  name="robots"
+  content="index, follow"
+/><style>
+  /* CSS For DDC Full Width */
+  .container-max-md.page-section.p-4.p-md-5.px-lg-6.px-xl-8 {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  #TraxPage {
+    line-height: 1.6;
+    color: #333;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    text-align: center;
+  }
+  #TraxPage .push {
+    height: unset !important;
+  }
+  #TraxPage-banner {
+    line-height: 1.6;
+    color: #333;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #fff;
+  }
+  #TraxPage-banner .container-banner {
+    width: 100%;
+    margin: 0 auto;
+  }
+  #TraxPage .container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+  } /* Hero banner and buttons */
+  #TraxPage-banner #heroBanner {
+    position: relative;
+    height: 700px;
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+      url('https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/68002ee7c91b4641ab482ee6f3943649.webp')
+        no-repeat center center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+  }
+  #TraxPage-banner-2 #heroBanner-2 {
+    position: relative;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+  }
+  #TraxPage-banner #heroBanner h2,
+  #TraxPage-banner-2 #heroBanner-2 h2 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  #TraxPage-banner #heroBannerButtons,
+  #TraxPage-banner-2 #heroBannerButtons-2 {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #TraxPage-banner #heroBannerButtons .cta-btn,
+  #TraxPage-banner-2 #heroBannerButtons-2 .cta-btn,
+  #TraxPage #finalCtaButtons .cta-btn {
+    background-color: #0070c7;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition:
+      background-color 0.3s ease,
+      transform 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+  }
+  #TraxPage-banner #heroBannerButtons .cta-btn:hover,
+  #TraxPage-banner-2 #heroBannerButtons-2 .cta-btn:hover,
+  #TraxPage #finalCtaButtons .cta-btn:hover {
+    background-color: #005a9e;
+    transform: translateY(-2px);
+  }
+  #TraxPage h2 {
+    font-size: 2.2em;
+    color: #000;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    padding-top: 3%;
+  }
+  #TraxPage h3 {
+    font-size: 1.6em;
+    color: #000;
+    margin-top: 25px;
+    margin-bottom: 10px;
+  }
+  #TraxPage p {
+    margin-bottom: 15px;
+  }
+  #TraxPage #highlightsGrid,
+  #TraxPage #highlightsGrid2,
+  #TraxPage #trimCardsGrid,
+  #TraxPage #powerGrid,
+  #TraxPage #safetyGrid,
+  #TraxPage #designGrid,
+  #TraxPage #interiorGrid,
+  #TraxPage #technologyGrid,
+  #TraxPage #technologyGrid-1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    margin-bottom: 40px;
+  } /* Calculating exactly 3 cards per row, subtracting the gap width */
+  #TraxPage #highlightsGrid > div,
+  #TraxPage #highlightsGrid2 > div,
+  #TraxPage #trimCardsGrid > div,
+  #TraxPage #powerGrid > div,
+  #TraxPage #safetyGrid > div,
+  #TraxPage #designGrid > div,
+  #TraxPage #interiorGrid > div,
+  #TraxPage #technologyGrid > div,
+  #TraxPage #technologyGrid-1 > div {
+    flex: 0 0 calc(33.333% - 14px);
+    max-width: calc(33.333% - 14px);
+    box-sizing: border-box;
+  }
+  #TraxPage .highlight-card,
+  #TraxPage .card {
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  #TraxPage .trim-card {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  #TraxPage .highlight-card:hover,
+  #TraxPage .trim-card:hover,
+  #TraxPage .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  #TraxPage .highlight-card h3,
+  #TraxPage .trim-card-content h3 {
+    color: #000;
+    margin-top: 0;
+  }
+  #TraxPage .trim-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  #TraxPage .trim-card-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  } /* Specifications Table */
+  #TraxPage #specsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+  #TraxPage #specsTable th,
+  #TraxPage #specsTable td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+  }
+  #TraxPage #specsTable th {
+    background-color: #0070c7;
+    color: white;
+    font-weight: bold;
+  }
+  #TraxPage #specsTable tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  #TraxPage #faqSection {
+    margin-top: 50px;
+  }
+  #TraxPage .faq-toggle {
+    display: none;
+  }
+  #TraxPage .faq-item {
+    border-bottom: 1px solid #eee;
+  }
+  #TraxPage .faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 15px 0;
+    user-select: none;
+  }
+  #TraxPage .faq-question h3 {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin: 0;
+  }
+  #TraxPage .faq-question .icon {
+    font-size: 1.5em;
+    color: #0070c7;
+    transition: transform 0.3s ease;
+  }
+  #TraxPage .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition:
+      max-height 0.4s ease-in-out,
+      padding 0.4s ease;
+    padding-top: 0;
+    color: #555;
+    padding-left: 20px;
+    text-align: left;
+  }
+  #TraxPage .faq-toggle:checked ~ .faq-answer {
+    max-height: 500px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+  #TraxPage .faq-toggle:checked ~ .faq-question .icon {
+    transform: rotate(45deg);
+  }
+  #TraxPage #ctaSection {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #1a1a1a;
+    color: white;
+    border-radius: 10px;
+    margin-top: 50px;
+  }
+  #TraxPage #ctaSection h2 {
+    color: #fff;
+    margin-top: 0;
+  }
+  #TraxPage #finalCtaButtons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+  #TraxPage img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+  }
+  #TraxPage-banner-2 {
+    display: none;
+  }
+  .banner-Width {
+    width: 70%;
+  } /* Tablet breakpoint */
+  @media (max-width: 992px) {
+    #TraxPage #highlightsGrid > div,
+    #TraxPage #highlightsGrid2 > div,
+    #TraxPage #trimCardsGrid > div,
+    #TraxPage #powerGrid > div,
+    #TraxPage #safetyGrid > div,
+    #TraxPage #designGrid > div,
+    #TraxPage #interiorGrid > div,
+    #TraxPage #technologyGrid > div,
+    #TraxPage #technologyGrid-1 > div {
+      flex: 0 0 calc(50% - 10px); /* 2 in a row */
+      max-width: calc(50% - 10px);
+    }
+  } /* Mobile breakpoint */
+  @media (max-width: 768px) {
+    #TraxPage-banner-2 {
+      display: inherit;
+    }
+    #TraxPage-banner {
+      display: none;
+    }
+    #TraxPage img {
+      height: auto;
+    }
+    #TraxPage h2 {
+      font-size: 1.8em;
+    }
+    #TraxPage h3 {
+      font-size: 1.4em;
+    }
+    #TraxPage #heroBannerButtons,
+    #TraxPage #finalCtaButtons,
+    #TraxPage-banner #heroBannerButtons,
+    #TraxPage-banner2 #heroBannerButtons-2 {
+      flex-direction: column;
+    }
+    #TraxPage .faq-question {
+      text-align: left;
+    } /* 1 in a row for mobile devices */
+    #TraxPage #highlightsGrid > div,
+    #TraxPage #highlightsGrid2 > div,
+    #TraxPage #trimCardsGrid > div,
+    #TraxPage #powerGrid > div,
+    #TraxPage #safetyGrid > div,
+    #TraxPage #designGrid > div,
+    #TraxPage #interiorGrid > div,
+    #TraxPage #technologyGrid > div,
+    #TraxPage #technologyGrid-1 > div {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  }
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding-top: 50px;
+  }
+  .modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 10px;
+    position: relative;
+    animation-name: animatetop;
+    animation-duration: 0.4s;
+  }
+  @keyframes animatetop {
+    from {
+      top: -300px;
+      opacity: 0;
+    }
+    to {
+      top: 0;
+      opacity: 1;
+    }
+  }
+  .close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+  }
+  .close-button:hover,
+  .close-button:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .modal-content .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  .modal-content .form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  .modal-content label span {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  .modal-content .cta-btn {
+    margin-top: 15px;
+  }
+  @media (max-width: 600px) {
+    .modal-content .ddc-span4,
+    .modal-content .ddc-span8 {
+      width: 100% !important;
+      float: none !important;
+    }
+    .modal-content .ddc-offset4 {
+      margin-left: 0 !important;
+    }
+    .modal-content {
+      width: 95%;
+      margin: 20px auto;
+    }
+  }
+</style>
+<script type="application/ld+json">
+  [ { "@context": "https://schema.org", "@type": "Car", "name": "2026 Chevrolet Tahoe", "description": "The 2026 Chevrolet Tahoe continues to deliver the full-size SUV capability, passenger space, and advanced technology many drivers and families are looking for throughout Bremerton, Silverdale, Port Orchard, and the surrounding Kitsap County area.", "brand": { "@type": "Brand", "name": "Chevrolet" }, "model": "Tahoe", "vehicleModelDate": "2026", "bodyType": "SUV", "image": "https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/93c8781e546243bfadcf41e44fb5a829.webp", "url": "https://www.haselwood.com/new-inventory/index.htm?search=2026%20Chevy%20Trax%201RS", "offers": { "@type": "Offer", "priceCurrency": "USD", "price": "58995", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "seller": { "@type": "AutoDealer", "name": "Haselwood Chevrolet" } } }, { "@context": "https://schema.org", "@type": "Offer", "name": "2026 Chevrolet Tahoe Purchase Offer", "priceCurrency": "USD", "price": "58995", "itemCondition": "https://schema.org/NewCondition", "availability": "https://schema.org/InStock", "url": "https://www.haselwood.com/new-inventory/index.htm?search=2026%20Chevy%20Trax%201RS", "seller": { "@type": "AutoDealer", "name": "Haselwood Chevrolet" } }, { "@context": "https://schema.org", "@type": "AutoDealer", "name": "Haselwood Chevrolet", "url": "https://www.haselwoodchevy.com/", "telephone": "+1-360-377-5500", "image": "https://www.haselwoodchevy.com/images/logo/haselwood-chevy-logo.png", "priceRange": "$$$", "address": { "@type": "PostalAddress", "streetAddress": "3730 Auto Center Blvd", "addressLocality": "Bremerton", "addressRegion": "WA", "postalCode": "98312", "addressCountry": "US" } }, { "@context": "https://schema.org", "@type": "Organization", "name": "Haselwood Chevrolet", "url": "https://www.haselwoodchevy.com/", "logo": "https://www.haselwoodchevy.com/images/logo/haselwood-chevy-logo.png", "contactPoint": { "@type": "ContactPoint", "telephone": "+1-360-377-5500", "contactType": "sales", "areaServed": "US", "availableLanguage": "English" } }, { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.haselwoodchevy.com/" }, { "@type": "ListItem", "position": 2, "name": "New Inventory", "item": "https://www.haselwood.com/new-inventory/index.htm" }, { "@type": "ListItem", "position": 3, "name": "2026 Chevrolet Tahoe", "item": "https://www.haselwood.com/new-inventory/index.htm?search=2026%20Chevy%20Trax%201RS" } ] }, { "@context": "https://schema.org", "@type": "ImageObject", "url": "https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/93c8781e546243bfadcf41e44fb5a829.webp", "name": "2026 Chevrolet Tahoe in Bremerton, Washington", "description": "Dynamic view of the 2026 Chevrolet Tahoe full-size SUV available at Haselwood Chevrolet." }, { "@context": "https://schema.org", "@type": "AggregateRating", "itemReviewed": { "@type": "AutoDealer", "name": "Haselwood Chevrolet" }, "ratingValue": "4.7", "reviewCount": "210", "bestRating": "5", "worstRating": "1" }, { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [ { "@type": "Question", "name": "How much can the 2026 Chevrolet Tahoe tow?", "acceptedAnswer": { "@type": "Answer", "text": "When properly equipped, the Tahoe can tow up to 8,400 pounds." } }, { "@type": "Question", "name": "Does the Tahoe offer diesel engine options?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Chevrolet offers the available Duramax® 3.0L Turbo-Diesel engine for improved towing torque and efficiency." } }, { "@type": "Question", "name": "How many passengers can the Tahoe seat?", "acceptedAnswer": { "@type": "Answer", "text": "The Tahoe can seat up to eight passengers depending on configuration." } }, { "@type": "Question", "name": "Does the Tahoe offer four-wheel drive?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Multiple Tahoe trims offer available 4WD capability for added traction and confidence." } }, { "@type": "Question", "name": "Is the Tahoe good for family road trips?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Its spacious interior, cargo flexibility, towing capability, and modern technology make it ideal for family travel." } }, { "@type": "Question", "name": "Does the Tahoe include Apple CarPlay®?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Apple CarPlay® and Android Auto™ compatibility are available throughout the lineup." } }, { "@type": "Question", "name": "Which Tahoe trim is best for off-road driving?", "acceptedAnswer": { "@type": "Answer", "text": "The Tahoe Z71 is specifically designed for off-road capability and rugged terrain driving." } }, { "@type": "Question", "name": "Can drivers finance a Tahoe at Haselwood Chevrolet?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Financing and leasing solutions are available for qualified buyers." } }, { "@type": "Question", "name": "Does Haselwood Chevrolet sell used SUVs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The dealership offers a wide selection of used SUVs and pre-owned Chevrolet models." } }, { "@type": "Question", "name": "Where can the 2026 Tahoe be serviced near Bremerton?", "acceptedAnswer": { "@type": "Answer", "text": "Drivers can service their Tahoe at Haselwood Chevrolet with factory-trained technicians and genuine GM parts." } } ] }, { "@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": { "@type": "Organization", "name": "Haselwood Chevrolet" }, "name": "2026 Chevrolet Tahoe for Sale in Bremerton, WA | Haselwood Chevrolet", "url": "https://www.haselwood.com/new-inventory/index.htm?search=2026%20Chevy%20Trax%201RS" } ]
+</script>
+<body>
+  <div id="TraxPage-banner">
+    <div class="container-banner">
+      <header
+        id="heroBanner"
+        style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/68002ee7c91b4641ab482ee6f3943649.webp') no-repeat center center/cover;"
+      >
+        <div class="banner-Width">
+          <h2>2027 Chevrolet Bolt LT in Bremerton, WA</h2>
+        </div>
+        <div id="heroBannerButtons">
+          <a
+            href="https://www.haselwood.com/new-inventory/index.htm?model=Bolt"
+            class="cta-btn"
+            >View Inventory</a
+          ><a href="#formscrollid" class="cta-btn" rel="nofollow">Contact Us</a>
+        </div>
+      </header>
+    </div>
+  </div>
+  <div id="TraxPage-banner-2">
+    <div class="container-banner">
+      <img
+        src="https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/68002ee7c91b4641ab482ee6f3943649.webp"
+        alt="2027 Chevrolet Bolt LT in Bremerton, WA"
+      />
+      <header id="heroBanner-2">
+        <h2>2027 Chevrolet Bolt LT in Bremerton, WA</h2>
+        <div id="heroBannerButtons-2">
+          <a
+            href="https://www.haselwood.com/new-inventory/index.htm?model=Bolt"
+            class="cta-btn"
+            >View Inventory</a
+          ><a href="#formscrollid" class="cta-btn" rel="nofollow">Contact Us</a>
+        </div>
+      </header>
+    </div>
+  </div>
+  <div id="TraxPage">
+    <main class="container">
+      <section id="quickTakeawaysSection">
+        <p>
+          Affordable Electric Driving Arrives at Haselwood Chevrolet<br /><br />The
+          2027 Chevrolet Bolt LT brings one of America's most accessible
+          electric vehicles back to the road with updated technology, faster
+          charging capability, and everyday practicality. Available at Haselwood
+          Chevrolet in Bremerton, Washington, the Bolt LT is designed for
+          drivers looking to make the transition to electric driving without
+          sacrificing convenience, comfort, or value.
+        </p>
+      </section>
+      <section id="DriversChoose">
+        <h2></h2>
+        <p>
+          Whether commuting between Bremerton and Silverdale, running errands
+          around Port Orchard, or exploring destinations throughout the Kitsap
+          Peninsula, the Bolt LT offers efficient all-electric performance
+          paired with a surprisingly spacious interior. Its compact dimensions
+          make city driving simple, while its impressive driving range helps
+          reduce charging stops during longer trips.
+        </p>
+        <h3></h3>
+        <p>
+          For drivers seeking an affordable EV with modern features and proven
+          Chevrolet reliability, the 2027 Bolt LT delivers an attractive
+          combination of technology, efficiency, and practicality.
+        </p>
+      </section>
+      <section id="specificationsSection">
+        <h2>2027 Chevrolet Bolt LT Key Specifications</h2>
+        <table id="specsTable">
+          <thead>
+            <tr>
+              <th>Specification</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Powertrain</td>
+              <td>Single Electric Motor</td>
+            </tr>
+            <tr>
+              <td>Horsepower</td>
+              <td>210 hp</td>
+            </tr>
+            <tr>
+              <td>Torque</td>
+              <td>169 lb-ft</td>
+            </tr>
+            <tr>
+              <td>Battery Capacity</td>
+              <td>65 kWh</td>
+            </tr>
+            <tr>
+              <td>EPA-Estimated Range</td>
+              <td>Up to 262 Miles</td>
+            </tr>
+            <tr>
+              <td>Drivetrain</td>
+              <td>Front-Wheel Drive</td>
+            </tr>
+            <tr>
+              <td>Transmission</td>
+              <td>Single-Speed Direct Drive</td>
+            </tr>
+            <tr>
+              <td>Seating Capacity</td>
+              <td>5 Passengers</td>
+            </tr>
+            <tr>
+              <td>Cargo Space Behind Rear Seats</td>
+              <td>16.2 cu-ft</td>
+            </tr>
+            <tr>
+              <td>Maximum Cargo Capacity</td>
+              <td>56.3 cu-ft</td>
+            </tr>
+            <tr>
+              <td>Touchscreen Display</td>
+              <td>11.3-Inch Infotainment Screen</td>
+            </tr>
+            <tr>
+              <td>Fast Charging</td>
+              <td>
+                Up to 150 kW DC Fast Charging GM-estimated 10% 80% charging time
+                in 25 minutes
+              </td>
+            </tr>
+            <tr>
+              <td>Charging Port</td>
+              <td>NACS Standard Port</td>
+            </tr>
+          </tbody>
+        </table>
+        <p></p>
+      </section>
+      <section id="firstImpressionSection">
+        <h2>Modern Design with Everyday Practicality</h2>
+        <p>
+          The Bolt LT combines hatchback versatility with a sleek, contemporary
+          appearance. Refreshed front and rear styling help give the vehicle a
+          modern identity while maintaining the compact footprint that has made
+          the Bolt popular among urban and suburban drivers.
+        </p>
+        <img
+          src="https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/9787921012cf47808f9ec4ce979b7d08.webp"
+          alt="Modern Design with Everyday Practicality"
+        /><br />
+        <p>
+          Its elevated seating position provides excellent outward visibility,
+          while the hatchback design makes loading groceries, luggage, and
+          everyday cargo quick and convenient.
+        </p>
+        <p>
+          From busy Bremerton streets to waterfront drives throughout Kitsap
+          County, the Bolt LT fits seamlessly into daily life.
+        </p>
+        <h3></h3>
+        <div id="highlightsGrid"></div>
+      </section>
+      <section id="driving">
+        <h2>Electric Performance Made Simple</h2>
+        <p>
+          The Bolt LT is designed to remove barriers often associated with EV
+          ownership. Instant electric torque, smooth acceleration, and quiet
+          operation create a driving experience that feels effortless in nearly
+          every situation.
+        </p>
+        <img
+          src="https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/05bf0fcc9bf94ee6821efb16430ab09f.webp"
+          alt="Electric Performance Made Simple"
+        /><br />
+        <p>
+          Whether commuting to work or heading out for a weekend drive, the Bolt
+          LT helps make every trip efficient and enjoyable.
+        </p>
+        <h3>Top Performance Highlights</h3>
+        <div id="powerGrid">
+          <div class="card"><p>262-Mile Range Fewer charging stops</p></div>
+          <div class="card">
+            <p>210 Horsepower Output Responsive acceleration</p>
+          </div>
+          <div class="card">
+            <p>150-kW Fast Charging Quick battery replenishment</p>
+          </div>
+          <div class="card"><p>One-Pedal Driving Simplified operation</p></div>
+          <div class="card">
+            <p>GM-estimated 10% 80% charging time in 25 minutes</p>
+          </div>
+        </div>
+      </section>
+      <section id="technology">
+        <h2>Technology Designed Around Connectivity</h2>
+        <p>
+          The Bolt LT incorporates advanced digital features designed to keep
+          drivers informed and connected throughout every drive.
+        </p>
+        <img
+          src="https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/eec992d107ec40f5b7d43503a2432f22.webp"
+          alt="Technology Designed Around Connectivity"
+        /><br />
+        <p>
+          These features help create a seamless ownership experience while
+          supporting the growing EV charging infrastructure.
+        </p>
+        <h3>Technology Highlights</h3>
+        <div id="designGrid">
+          <div class="card">
+            <p>11.3-Inch Touchscreen Intuitive controls</p>
+          </div>
+          <div class="card">
+            <p>Digital Driver Display Vehicle information</p>
+          </div>
+          <div class="card">
+            <p>Google Built-In Services Connected functionality</p>
+          </div>
+          <div class="card">
+            <p>NACS Charging Port Expanded charging access</p>
+          </div>
+        </div>
+      </section>
+      <section id="compact">
+        <h2>Comfortable Cabin with Flexible Space</h2>
+        <p>
+          Inside, the Bolt LT focuses on maximizing usable space while
+          maintaining a clean and modern design. Comfortable seating, smart
+          storage solutions, and flexible cargo configurations help accommodate
+          a variety of lifestyles.
+        </p>
+        <img
+          src="https://pictures.dealer.com/h/haselwoodchevroletbuickgmcwa/1234/69372232893342af95cc6a7040ab6eeb.webp"
+          alt="Comfortable Cabin with Flexible Space"
+        /><br />
+        <p>
+          The cabin provides ample room for passengers while offering enough
+          cargo capacity for shopping trips, luggage, and outdoor equipment.
+        </p>
+        <h3>Interior Highlights</h3>
+        <div id="interiorGrid">
+          <div class="card">
+            <p>Spacious Seating Layout Comfortable accommodations</p>
+          </div>
+          <div class="card">
+            <p>Fold-Flat Rear Seats Expanded cargo flexibility</p>
+          </div>
+          <div class="card">
+            <p>Keyless Open Access Everyday convenience</p>
+          </div>
+          <div class="card"><p>Heated Mirrors Cold-weather visibility</p></div>
+        </div>
+      </section>
+      <section id="safety">
+        <h2>Advanced Safety Comes Standard</h2>
+        <p>
+          Chevrolet equips the Bolt LT with a comprehensive suite of standard
+          driver-assistance technologies designed to help support awareness and
+          confidence.
+        </p>
+        <p>
+          These systems help drivers navigate traffic, parking lots, and
+          everyday driving situations with greater confidence.
+        </p>
+        <h3>Safety Highlights</h3>
+        <div id="technologyGrid">
+          <div class="card">
+            <p>Adaptive Cruise Control Highway convenience</p>
+          </div>
+          <div class="card"><p>Blind Zone Assist Improved awareness</p></div>
+          <div class="card"><p>Lane Keep Assist Added guidance</p></div>
+          <div class="card">
+            <p>Front Pedestrian Braking Enhanced protection</p>
+          </div>
+        </div>
+        <p></p>
+      </section>
+      <section id="whyBremerton">
+        <h2>Why Bremerton Drivers Will Love the Bolt LT</h2>
+        <p>
+          Electric vehicle ownership continues to grow throughout Washington,
+          and the Bolt LT offers several advantages that fit local lifestyles.
+        </p>
+        <h3>Top Reasons to Choose Bolt LT</h3>
+        <div id="technologyGrid-1">
+          <div class="card">
+            <p>Affordable EV Ownership Exceptional value</p>
+          </div>
+          <div class="card">
+            <p>Compact Exterior Size Easy maneuverability</p>
+          </div>
+          <div class="card">
+            <p>Impressive Driving Range Everyday confidence</p>
+          </div>
+          <div class="card">
+            <p>Practical Hatchback Design Versatile cargo space</p>
+          </div>
+        </div>
+        <p>
+          Whether commuting throughout Kitsap County or exploring Western
+          Washington, the Bolt LT delivers practical electric transportation
+          without unnecessary complexity.
+        </p>
+      </section>
+      <section id="trimLevelsSection">
+        <h2>2027 Chevrolet Bolt Trim Levels</h2>
+        <p></p>
+        <div id="trimCardsGrid">
+          <div class="trim-card">
+            <div class="trim-card-content">
+              <h3>Bolt LT</h3>
+              <p>
+                262-Mile EV Range<br />11.3-Inch Touchscreen<br />Standard
+                Safety Suite
+              </p>
+            </div>
+          </div>
+          <div class="trim-card">
+            <div class="trim-card-content">
+              <h3>Bolt RS</h3>
+              <p>
+                Sport-Inspired Styling<br />Premium Interior Details<br />Available
+                Super Cruise®
+              </p>
+            </div>
+          </div>
+        </div>
+        <p></p>
+      </section>
+      <section id="faqSection">
+        <h2>2027 Chevrolet Bolt LT FAQs Bremerton, WA</h2>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-1" class="faq-toggle" /><label
+            for="faq-1"
+            class="faq-question"
+            ><h3>What is the driving range of the 2027 Chevrolet Bolt LT?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              The Bolt LT offers an EPA-estimated driving range of up to 262
+              miles on a full charge.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-2" class="faq-toggle" /><label
+            for="faq-2"
+            class="faq-question"
+            ><h3>How much horsepower does the Bolt LT produce?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>The electric motor generates 210 horsepower.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-3" class="faq-toggle" /><label
+            for="faq-3"
+            class="faq-question"
+            ><h3>How fast can the Bolt LT charge?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              With DC fast charging, the Bolt LT can charge from approximately
+              10% to 80% in about 26 minutes under ideal conditions.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-4" class="faq-toggle" /><label
+            for="faq-4"
+            class="faq-question"
+            ><h3>Does the Bolt LT use a Tesla-style charging connector?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              Yes. The 2027 Bolt uses a NACS charging port, providing access to
+              a broad charging network.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-5" class="faq-toggle" /><label
+            for="faq-5"
+            class="faq-question"
+            ><h3>How many passengers can the Bolt LT accommodate?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>The Bolt LT seats up to five passengers.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-6" class="faq-toggle" /><label
+            for="faq-6"
+            class="faq-question"
+            ><h3>Is the Bolt LT good for commuting?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              Absolutely. Its range, compact size, and low operating costs make
+              it an excellent commuter vehicle.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-7" class="faq-toggle" /><label
+            for="faq-7"
+            class="faq-question"
+            ><h3>Does the Bolt LT offer advanced safety features?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              Yes. Adaptive Cruise Control, Blind Zone Assist, Lane Keep Assist,
+              and Front Pedestrian Braking are standard features.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-8" class="faq-toggle" /><label
+            for="faq-8"
+            class="faq-question"
+            ><h3>How much cargo space does the Bolt LT provide?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              The Bolt offers 16.2 cubic feet behind the rear seats and up to
+              56.3 cubic feet with the rear seats folded.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-9" class="faq-toggle" /><label
+            for="faq-9"
+            class="faq-question"
+            ><h3>
+              Where can drivers find a 2027 Chevrolet Bolt LT near Silverdale or
+              Port Orchard?
+            </h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              Drivers throughout Bremerton, Silverdale, Port Orchard, Poulsbo,
+              and Kitsap County can explore available inventory at Haselwood
+              Chevrolet.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <input type="checkbox" id="faq-10" class="faq-toggle" /><label
+            for="faq-10"
+            class="faq-question"
+            ><h3>Can I schedule a Bolt LT test drive?</h3>
+            <span class="icon">+</span></label
+          >
+          <div class="faq-answer">
+            <p>
+              Yes. Contact Haselwood Chevrolet to arrange a test drive and
+              experience the all-electric Bolt LT firsthand.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="ctaSection">
+        <h2>Test Drive the 2027 Chevrolet Bolt LT in Bremerton Today</h2>
+        <p>
+          The 2027 Chevrolet Bolt LT demonstrates that electric vehicle
+          ownership can be practical, affordable, and enjoyable. With a
+          competitive driving range, modern technology, advanced safety
+          features, and versatile hatchback design, it is well-suited for
+          drivers throughout Bremerton and the greater Kitsap Peninsula.
+        </p>
+        <p>
+          Visit
+          <a
+            href="https://maps.app.goo.gl/gtghyHHMD2cYegwd8"
+            target="_blank"
+            style="text-decoration: none; color: white"
+            ><strong>Haselwood Chevrolet</strong></a
+          >
+          in Bremerton, WA, and discover how the 2027 Chevrolet Bolt LT makes
+          the transition to electric driving easier than ever.
+        </p>
+        <p></p>
+        <div id="finalCtaButtons">
+          <a
+            href="https://www.haselwood.com/new-inventory/index.htm?model=Bolt"
+            class="cta-btn"
+            >View Inventory</a
+          ><a
+            href="https://www.haselwood.com/promotions/new/index.htm"
+            class="cta-btn"
+            >View Special Offers</a
+          ><a href="#formscrollid" class="cta-btn" rel="nofollow">Contact Us</a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="contactModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div
+        class="ddc-content contact-form"
+        data-widget-name="contact-form"
+        data-widget-id="contact-form-popup"
+      >
+        <h3 class="display-4 text-center widget-heading" style="color: #000">
+          Connect with Our Sales Team
+        </h3>
+        <p
+          class="form-asterisk-description font-weight-light ddc-font-size-small"
+        >
+          * Indicates a required field
+        </p>
+        <form
+          action="/form/confirm.htm?formId=contact&amp;pageAlias=CONTACT_DEFAULT&amp;formTrackingName=contact&amp;formEventId=e09c5d9e33bf443cbad47f04a914f10b"
+          method="post"
+          class="validate form-horizontal"
+          role="form"
+          data-form-id="popupcontact"
+          data-form-tracking-id="CONTACT"
+          data-form-tracking-name="contact"
+          aria-label="Connect with Sales"
+          ddc.form.onpage="true"
+          data-email-required="true"
+          data-phone-required="true"
+          novalidate="novalidate"
+        >
+          <input type="hidden" name="_action" value="SubmitGenericLead" /><input
+            type="hidden"
+            name="formId"
+            value="contact"
+          /><input type="hidden" name="form.id" value="CONTACT" /><input
+            type="hidden"
+            name="formEventId"
+            value="e09c5d9e33bf443cbad47f04a914f10b"
+          />
+          <fieldset>
+            <input
+              type="hidden"
+              name="accountId"
+              value="haselwoodchevroletbuickgmcwa"
+            />
+            <div class="form-group">
+              <label
+                for="contact-firstName-popup"
+                class="ddc-span4 name contact-firstName"
+                ><span
+                  >First Name<span aria-hidden="true" class="asterisk"
+                    >*</span
+                  ></span
+                ></label
+              >
+              <div class="ddc-span8">
+                <input
+                  type="text"
+                  name="contact.firstName"
+                  aria-required="true"
+                  id="contact-firstName-popup"
+                  class="text form-control required"
+                  required="true"
+                  value=""
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label
+                for="contact-lastName-popup"
+                class="ddc-span4 name contact-lastName"
+                ><span
+                  >Last Name<span aria-hidden="true" class="asterisk"
+                    >*</span
+                  ></span
+                ></label
+              >
+              <div class="ddc-span8">
+                <input
+                  type="text"
+                  name="contact.lastName"
+                  aria-required="true"
+                  id="contact-lastName-popup"
+                  class="text form-control required"
+                  required="true"
+                  value=""
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label
+                for="contact-email-popup"
+                class="ddc-span4 email contact-email"
+                ><span
+                  >Email<span aria-hidden="true" class="asterisk">*</span></span
+                ></label
+              >
+              <div class="ddc-span8">
+                <input
+                  type="email"
+                  name="contact.email"
+                  aria-required="true"
+                  id="contact-email-popup"
+                  class="email form-control required"
+                  required="true"
+                  value=""
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label
+                for="contact-phone-popup"
+                class="ddc-span4 phone contact-phone"
+                ><span
+                  >Phone<span aria-hidden="true" class="asterisk">*</span></span
+                ></label
+              >
+              <div class="ddc-span8">
+                <input
+                  type="tel"
+                  name="contact.phone"
+                  aria-required="true"
+                  id="contact-phone-popup"
+                  class="tel form-control required"
+                  required="true"
+                  value=""
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label
+                for="contact-postalCode-popup"
+                class="ddc-span4 postal-code contact-address-postalCode"
+                ><span
+                  >Postal Code<span aria-hidden="true" class="asterisk"
+                    >*</span
+                  ></span
+                ></label
+              >
+              <div class="ddc-span8">
+                <input
+                  type="number"
+                  name="contact.address.postalCode"
+                  aria-required="true"
+                  id="contact-postalCode-popup"
+                  class="number form-control required"
+                  required="true"
+                  value=""
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="comments-popup" class="ddc-span4 textarea comments"
+                ><span>Comments</span></label
+              >
+              <div class="ddc-span8">
+                <textarea
+                  class="form-control textarea"
+                  name="comments"
+                  id="comments-popup"
+                ></textarea>
+              </div>
+            </div>
+          </fieldset>
+          <div class="form-group clearfix">
+            <div class="ddc-offset4 ddc-span8">
+              <button
+                class="btn btn-primary ui-button-submit pull-right cta-btn"
+                type="submit"
+                style="background-color: #0070c7; color: white"
+              >
+                Send Message
+              </button>
+            </div>
+          </div>
+          <input
+            type="hidden"
+            name="source"
+            value="2026 Chevrolet Tahoe Landing Page"
+          /><input
+            type="hidden"
+            name="pageAlias"
+            value="2026_Chevrolet_Tahoe_Page"
+          />
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2692.511097929725!2d-122.67944832360982!3d47.55784337118539!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x549037029056a669%3A0x88986798dd1f0c2!2sHaselwood%20Chevrolet!5e0!3m2!1sen!2sus!4v1761944588385!5m2!1sen!2sus"
+  width="100%"
+  height="450"
+  style="border: 0"
+  allowfullscreen=""
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+></iframe>
+<script>
+  document.addEventListener('DOMContentLoaded', function() { var modal = document.getElementById("contactModal"); var btnHeader = document.getElementById("openContactModalHeader"); var btnMobile = document.getElementById("openContactModalMobile"); var btnFooter = document.getElementById("openContactModalFooter"); var btnTrims = document.getElementById("openContactModalTrims"); var span = document.getElementsByClassName("close-button")[0]; function openModal(e) { if (e) { e.preventDefault(); } if (modal) { modal.style.display = "block"; document.body.style.overflow = "hidden"; } } function closeModal() { if (modal) { modal.style.display = "none"; document.body.style.overflow = "auto"; } } if (btnHeader) btnHeader.addEventListener('click', openModal); if (btnMobile) btnMobile.addEventListener('click', openModal); if (btnFooter) btnFooter.addEventListener('click', openModal); if (span) span.addEventListener('click', closeModal); window.addEventListener('click', function(event) { if (event.target === modal) { closeModal(); } }); });
+</script>

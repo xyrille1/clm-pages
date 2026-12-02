@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nick Mayer Chevrolet Lewisburg - Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --brand-primary: #262626;
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #006DC7;
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header .site-name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="sitemap-header">
+  <div class="site-name">Nick Mayer Chevrolet Lewisburg</div>
+  <p>Visual Sitemap &middot; nickmayerchevroletgmcoflewisburg.com &middot; DealerOn &middot; Generated 2026-10-19</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>758</strong> total URLs</div>
+  <div class="stat"><strong>174</strong> structural pages</div>
+  <div class="stat"><strong>111</strong> new VDPs</div>
+  <div class="stat"><strong>396</strong> used VDPs</div>
+  <div class="stat"><strong>77</strong> offer detail pages</div>
+  <div class="stat"><strong>4</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <!-- NEW INVENTORY -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+        <div class="node-id">1.1</div>
+        <div class="node-name">New Inventory</div>
+        <div class="node-path">/searchnew.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">Search All Inventory</div>
+          <div class="node-path">/searchall.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">Shop EV Inventory</div>
+          <div class="node-path">/shop-ev-inventory.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name">Find My Car (New)</div>
+          <div class="node-path">/findmycar.aspx?type=New</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name">Order a Vehicle</div>
+          <div class="node-path">/ordervehicle.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.5')">
+          <div class="node-id">1.1.5</div>
+          <div class="node-name">Request a Quote</div>
+          <div class="node-path">/quote.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.6')">
+          <div class="node-id">1.1.6</div>
+          <div class="node-name">Schedule Test Drive</div>
+          <div class="node-path">/testdrive.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.7')">
+          <div class="node-id">1.1.7</div>
+          <div class="node-name">Chevy EV Test Drive</div>
+          <div class="node-path">/chevy-ev-test-drive</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.8')">
+          <div class="node-id">1.1.8</div>
+          <div class="node-name">Chevrolet Performance</div>
+          <div class="node-path">/chevrolet-performance</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>111</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/new-Lewisburg-{year}-Chevrolet-{model}-{trim}-{VIN}</span>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>60</strong> new vehicle offer detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/offerdetails-Symphony-Lewisburg-Tennessee-{year}-Chevrolet-{model}-{id}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODEL RESEARCH -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+        <div class="node-id">1.2</div>
+        <div class="node-name">Model Research</div>
+        <div class="node-path">/model-research.html</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">Chevrolet Models</div>
+          <div class="node-path">/chevrolet-models.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">2027 Silverado 1500</div>
+          <div class="node-path">/2027-silverado-1500</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">2026 Silverado LD</div>
+          <div class="node-path">/2026-chevrolet-silverado-ld</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">2026 Silverado HD</div>
+          <div class="node-path">/2026-chevrolet-silverado-hd</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">2026 Silverado EV</div>
+          <div class="node-path">/2026-chevrolet-silverado-ev</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.6')">
+          <div class="node-id">1.2.6</div>
+          <div class="node-name">2026 Colorado</div>
+          <div class="node-path">/2026-chevrolet-colorado</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.7')">
+          <div class="node-id">1.2.7</div>
+          <div class="node-name">2026 Equinox</div>
+          <div class="node-path">/2026-chevrolet-equinox</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.8')">
+          <div class="node-id">1.2.8</div>
+          <div class="node-name">2026 Equinox EV</div>
+          <div class="node-path">/2026-chevrolet-equinox-ev</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.9')">
+          <div class="node-id">1.2.9</div>
+          <div class="node-name">2026 Blazer</div>
+          <div class="node-path">/2026-chevrolet-blazer</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.10')">
+          <div class="node-id">1.2.10</div>
+          <div class="node-name">2026 Blazer EV</div>
+          <div class="node-path">/2026-chevrolet-blazer-ev</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.11')">
+          <div class="node-id">1.2.11</div>
+          <div class="node-name">2026 Trax</div>
+          <div class="node-path">/2026-chevrolet-trax</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.12')">
+          <div class="node-id">1.2.12</div>
+          <div class="node-name">2026 Trailblazer</div>
+          <div class="node-path">/2026-chevrolet-trailblazer</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.13')">
+          <div class="node-id">1.2.13</div>
+          <div class="node-name">2026 Traverse</div>
+          <div class="node-path">/2026-chevrolet-traverse</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.14')">
+          <div class="node-id">1.2.14</div>
+          <div class="node-name">2026 Tahoe</div>
+          <div class="node-path">/2026-chevrolet-tahoe</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.15')">
+          <div class="node-id">1.2.15</div>
+          <div class="node-name">2026 Suburban</div>
+          <div class="node-path">/2026-chevrolet-suburban</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.16')">
+          <div class="node-id">1.2.16</div>
+          <div class="node-name">2027 Bolt</div>
+          <div class="node-path">/2027-chevrolet-bolt</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.17')">
+          <div class="node-id">1.2.17</div>
+          <div class="node-name">2026 Corvette Stingray</div>
+          <div class="node-path">/2026-chevrolet-corvette-stingray</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.18')">
+          <div class="node-id">1.2.18</div>
+          <div class="node-name">2026 Corvette E-Ray</div>
+          <div class="node-path">/2026-chevrolet-corvette-e-ray</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.19')">
+          <div class="node-id">1.2.19</div>
+          <div class="node-name">2026 Corvette Z06</div>
+          <div class="node-path">/2026-chevrolet-corvette-z06</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPARISONS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+        <div class="node-id">1.3</div>
+        <div class="node-name">Model Comparisons</div>
+        <div class="node-path">/*-vs-*</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">Silverado 1500 vs F-150</div>
+          <div class="node-path">/silverado-1500-vs-ford-f-150</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">Silverado 1500 vs Ram 1500</div>
+          <div class="node-path">/silverado-1500-vs-ram-1500</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">Silverado 1500 vs Tundra</div>
+          <div class="node-path">/silverado-1500-vs-toyota-tundra</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.4')">
+          <div class="node-id">1.3.4</div>
+          <div class="node-name">2026 Silverado 1500 vs Tundra</div>
+          <div class="node-path">/2026-chevrolet-silverado-1500-vs.-2026-toyota-tund.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.5')">
+          <div class="node-id">1.3.5</div>
+          <div class="node-name">Silverado EV vs F-150 Lightning</div>
+          <div class="node-path">/silverado-ev-vs-ford-f-150-lightning</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.6')">
+          <div class="node-id">1.3.6</div>
+          <div class="node-name">Silverado EV vs Cybertruck</div>
+          <div class="node-path">/silverado-ev-vs-tesla-cybertruck</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.7')">
+          <div class="node-id">1.3.7</div>
+          <div class="node-name">Silverado EV vs Rivian R1T</div>
+          <div class="node-path">/silverado-ev-vs-rivian-r1t</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.8')">
+          <div class="node-id">1.3.8</div>
+          <div class="node-name">2026 Colorado vs Tacoma</div>
+          <div class="node-path">/2026-chevrolet-colorado-vs-2026-toyota-tacoma.html</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOCATION PAGES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+        <div class="node-id">1.4</div>
+        <div class="node-name">Location Pages</div>
+        <div class="node-path">/chevrolet-dealer-in-lewisburg-tn.html</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">Dealer Near Columbia</div>
+          <div class="node-path">/chevrolet-dealer-near-columbia-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Dealer Near Shelbyville</div>
+          <div class="node-path">/chevrolet-dealer-near-shelbyville-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">Dealer Near Cornersville</div>
+          <div class="node-path">/chevrolet-dealer-near-cornersville-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.4')">
+          <div class="node-id">1.4.4</div>
+          <div class="node-name">Dealer Near Chapel Hill</div>
+          <div class="node-path">/chevrolet-dealer-near-chapel-hill-tn.html</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRIM / LOCAL MODEL PAGES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+        <div class="node-id">1.5</div>
+        <div class="node-name">Trim &amp; Local Model Pages</div>
+        <div class="node-path">/20XX-chevrolet-*-in-lewisburg-tn.html</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">2026 Colorado For Sale</div>
+          <div class="node-path">/2026-chevrolet-colorado-for-sale-in-lewisburg-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">2026 Traverse For Sale</div>
+          <div class="node-path">/2026-chevrolet-traverse-for-sale-in-lewisburg-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">2026 Trax LT</div>
+          <div class="node-path">/2026-chevrolet-trax-lt-in-lewisburg-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.4')">
+          <div class="node-id">1.5.4</div>
+          <div class="node-name">2026 Silverado 1500 Trail Boss</div>
+          <div class="node-path">/2026-chevrolet-silverado-1500-trail-boss.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.5')">
+          <div class="node-id">1.5.5</div>
+          <div class="node-name">2027 Equinox LT</div>
+          <div class="node-path">/2027-chevrolet-equinox-lt-in-lewisburg-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.6')">
+          <div class="node-id">1.5.6</div>
+          <div class="node-name">2027 Equinox RS</div>
+          <div class="node-path">/2027-chevrolet-equinox-rs-in-lewisburg-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.7')">
+          <div class="node-id">1.5.7</div>
+          <div class="node-name">2027 Bolt LT</div>
+          <div class="node-path">/2027-chevrolet-bolt-lt-in-lewisburg-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.8')">
+          <div class="node-id">1.5.8</div>
+          <div class="node-name">2027 Bolt LT (no city slug)</div>
+          <div class="node-path">/2027-chevrolet-bolt-lt.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.9')">
+          <div class="node-id">1.5.9</div>
+          <div class="node-name">2027 Bolt RS</div>
+          <div class="node-path">/2027-chevrolet-bolt-rs-in-lewisburg-tn.html</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRE-OWNED -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+        <div class="node-id">1.6</div>
+        <div class="node-name">Pre-Owned</div>
+        <div class="node-path">/searchused.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">Under $20K</div>
+          <div class="node-path">/under-20k.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">Low Mileage Vehicles</div>
+          <div class="node-path">/low-mileage-vehicles.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">CARFAX 1-Owner</div>
+          <div class="node-path">/carfax-1-owner.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">About CarBravo</div>
+          <div class="node-path">/about-carbravo</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.5')">
+          <div class="node-id">1.6.5</div>
+          <div class="node-name">Find My Car (Used)</div>
+          <div class="node-path">/findmycar.aspx?type=Used</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.6')">
+          <div class="node-id">1.6.6</div>
+          <div class="node-name">Request a Quote (Used)</div>
+          <div class="node-path">/quote.aspx?type=Used</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.7')">
+          <div class="node-id">1.6.7</div>
+          <div class="node-name">Test Drive (Used)</div>
+          <div class="node-path">/testdrive.aspx?type=Used</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.8')">
+          <div class="node-id">1.6.8</div>
+          <div class="node-name">Value Your Trade (Used)</div>
+          <div class="node-path">/trade.aspx?type=Used</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>396</strong> used vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/used-Lewisburg-{year}-{Make}-{model}-{trim}-{VIN}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINANCE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+        <div class="node-id">1.7</div>
+        <div class="node-name">Finance</div>
+        <div class="node-path">/finance.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">Payment Calculator</div>
+          <div class="node-path">/paymentcalc.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Get Pre-Approved</div>
+          <div class="node-path">/preapproved.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Value Your Trade</div>
+          <div class="node-path">/trade.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Trade-In Form</div>
+          <div class="node-path">/tradeinform.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">Instant Cash Offer</div>
+          <div class="node-path">/instant-cash-offer.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">KBB Instant Cash Offer</div>
+          <div class="node-path">/kbb-instant-cash-offer</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">KBB Instant Cash Offer (case variant)</div>
+          <div class="node-path">/KBB-Instant-Cash-Offer</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.8')">
+          <div class="node-id">1.7.8</div>
+          <div class="node-name">We'll Buy Your Car</div>
+          <div class="node-path">/well-buy-your-car.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.9')">
+          <div class="node-id">1.7.9</div>
+          <div class="node-name">Free Equifax Credit Score</div>
+          <div class="node-path">/free-equifax-credit-score.html</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROTECTION PLANS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+        <div class="node-id">1.8</div>
+        <div class="node-name">Protection Plans</div>
+        <div class="node-path">/protection-plan-chevrolet</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">EV Protection Plan</div>
+          <div class="node-path">/ev-protection-plan-chevrolet</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">Pre-Paid Maintenance</div>
+          <div class="node-path">/pre-paid-maintenance-chevrolet</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">EV Pre-Paid Maintenance</div>
+          <div class="node-path">/ev-pre-paid-maintenance-chevrolet</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.4')">
+          <div class="node-id">1.8.4</div>
+          <div class="node-name">GAP Coverage</div>
+          <div class="node-path">/gap-coverage-chevrolet</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.5')">
+          <div class="node-id">1.8.5</div>
+          <div class="node-name">Tire &amp; Wheel Protection</div>
+          <div class="node-path">/tire-wheel-protection-chevrolet</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICE & PARTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.9')" title="Click to annotate">
+        <div class="node-id">1.9</div>
+        <div class="node-name">Service &amp; Parts</div>
+        <div class="node-path">/service</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.9.1')">
+          <div class="node-id">1.9.1</div>
+          <div class="node-name">Schedule Service</div>
+          <div class="node-path">/serviceappmt.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.2')">
+          <div class="node-id">1.9.2</div>
+          <div class="node-name">Order Parts</div>
+          <div class="node-path">/orderparts.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.3')">
+          <div class="node-id">1.9.3</div>
+          <div class="node-name">Service Research</div>
+          <div class="node-path">/service-research.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.4')">
+          <div class="node-id">1.9.4</div>
+          <div class="node-name">Certified Service: Oil Change</div>
+          <div class="node-path">/certified-service-oil-change</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.5')">
+          <div class="node-id">1.9.5</div>
+          <div class="node-name">Certified Service: Brakes</div>
+          <div class="node-path">/certified-service-brake</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.6')">
+          <div class="node-id">1.9.6</div>
+          <div class="node-name">Certified Service: Battery</div>
+          <div class="node-path">/certified-service-battery</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.7')">
+          <div class="node-id">1.9.7</div>
+          <div class="node-name">New Tires</div>
+          <div class="node-path">/new-tires</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.8')">
+          <div class="node-id">1.9.8</div>
+          <div class="node-name">Tire Finder</div>
+          <div class="node-path">/tire-finder.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.9')">
+          <div class="node-id">1.9.9</div>
+          <div class="node-name">Tire Match Program</div>
+          <div class="node-path">/tire-match-program.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.10')">
+          <div class="node-id">1.9.10</div>
+          <div class="node-name">Service Pay Over Time</div>
+          <div class="node-path">/service-now-pay-over-time.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.11')">
+          <div class="node-id">1.9.11</div>
+          <div class="node-name">Parts Warranty</div>
+          <div class="node-path">/parts-warranty.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.12')">
+          <div class="node-id">1.9.12</div>
+          <div class="node-name">OnStar</div>
+          <div class="node-path">/onstar-chevrolet</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.13')">
+          <div class="node-id">1.9.13</div>
+          <div class="node-name">GM Energy</div>
+          <div class="node-path">/gm-energy</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.14')">
+          <div class="node-id">1.9.14</div>
+          <div class="node-name">My Rewards (GM)</div>
+          <div class="node-path">/my-rewards-gm</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>17</strong> service &amp; parts offer detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/offerdetails-OEM|Service--Parts-Lewisburg-Tennessee-{offer}-{id}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPECIALS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.10')" title="Click to annotate">
+        <div class="node-id">1.10</div>
+        <div class="node-name">Specials</div>
+        <div class="node-path">/chevroletspecialoffers</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.10.1')">
+          <div class="node-id">1.10.1</div>
+          <div class="node-name">New Specials</div>
+          <div class="node-path">/newspecials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.2')">
+          <div class="node-id">1.10.2</div>
+          <div class="node-name">New Vehicle Specials</div>
+          <div class="node-path">/new-vehicle-specials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.3')">
+          <div class="node-id">1.10.3</div>
+          <div class="node-name">Used Specials</div>
+          <div class="node-path">/usedspecials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.4')">
+          <div class="node-id">1.10.4</div>
+          <div class="node-name">CPO Specials</div>
+          <div class="node-path">/cpo-specials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.5')">
+          <div class="node-id">1.10.5</div>
+          <div class="node-name">Service &amp; Parts Specials</div>
+          <div class="node-path">/service-parts-specials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.6')">
+          <div class="node-id">1.10.6</div>
+          <div class="node-name">Manufacturer Specials</div>
+          <div class="node-path">/manufacturer-specials.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.7')">
+          <div class="node-id">1.10.7</div>
+          <div class="node-name">Manufacturer Incentives</div>
+          <div class="node-path">/manufacturer-incentives.aspx</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DEALERSHIP -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.11')" title="Click to annotate">
+        <div class="node-id">1.11</div>
+        <div class="node-name">Dealership</div>
+        <div class="node-path">/aboutus.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.11.1')">
+          <div class="node-id">1.11.1</div>
+          <div class="node-name">Hours &amp; Directions</div>
+          <div class="node-path">/hours.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.2')">
+          <div class="node-id">1.11.2</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contactus.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.3')">
+          <div class="node-id">1.11.3</div>
+          <div class="node-name">Our Staff</div>
+          <div class="node-path">/staff.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.4')">
+          <div class="node-id">1.11.4</div>
+          <div class="node-name">Why Buy Nick Mayer</div>
+          <div class="node-path">/why-buy-nick-mayer.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.5')">
+          <div class="node-id">1.11.5</div>
+          <div class="node-name">Chevrolet &amp; American Cancer Society</div>
+          <div class="node-path">/chevrolet-american-cancer-society</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.6')">
+          <div class="node-id">1.11.6</div>
+          <div class="node-name">Careers</div>
+          <div class="node-path">/careers.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.7')">
+          <div class="node-id">1.11.7</div>
+          <div class="node-name">Employment</div>
+          <div class="node-path">/employment</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.8')">
+          <div class="node-id">1.11.8</div>
+          <div class="node-name">Technician Opportunities</div>
+          <div class="node-path">/careers-technicians-opportunities-2</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.12')" title="Click to annotate">
+        <div class="node-id">1.12</div>
+        <div class="node-name">Blog</div>
+        <div class="node-path">/blog</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.12.1')">
+          <div class="node-id">1.12.1</div>
+          <div class="node-name">Buick Service Reasons</div>
+          <div class="node-path">/blog/5-reasons-you-should-always-go-to-your-lewisburg-buick-dealer-for-buick-service</div>
+          <span class="node-badge">Buick topic</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.12.2')">
+          <div class="node-id">1.12.2</div>
+          <div class="node-name">2022 GMC Terrain</div>
+          <div class="node-path">/blog/see-why-drivers-love-the-2022-gmc-terrain</div>
+          <span class="node-badge">GMC topic</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <!-- ── ARCHIVE ── -->
+  <div class="section-label-wrap">
+    <span class="section-label">Archive: Prior Model Year Pages</span>
+  </div>
+  <div class="footer-section">
+    <h3>2025 Model Year Pages (18)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2025-chevrolet-brightdrop</span>
+      <span class="footer-tag">/2025-chevrolet-trax</span>
+      <span class="footer-tag">/2025-chevrolet-blazer</span>
+      <span class="footer-tag">/2025-chevrolet-blazer-ev</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-hd</span>
+      <span class="footer-tag">/2025-chevrolet-equinox</span>
+      <span class="footer-tag">/2025-chevrolet-equinox-ev</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-ev</span>
+      <span class="footer-tag">/2025-chevrolet-suburban</span>
+      <span class="footer-tag">/2025-chevrolet-tahoe</span>
+      <span class="footer-tag">/2025-chevrolet-trailblazer</span>
+      <span class="footer-tag">/2025-chevrolet-silverado-ld</span>
+      <span class="footer-tag">/2025-chevrolet-malibu</span>
+      <span class="footer-tag">/2025-chevrolet-traverse</span>
+      <span class="footer-tag">/2025-chevrolet-colorado</span>
+      <span class="footer-tag">/2025-chevrolet-corvette-z06</span>
+      <span class="footer-tag">/2025-chevrolet-corvette-e-ray</span>
+      <span class="footer-tag">/2025-chevrolet-corvette-stingray</span>
+    </div>
+    <h3>2024 Model Year Pages (18)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2024-chevrolet-trax</span>
+      <span class="footer-tag">/2024-chevrolet-silverado-hd</span>
+      <span class="footer-tag">/2024-chevrolet-equinox</span>
+      <span class="footer-tag">/2024-chevrolet-malibu</span>
+      <span class="footer-tag">/2024-chevrolet-trailblazer</span>
+      <span class="footer-tag">/2024-chevrolet-corvette-e-ray</span>
+      <span class="footer-tag">/2024-chevrolet-corvette-z06</span>
+      <span class="footer-tag">/2024-chevrolet-corvette-stingray</span>
+      <span class="footer-tag">/2024-chevrolet-blazer</span>
+      <span class="footer-tag">/2024-chevrolet-camaro</span>
+      <span class="footer-tag">/2024-chevrolet-silverado-ld</span>
+      <span class="footer-tag">/2024-chevrolet-blazer-ev</span>
+      <span class="footer-tag">/2024-chevrolet-suburban</span>
+      <span class="footer-tag">/2024-chevrolet-tahoe</span>
+      <span class="footer-tag">/2024-chevrolet-traverse</span>
+      <span class="footer-tag">/2024-chevrolet-colorado</span>
+      <span class="footer-tag">/2024-chevrolet-equinox-ev</span>
+      <span class="footer-tag">/2024-chevrolet-silverado-ev</span>
+    </div>
+    <h3>2022 Research Pages (4)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2022-model-research-nick-mayer-lewisburg</span>
+      <span class="footer-tag">/2022-chevrolet-camaro-nick-mayer-lewisburg</span>
+      <span class="footer-tag">/2022-chevrolet-tahoe-nick-mayer-lewisburg</span>
+      <span class="footer-tag">/2022-chevrolet-silverado-1500-nick-mayer-lewisburg-tn</span>
+    </div>
+    <h3>Legacy 2020 to 2022 Model Pages (16)</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/2020chevrolettraverse.html</span>
+      <span class="footer-tag">/2021chevrolettrailblazer.html</span>
+      <span class="footer-tag">/2021chevroletsurburban.html</span>
+      <span class="footer-tag">/2020chevroletspark.html</span>
+      <span class="footer-tag">/2020chevroletsonic.html</span>
+      <span class="footer-tag">/2020chevroletmalibu.html</span>
+      <span class="footer-tag">/2020chevroletimpala.html</span>
+      <span class="footer-tag">/2020chevroletboltev.html</span>
+      <span class="footer-tag">/2020chevroletcamaro.html</span>
+      <span class="footer-tag">/2020chevroletcorvette.html</span>
+      <span class="footer-tag">/2020chevroletsilverado.html</span>
+      <span class="footer-tag">/2020chevroletsilveradohd.html</span>
+      <span class="footer-tag">/2022chevroletspark.html</span>
+      <span class="footer-tag">/2022chevroletequinox.html</span>
+      <span class="footer-tag">/2022chevrolettrailblazer.html</span>
+      <span class="footer-tag">/2022chevrolettrax.html</span>
+    </div>
+  </div>
+
+  <!-- ── UTILITY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Utility Pages</span>
+  </div>
+  <div class="footer-section">
+    <h3>Legal, Privacy &amp; Utility</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/privacy.aspx</span>
+      <span class="footer-tag">/privacy-policy</span>
+      <span class="footer-tag">/privacy-request</span>
+      <span class="footer-tag">/privacy-requests</span>
+      <span class="footer-tag">/amp-contact-request-confirmation.html</span>
+      <span class="footer-tag">/ai-discovery-page.html</span>
+    </div>
+  </div>
+
+  <!-- ── VDP SUMMARY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs): 507 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs: 111 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Silverado</span>
+      <span class="footer-tag">Colorado</span>
+      <span class="footer-tag">Equinox</span>
+      <span class="footer-tag">Trax</span>
+      <span class="footer-tag">Trailblazer</span>
+      <span class="footer-tag">Traverse</span>
+      <span class="footer-tag">Tahoe</span>
+      <span class="footer-tag">Suburban</span>
+      <span class="footer-tag">Blazer</span>
+      <span class="footer-tag">Express</span>
+      <span class="footer-tag">Corvette</span>
+      <span class="footer-tag">Bolt</span>
+    </div>
+    <h3>Used Vehicle VDPs: 396 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Multi-make inventory</span>
+      <span class="footer-tag">Chevrolet</span>
+      <span class="footer-tag">Ford</span>
+      <span class="footer-tag">Lincoln</span>
+      <span class="footer-tag">GMC</span>
+      <span class="footer-tag">Buick</span>
+      <span class="footer-tag">Cadillac</span>
+      <span class="footer-tag">Jeep</span>
+      <span class="footer-tag">RAM</span>
+      <span class="footer-tag">Toyota</span>
+      <span class="footer-tag">Honda</span>
+      <span class="footer-tag">Nissan</span>
+      <span class="footer-tag">Hyundai</span>
+      <span class="footer-tag">Kia</span>
+      <span class="footer-tag">Volkswagen</span>
+      <span class="footer-tag">Audi</span>
+      <span class="footer-tag">BMW</span>
+    </div>
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

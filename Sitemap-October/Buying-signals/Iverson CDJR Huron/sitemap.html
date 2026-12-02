@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iverson CDJR Huron — Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Brand typography (per brand guideline, inferred): headings DM Sans 700, body Roboto 400/500/700. Sitemap UI keeps Inter + JetBrains Mono. -->
+<style>
+:root {
+  --brand-primary: #000000;
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #C71806; /* observed accent, unconfirmed (guideline open item 10) */
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="sitemap-header">
+  <h1>Iverson CDJR Huron</h1>
+  <p>Visual Sitemap &middot; iversonhuron.com &middot; Dealer Inspire (WordPress) &middot; Generated 2026-10-19</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>439</strong> total URLs</div>
+  <div class="stat"><strong>90</strong> structural pages</div>
+  <div class="stat"><strong>203</strong> new VDPs</div>
+  <div class="stat"><strong>146</strong> used VDPs</div>
+  <div class="stat"><strong>0</strong> special offer URLs</div>
+  <div class="stat"><strong>4</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <!-- NEW VEHICLES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+          <div class="node-id">1.1</div>
+          <div class="node-name">New Vehicles</div>
+          <div class="node-path">/new-vehicles/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">Chrysler</div>
+          <div class="node-path">/new-vehicles/chrysler/</div>
+          <span class="node-badge">3 models</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">Dodge</div>
+          <div class="node-path">/new-vehicles/dodge/</div>
+          <span class="node-badge">3 models</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name">Jeep</div>
+          <div class="node-path">/new-vehicles/jeep/</div>
+          <span class="node-badge">9 models</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name">Ram</div>
+          <div class="node-path">/new-vehicles/ram/</div>
+          <span class="node-badge">6 models</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.5')">
+          <div class="node-id">1.1.5</div>
+          <div class="node-name">Custom Factory Order</div>
+          <div class="node-path">/custom-factory-order/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.6')">
+          <div class="node-id">1.1.6</div>
+          <div class="node-name">Get a Brochure</div>
+          <div class="node-path">/get-a-brochure/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.7')">
+          <div class="node-id">1.1.7</div>
+          <div class="node-name">Vehicle Finder Service</div>
+          <div class="node-path">/vehicle-finder-service/</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>203</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/inventory/new-{year}-{make}-{model}-{trim}-{vin}/</span>
+        </div>
+      </div>
+    </div>
+    <!-- USED VEHICLES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+          <div class="node-id">1.2</div>
+          <div class="node-name">Used Vehicles</div>
+          <div class="node-path">/used-vehicles/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">Used SUVs</div>
+          <div class="node-path">/used-vehicles/used-suvs/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">Priced Under $10K</div>
+          <div class="node-path">/used-vehicles/priced-under-10k/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">Priced Under $15K</div>
+          <div class="node-path">/used-vehicles/priced-under-15k/</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>146</strong> used vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/inventory/used-{year}-{make}-{model}-{trim}-{vin}/</span>
+        </div>
+      </div>
+    </div>
+    <!-- CDJR RESEARCH -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+          <div class="node-id">1.3</div>
+          <div class="node-name">CDJR Research</div>
+          <div class="node-path">/cdjr-research/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">Models Sitemap</div>
+          <div class="node-path">/models-sitemap/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">2026 Jeep Gladiator</div>
+          <div class="node-path">/2026-jeep-gladiator-for-sale-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">2026 Jeep Wrangler</div>
+          <div class="node-path">/2026-jeep-wrangler-for-sale-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.4')">
+          <div class="node-id">1.3.4</div>
+          <div class="node-name">2026 Ram 1500</div>
+          <div class="node-path">/2026-ram-1500-for-sale-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.5')">
+          <div class="node-id">1.3.5</div>
+          <div class="node-name">2026 Ram 1500 Laramie</div>
+          <div class="node-path">/2026-ram-1500-laramie-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.6')">
+          <div class="node-id">1.3.6</div>
+          <div class="node-name">2027 Chrysler Pacifica Select</div>
+          <div class="node-path">/2027-chrysler-pacifica-select-for-sale-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.7')">
+          <div class="node-id">1.3.7</div>
+          <div class="node-name">2027 Jeep Grand Cherokee</div>
+          <div class="node-path">/2027-jeep-grand-cherokee-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.8')">
+          <div class="node-id">1.3.8</div>
+          <div class="node-name">Uconnect</div>
+          <div class="node-path">/uconnect/</div>
+        </div>
+      </div>
+    </div>
+    <!-- COMPARISONS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+          <div class="node-id">1.4</div>
+          <div class="node-name">Comparisons</div>
+          <div class="node-path">/comparisons-sitemap/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">Grand Cherokee vs 4Runner</div>
+          <div class="node-path">/2026-jeep-grand-cherokee-vs-2026-toyota-4runner/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Grand Cherokee L vs Highlander</div>
+          <div class="node-path">/2026-jeep-grand-cherokee-l-vs-2026-toyota-highlander-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">Ram 1500 vs F-150</div>
+          <div class="node-path">/2026-ram-1500-vs-2026-ford-f-150-in-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.4')">
+          <div class="node-id">1.4.4</div>
+          <div class="node-name">Wrangler vs Bronco</div>
+          <div class="node-path">/2026-jeep-wrangler-vs-2026-ford-bronco-in-huron-sd/</div>
+        </div>
+      </div>
+    </div>
+    <!-- SPECIALS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+          <div class="node-id">1.5</div>
+          <div class="node-name">Specials</div>
+          <div class="node-path">/offers-incentives/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">Service Specials</div>
+          <div class="node-path">/service-specials/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">Parts Specials</div>
+          <div class="node-path">/parts-specials/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">On-the-Job Allowance</div>
+          <div class="node-path">/on-the-job-allowance/</div>
+        </div>
+      </div>
+    </div>
+    <!-- FINANCE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+          <div class="node-id">1.6</div>
+          <div class="node-name">Finance</div>
+          <div class="node-path">/finance/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">Apply for Financing</div>
+          <div class="node-path">/finance/apply-for-financing/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">Car Buying Tips</div>
+          <div class="node-path">/finance/car-buying-tips/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Payment Calculator</div>
+          <div class="node-path">/payment-calculator/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">KBB Instant Cash Offer</div>
+          <div class="node-path">/kbb-instant-cash-offer/</div>
+        </div>
+      </div>
+    </div>
+    <!-- SERVICE &AMP; PARTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+          <div class="node-id">1.7</div>
+          <div class="node-name">Service &amp; Parts</div>
+          <div class="node-path">/service-department/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">Schedule Service</div>
+          <div class="node-path">/service-scheduler/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Contact Service</div>
+          <div class="node-path">/contact-service/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Service &amp; Parts Tips</div>
+          <div class="node-path">/service-department/service-and-parts-tips/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Service Video Library</div>
+          <div class="node-path">/service-video-library/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">Parts &amp; Accessories</div>
+          <div class="node-path">/parts-accessories/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">Order Parts</div>
+          <div class="node-path">/order-parts/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">Contact Parts</div>
+          <div class="node-path">/contact-parts/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.8')">
+          <div class="node-id">1.7.8</div>
+          <div class="node-name">Bookings</div>
+          <div class="node-path">/bookings/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.9')">
+          <div class="node-id">1.7.9</div>
+          <div class="node-name">Reservations</div>
+          <div class="node-path">/reservations/</div>
+        </div>
+      </div>
+    </div>
+    <!-- AREAS SERVED -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+          <div class="node-id">1.8</div>
+          <div class="node-name">Areas Served</div>
+          <div class="node-path">no hub page</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">Huron, SD</div>
+          <div class="node-path">/chrysler-dodge-jeep-ram-dealer-near-huron-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">De Smet, SD</div>
+          <div class="node-path">/chrysler-dodge-jeep-ram-dealer-near-de-smet-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">Watertown, SD</div>
+          <div class="node-path">/chrysler-dodge-jeep-ram-dealer-near-watertown-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.4')">
+          <div class="node-id">1.8.4</div>
+          <div class="node-name">Aberdeen, SD</div>
+          <div class="node-path">/chrysler-dodge-jeep-ram-dealer-near-aberdeen-sd/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.5')">
+          <div class="node-id">1.8.5</div>
+          <div class="node-name">Pierre, SD</div>
+          <div class="node-path">/chrysler-dodge-jeep-ram-dealer-near-pierre-sd/</div>
+          <span class="node-badge">Review: 105.6 mi</span>
+        </div>
+      </div>
+    </div>
+    <!-- ABOUT US -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.9')" title="Click to annotate">
+          <div class="node-id">1.9</div>
+          <div class="node-name">About Us</div>
+          <div class="node-path">/about-us/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.9.1')">
+          <div class="node-id">1.9.1</div>
+          <div class="node-name">Staff</div>
+          <div class="node-path">/about-us/staff/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.2')">
+          <div class="node-id">1.9.2</div>
+          <div class="node-name">Reviews</div>
+          <div class="node-path">/about-us/reviews/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.3')">
+          <div class="node-id">1.9.3</div>
+          <div class="node-name">Customer Testimonials</div>
+          <div class="node-path">/about-us/customer-testimonials/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.4')">
+          <div class="node-id">1.9.4</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contact-us/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.5')">
+          <div class="node-id">1.9.5</div>
+          <div class="node-name">Careers</div>
+          <div class="node-path">/careers/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.6')">
+          <div class="node-id">1.9.6</div>
+          <div class="node-name">Employment Application</div>
+          <div class="node-path">/careers/employment-application/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.7')">
+          <div class="node-id">1.9.7</div>
+          <div class="node-name">Request a Sponsorship</div>
+          <div class="node-path">/request-a-sponsorship/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.8')">
+          <div class="node-id">1.9.8</div>
+          <div class="node-name">AI Discovery Page</div>
+          <div class="node-path">/ai-discovey-page/</div>
+          <span class="node-badge">Review: slug typo</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.9')">
+          <div class="node-id">1.9.9</div>
+          <div class="node-name">ABRA Auto Body of Mitchell</div>
+          <div class="node-path">/abra-auto-body-of-mitchell/</div>
+          <span class="node-badge">Review: Mitchell page</span>
+        </div>
+      </div>
+    </div>
+    <!-- BLOG -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.10')" title="Click to annotate">
+          <div class="node-id">1.10</div>
+          <div class="node-name">Blog</div>
+          <div class="node-path">/blog-posts-sitemap/</div>
+        </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.10.1')">
+          <div class="node-id">1.10.1</div>
+          <div class="node-name">2025 Jeep Grand Cherokee Specs</div>
+          <div class="node-path">/2025-jeep-grand-cherokee-specs/</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.2')">
+          <div class="node-id">1.10.2</div>
+          <div class="node-name">Post (ID 102)</div>
+          <div class="node-path">/?page_id=102</div>
+          <span class="node-badge">Review: no slug</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <!-- ── MODEL SHOWROOM ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">New Model Showroom Pages (1.1.1 – 1.1.4) — 21 Pages</span>
+  </div>
+  <div class="footer-section">
+    <h3>Chrysler — 3 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/new-vehicles/pacifica/</span>
+      <span class="footer-tag">/new-vehicles/pacifica-plug-in-hybrid/</span>
+      <span class="footer-tag">/new-vehicles/voyager/</span>
+    </div>
+    <h3>Dodge — 3 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/new-vehicles/charger/</span>
+      <span class="footer-tag">/new-vehicles/durango/</span>
+      <span class="footer-tag">/new-vehicles/hornet/</span>
+    </div>
+    <h3>Jeep — 9 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/new-vehicles/compass/</span>
+      <span class="footer-tag">/new-vehicles/cherokee/</span>
+      <span class="footer-tag">/new-vehicles/wrangler/</span>
+      <span class="footer-tag">/new-vehicles/wrangler-4xe/</span>
+      <span class="footer-tag">/new-vehicles/gladiator/</span>
+      <span class="footer-tag">/new-vehicles/grand-cherokee/</span>
+      <span class="footer-tag">/new-vehicles/grand-cherokee-4xe/</span>
+      <span class="footer-tag">/new-vehicles/grand-cherokee-l/</span>
+      <span class="footer-tag">/new-vehicles/grand-wagoneer/</span>
+    </div>
+    <h3>Ram — 6 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/new-vehicles/ram-1500/</span>
+      <span class="footer-tag">/new-vehicles/ram-2500/</span>
+      <span class="footer-tag">/new-vehicles/ram-3500/</span>
+      <span class="footer-tag">/new-vehicles/chassis-cab/</span>
+      <span class="footer-tag">/new-vehicles/promaster/</span>
+      <span class="footer-tag">/new-vehicles/promaster-ev/</span>
+    </div>
+  </div>
+
+  <!-- ── UTILITY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Utility &amp; Legal Pages</span>
+  </div>
+  <div class="footer-section">
+    <h3>Utility, Legal &amp; Feeds</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/sitemap/</span>
+      <span class="footer-tag">/terms-of-use/</span>
+      <span class="footer-tag">/privacy-policy/</span>
+      <span class="footer-tag">/thank-you-for-contacting-us/</span>
+      <span class="footer-tag">/dealer-inspire-inventory/locations_kml (geo sitemap)</span>
+    </div>
+  </div>
+
+  <!-- ── VDP SUMMARY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) — 349 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs — 203 pages (2026: 96 · 2027: 107)</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Ram 1500 (62)</span>
+      <span class="footer-tag">Ram 2500 (30)</span>
+      <span class="footer-tag">Jeep Grand Cherokee (22)</span>
+      <span class="footer-tag">Ram 3500 (18)</span>
+      <span class="footer-tag">Jeep Wrangler (12)</span>
+      <span class="footer-tag">Jeep Compass (9)</span>
+      <span class="footer-tag">Jeep Grand Cherokee L (9)</span>
+      <span class="footer-tag">Jeep Grand Wagoneer L (8)</span>
+      <span class="footer-tag">Jeep Grand Wagoneer (7)</span>
+      <span class="footer-tag">Chrysler Pacifica (6)</span>
+      <span class="footer-tag">Ram ProMaster (6)</span>
+      <span class="footer-tag">Jeep Cherokee (4)</span>
+      <span class="footer-tag">Dodge Charger (3)</span>
+      <span class="footer-tag">Dodge Durango (3)</span>
+      <span class="footer-tag">Ram 5500 (2)</span>
+      <span class="footer-tag">Ram 4500 (1)</span>
+      <span class="footer-tag">HW Dump Trailer (1)</span>
+    </div>
+    <h3>Used Vehicle VDPs — 146 pages (model years 2000–2026)</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Ram (36)</span>
+      <span class="footer-tag">Ford (33)</span>
+      <span class="footer-tag">Jeep (25)</span>
+      <span class="footer-tag">Chevrolet (20)</span>
+      <span class="footer-tag">Chrysler (7)</span>
+      <span class="footer-tag">Dodge (5)</span>
+      <span class="footer-tag">GMC (4)</span>
+      <span class="footer-tag">Kia (4)</span>
+      <span class="footer-tag">Hyundai (3)</span>
+      <span class="footer-tag">Nissan (3)</span>
+      <span class="footer-tag">Lincoln (2)</span>
+      <span class="footer-tag">Subaru (2)</span>
+      <span class="footer-tag">Pontiac (1)</span>
+      <span class="footer-tag">Toyota (1)</span>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:28px;font-size:11px;color:var(--text-muted);">
+    Iverson CDJR Huron &middot; 2500 Dakota Ave S, Huron, SD 57350 &middot; Sales (605) 570-9404
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

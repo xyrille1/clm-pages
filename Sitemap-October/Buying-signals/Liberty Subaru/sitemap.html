@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liberty Subaru — Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Brand: Liberty Subaru. Guideline palette and typography are UNRESOLVED (theme CSS not captured),
+   so --brand-primary falls back to #000000. Candidate accent #1F77B2 is inference-only and not applied.
+   Brand heading/body typefaces: [NEEDS INPUT]. Sitemap UI keeps Inter + JetBrains Mono. */
+:root {
+  --brand-primary: #000000;
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #5a5a5a;
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── REVIEW FLAG ── */
+.node-flag {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  margin-top: 5px;
+  color: var(--badge-redirect-text);
+}
+.footer-section h3 .ref { font-family: var(--font-mono); font-weight: 500; }
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+
+</head>
+<body>
+<div class="sitemap-header">
+  <h1>Liberty Subaru</h1>
+  <p>Visual Sitemap &middot; drivelibertysubaru.com &middot; Generated 2026-10-19</p>
+  <p style="margin-bottom:0;">1000 E Park Ave, Libertyville, IL 60048</p>
+</div>
+<div class="stats-bar">
+  <div class="stat"><strong>470</strong> total URLs</div>
+  <div class="stat"><strong>266</strong> structural pages</div>
+  <div class="stat"><strong>131</strong> new VDPs</div>
+  <div class="stat"><strong>73</strong> used VDPs</div>
+  <div class="stat"><strong>9</strong> top-level sections</div>
+  <div class="stat"><strong>3</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <!-- NEW INVENTORY -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+        <div class="node-id">1.1</div>
+        <div class="node-name">New Inventory</div>
+        <div class="node-path">/collections/new-inventory</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')" title="Click to annotate">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">New Inventory SRP (filtered)</div>
+          <div class="node-path">/inventory?filters={New}</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')" title="Click to annotate">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">Showroom</div>
+          <div class="node-path">/showroom</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')" title="Click to annotate">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name">Model Landing Pages</div>
+          <div class="node-path">/cars/{model}</div>
+          <span class="node-badge">14 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')" title="Click to annotate">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name">Model-Year Pages</div>
+          <div class="node-path">/cars/{year}-subaru-{model}</div>
+          <span class="node-badge">24 pages</span>
+          <span class="node-flag">&#9873; Review: 2 slugs start with a hyphen</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.5')" title="Click to annotate">
+          <div class="node-id">1.1.5</div>
+          <div class="node-name">Shop by Powertrain</div>
+          <div class="node-path">/cars/new-*-inventory</div>
+          <span class="node-badge">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.6')" title="Click to annotate">
+          <div class="node-id">1.1.6</div>
+          <div class="node-name">Demo Vehicles</div>
+          <div class="node-path">/cars/subaru-demo</div>
+          <span class="node-badge">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.7')" title="Click to annotate">
+          <div class="node-id">1.1.7</div>
+          <div class="node-name">New Subaru Model Collections</div>
+          <div class="node-path">/collections/new-subaru-{model}</div>
+          <span class="node-badge">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.8')" title="Click to annotate">
+          <div class="node-id">1.1.8</div>
+          <div class="node-name">In Transit</div>
+          <div class="node-path">/collections/in-transit</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.9')" title="Click to annotate">
+          <div class="node-id">1.1.9</div>
+          <div class="node-name">Crosstreks</div>
+          <div class="node-path">/crosstreks</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.10')" title="Click to annotate">
+          <div class="node-id">1.1.10</div>
+          <div class="node-name">Off-Market Geo Page</div>
+          <div class="node-path">/cars/2026-subaru-outback-in-lexington-ky</div>
+          <span class="node-flag">&#9873; Review: Lexington KY on an IL store</span>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>131</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/inventory/New-{year}-Subaru-{model}-{trim}-{VIN}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRE-OWNED -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+        <div class="node-id">1.2</div>
+        <div class="node-name">Pre-Owned</div>
+        <div class="node-path">/collections/used-inventory</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')" title="Click to annotate">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">Used Inventory SRP (filtered)</div>
+          <div class="node-path">/inventory?filters={Used}</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')" title="Click to annotate">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">Certified Pre-Owned</div>
+          <div class="node-path">/collections/certified-pre-owned</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')" title="Click to annotate">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">CPO Program</div>
+          <div class="node-path">/subaru-certified-preowned-program</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')" title="Click to annotate">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">Like New</div>
+          <div class="node-path">/collections/like-new</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')" title="Click to annotate">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">Budget</div>
+          <div class="node-path">/collections/budget</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.6')" title="Click to annotate">
+          <div class="node-id">1.2.6</div>
+          <div class="node-name">Price Bands</div>
+          <div class="node-path">/collections/under-{N}k</div>
+          <span class="node-badge">8 pages</span>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>73</strong> used vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/inventory/Used-{year}-{make}-{model}-{trim}-{VIN}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHOP COLLECTIONS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+        <div class="node-id">1.3</div>
+        <div class="node-name">Shop Collections</div>
+        <div class="node-path">/collections/all-inventory</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')" title="Click to annotate">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">All Inventory SRP</div>
+          <div class="node-path">/inventory?filters={}</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')" title="Click to annotate">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">Body Style</div>
+          <div class="node-path">/collections/{body-style}</div>
+          <span class="node-badge">9 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')" title="Click to annotate">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">Drivetrain &amp; Fuel</div>
+          <div class="node-path">/collections/{drivetrain|fuel}</div>
+          <span class="node-badge">8 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.4')" title="Click to annotate">
+          <div class="node-id">1.3.4</div>
+          <div class="node-name">Seasonal Sale</div>
+          <div class="node-path">/collections/july-forester-sale</div>
+          <span class="node-flag">&#9873; Review: expired promo</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.5')" title="Click to annotate">
+          <div class="node-id">1.3.5</div>
+          <div class="node-name">Jeep / Ram / Dodge / Chrysler</div>
+          <div class="node-path">/collections/new-{cdjr-model}</div>
+          <span class="node-badge">28 pages</span>
+          <span class="node-flag">&#9873; Review: non-Subaru makes</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESEARCH &AMP; LAUNCHES -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+        <div class="node-id">1.4</div>
+        <div class="node-name">Research &amp; Launches</div>
+        <div class="node-path">/subaru-research/*</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')" title="Click to annotate">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">Model Launch Pages</div>
+          <div class="node-path">/{year}-subaru-{model}-launch</div>
+          <span class="node-badge">34 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')" title="Click to annotate">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Comparison Pages</div>
+          <div class="node-path">/{model}-vs-{competitor}</div>
+          <span class="node-badge">4 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')" title="Click to annotate">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">EV &amp; Hybrid Hub</div>
+          <div class="node-path">/subaru-electric-vehicles</div>
+          <span class="node-badge">7 pages</span>
+          <span class="node-flag">&#9873; Review: 3 overlapping EV hubs</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.4')" title="Click to annotate">
+          <div class="node-id">1.4.4</div>
+          <div class="node-name">Wilderness Vehicles</div>
+          <div class="node-path">/subaru-wilderness-vehicles</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.5')" title="Click to annotate">
+          <div class="node-id">1.4.5</div>
+          <div class="node-name">Model Geo Page</div>
+          <div class="node-path">/2026-subaru-ascent-premium-in-libertyville-il</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.6')" title="Click to annotate">
+          <div class="node-id">1.4.6</div>
+          <div class="node-name">Outback Geo Page</div>
+          <div class="node-path">/2026-subaru-outback-in-lexington-ky</div>
+          <span class="node-flag">&#9873; Review: Lexington KY on an IL store</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.7')" title="Click to annotate">
+          <div class="node-id">1.4.7</div>
+          <div class="node-name">Safety &amp; Technology</div>
+          <div class="node-path">/subaru-eyesight</div>
+          <span class="node-badge">4 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.8')" title="Click to annotate">
+          <div class="node-id">1.4.8</div>
+          <div class="node-name">Awards &amp; Ratings</div>
+          <div class="node-path">/subaru-awards</div>
+          <span class="node-badge">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.9')" title="Click to annotate">
+          <div class="node-id">1.4.9</div>
+          <div class="node-name">Forester (Trad. Chinese)</div>
+          <div class="node-path">/subaru-forester-zh-hant</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPECIALS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+        <div class="node-id">1.5</div>
+        <div class="node-name">Specials</div>
+        <div class="node-path">/promotions</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')" title="Click to annotate">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">National Offers</div>
+          <div class="node-path">/national-offers</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')" title="Click to annotate">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">New Vehicle Specials</div>
+          <div class="node-path">/research-new-vehicle-specials</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')" title="Click to annotate">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">Model Specials</div>
+          <div class="node-path">/{model}-specials</div>
+          <span class="node-badge">4 pages</span>
+          <span class="node-flag">&#9873; Review: 2 duplicate August Outback pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.4')" title="Click to annotate">
+          <div class="node-id">1.5.4</div>
+          <div class="node-name">Affinity Programs</div>
+          <div class="node-path">/subaru-vip-*</div>
+          <span class="node-badge">4 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.5')" title="Click to annotate">
+          <div class="node-id">1.5.5</div>
+          <div class="node-name">Retailer Event Details</div>
+          <div class="node-path">/retailer-event-details</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.6')" title="Click to annotate">
+          <div class="node-id">1.5.6</div>
+          <div class="node-name">Love Is Worth Waiting For</div>
+          <div class="node-path">/love-is-worth-waiting-for</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINANCE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+        <div class="node-id">1.6</div>
+        <div class="node-name">Finance</div>
+        <div class="node-path">/finance</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')" title="Click to annotate">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">Finance Information</div>
+          <div class="node-path">/finance/finance-information/*</div>
+          <span class="node-badge">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')" title="Click to annotate">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">Pre-Qualify</div>
+          <div class="node-path">/pre-qualify</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')" title="Click to annotate">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Payment Calculator</div>
+          <div class="node-path">/payment-calculator</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')" title="Click to annotate">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">Affirm</div>
+          <div class="node-path">/affirm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.5')" title="Click to annotate">
+          <div class="node-id">1.6.5</div>
+          <div class="node-name">Value Your Trade</div>
+          <div class="node-path">/trade</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.6')" title="Click to annotate">
+          <div class="node-id">1.6.6</div>
+          <div class="node-name">Trade Up Advantage</div>
+          <div class="node-path">/trade-up-advantage</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.7')" title="Click to annotate">
+          <div class="node-id">1.6.7</div>
+          <div class="node-name">Guaranteed Trade-In (iframe)</div>
+          <div class="node-path">/guaranteed-trade-in-program-iframe</div>
+          <span class="node-flag">&#9873; Review: iframe shell indexed</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICE &AMP; PARTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+        <div class="node-id">1.7</div>
+        <div class="node-name">Service &amp; Parts</div>
+        <div class="node-path">/service</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')" title="Click to annotate">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">Schedule Service</div>
+          <div class="node-path">/service/appointment</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')" title="Click to annotate">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Service Specials</div>
+          <div class="node-path">/service-specials</div>
+          <span class="node-badge">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')" title="Click to annotate">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Why Subaru Service</div>
+          <div class="node-path">/why-subaru-service</div>
+          <span class="node-badge">4 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')" title="Click to annotate">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Maintenance Guides</div>
+          <div class="node-path">/subaru-maintenance-schedule</div>
+          <span class="node-badge">5 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')" title="Click to annotate">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">Service &amp; Parts Tips</div>
+          <div class="node-path">/service/service-and-parts-tips/*</div>
+          <span class="node-badge">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')" title="Click to annotate">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">Tire Store</div>
+          <div class="node-path">/subaru-tire-store</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')" title="Click to annotate">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">Recalls</div>
+          <div class="node-path">/vehicle-recalls</div>
+          <span class="node-badge">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.8')" title="Click to annotate">
+          <div class="node-id">1.7.8</div>
+          <div class="node-name">Certified Collision Center</div>
+          <div class="node-path">/subaru-certified-collision-center</div>
+          <span class="node-badge">2 pages</span>
+          <span class="node-flag">&#9873; Review: singular/plural duplicate</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.9')" title="Click to annotate">
+          <div class="node-id">1.7.9</div>
+          <div class="node-name">Parts</div>
+          <div class="node-path">/parts</div>
+          <span class="node-badge">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.10')" title="Click to annotate">
+          <div class="node-id">1.7.10</div>
+          <div class="node-name">Genuine Accessories</div>
+          <div class="node-path">/genuine-subaru-accessories</div>
+          <span class="node-badge">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.11')" title="Click to annotate">
+          <div class="node-id">1.7.11</div>
+          <div class="node-name">Just Drive Rental</div>
+          <div class="node-path">/just-drive-subaru-rental</div>
+          <span class="node-badge">2 pages</span>
+          <span class="node-flag">&#9873; Review: &quot;-1&quot; duplicate slug</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+        <div class="node-id">1.8</div>
+        <div class="node-name">About Us</div>
+        <div class="node-path">/about-us</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')" title="Click to annotate">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">Meet the Team</div>
+          <div class="node-path">/meet-the-team</div>
+          <span class="node-badge">3 pages</span>
+          <span class="node-flag">&#9873; Review: 3 staff pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')" title="Click to annotate">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contact</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')" title="Click to annotate">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">Directions</div>
+          <div class="node-path">/directions</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.4')" title="Click to annotate">
+          <div class="node-id">1.8.4</div>
+          <div class="node-name">Request More Info</div>
+          <div class="node-path">/request-more-info</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.5')" title="Click to annotate">
+          <div class="node-id">1.8.5</div>
+          <div class="node-name">Customer Reviews</div>
+          <div class="node-path">/customer-reviews</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.6')" title="Click to annotate">
+          <div class="node-id">1.8.6</div>
+          <div class="node-name">Hablamos Español</div>
+          <div class="node-path">/concesionario-automoviles-habla-espanol</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.7')" title="Click to annotate">
+          <div class="node-id">1.8.7</div>
+          <div class="node-name">Subaru Love Promise</div>
+          <div class="node-path">/subaru-love-promise</div>
+          <span class="node-badge">6 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.8')" title="Click to annotate">
+          <div class="node-id">1.8.8</div>
+          <div class="node-name">Eco-Friendly Retailer</div>
+          <div class="node-path">/eco-friendly-retailer-program</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.9')" title="Click to annotate">
+          <div class="node-id">1.8.9</div>
+          <div class="node-name">Vehicles for Change</div>
+          <div class="node-path">/vehicles-for-change</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.10')" title="Click to annotate">
+          <div class="node-id">1.8.10</div>
+          <div class="node-name">Pet Adoption Day</div>
+          <div class="node-path">/annual-pet-adoption-day-</div>
+          <span class="node-flag">&#9873; Review: trailing hyphen in slug</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.11')" title="Click to annotate">
+          <div class="node-id">1.8.11</div>
+          <div class="node-name">Philadelphia Union / Subaru Park</div>
+          <div class="node-path">/philadelphia-union-subaru-park</div>
+          <span class="node-flag">&#9873; Review: out-of-market (PA)</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.12')" title="Click to annotate">
+          <div class="node-id">1.8.12</div>
+          <div class="node-name">AI Discovery</div>
+          <div class="node-path">/ai-discovery</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.9')" title="Click to annotate">
+        <div class="node-id">1.9</div>
+        <div class="node-name">Blog</div>
+        <div class="node-path">/blog</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.9.1')" title="Click to annotate">
+          <div class="node-id">1.9.1</div>
+          <div class="node-name">Crosstrek Posts</div>
+          <div class="node-path">/blog/…crosstrek…</div>
+          <span class="node-badge">8 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.2')" title="Click to annotate">
+          <div class="node-id">1.9.2</div>
+          <div class="node-name">Forester &amp; Forester Hybrid Posts</div>
+          <div class="node-path">/blog/…forester…</div>
+          <span class="node-badge">7 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.3')" title="Click to annotate">
+          <div class="node-id">1.9.3</div>
+          <div class="node-name">Outback Posts</div>
+          <div class="node-path">/blog/…outback…</div>
+          <span class="node-badge">3 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.4')" title="Click to annotate">
+          <div class="node-id">1.9.4</div>
+          <div class="node-name">Ascent Posts</div>
+          <div class="node-path">/blog/…ascent…</div>
+          <span class="node-badge">2 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.5')" title="Click to annotate">
+          <div class="node-id">1.9.5</div>
+          <div class="node-name">EV &amp; Hybrid Posts</div>
+          <div class="node-path">/blog/…electric…</div>
+          <span class="node-badge">2 posts</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <!-- ── GROUPED PAGE INDEX ── -->
+  <div class="section-label-wrap">
+    <span class="section-label">Grouped Page Index — Every URL Behind a Grouped Node</span>
+  </div>
+  <div class="footer-section">
+    <h3><span class="ref">1.1.3</span> &middot; Model Landing Pages — 14</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/cars/ascent</span>
+      <span class="footer-tag">/cars/brz</span>
+      <span class="footer-tag">/cars/crosstrek</span>
+      <span class="footer-tag">/cars/crosstrek-wilderness</span>
+      <span class="footer-tag">/cars/forester</span>
+      <span class="footer-tag">/cars/forester-hybrid</span>
+      <span class="footer-tag">/cars/forester-wilderness</span>
+      <span class="footer-tag">/cars/impreza</span>
+      <span class="footer-tag">/cars/outback</span>
+      <span class="footer-tag">/cars/outback-wilderness</span>
+      <span class="footer-tag">/cars/solterra</span>
+      <span class="footer-tag">/cars/trailseeker</span>
+      <span class="footer-tag">/cars/uncharted</span>
+      <span class="footer-tag">/cars/wrx</span>
+    </div>
+    <h3><span class="ref">1.1.4</span> &middot; Model-Year Pages — 24</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/cars/-2025-subaru-outback</span>
+      <span class="footer-tag">/cars/-2026-subaru-wrx</span>
+      <span class="footer-tag">/cars/2025-subaru-ascent</span>
+      <span class="footer-tag">/cars/2025-subaru-brz</span>
+      <span class="footer-tag">/cars/2025-subaru-crosstrek</span>
+      <span class="footer-tag">/cars/2025-subaru-crosstrek-wilderness</span>
+      <span class="footer-tag">/cars/2025-subaru-forester</span>
+      <span class="footer-tag">/cars/2025-subaru-forester-hybrid</span>
+      <span class="footer-tag">/cars/2025-subaru-forester-wilderness</span>
+      <span class="footer-tag">/cars/2025-subaru-impreza</span>
+      <span class="footer-tag">/cars/2025-subaru-legacy</span>
+      <span class="footer-tag">/cars/2025-subaru-outback-wilderness</span>
+      <span class="footer-tag">/cars/2025-subaru-solterra</span>
+      <span class="footer-tag">/cars/2025-subaru-wrx</span>
+      <span class="footer-tag">/cars/2026-subaru-ascent</span>
+      <span class="footer-tag">/cars/2026-subaru-brz</span>
+      <span class="footer-tag">/cars/2026-subaru-crosstrek</span>
+      <span class="footer-tag">/cars/2026-subaru-crosstrek-hybrid</span>
+      <span class="footer-tag">/cars/2026-subaru-forester</span>
+      <span class="footer-tag">/cars/2026-subaru-forester-hybrid</span>
+      <span class="footer-tag">/cars/2026-subaru-impreza</span>
+      <span class="footer-tag">/cars/2026-subaru-outback</span>
+      <span class="footer-tag">/cars/2026-subaru-trailseeker</span>
+      <span class="footer-tag">/cars/2026-subaru-uncharted</span>
+    </div>
+    <h3><span class="ref">1.1.5</span> &middot; Shop by Powertrain — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/cars/new-electric-inventory</span>
+      <span class="footer-tag">/cars/new-subaru-gas-inventory</span>
+      <span class="footer-tag">/cars/new-subaru-wilderness-inventory</span>
+    </div>
+    <h3><span class="ref">1.1.6</span> &middot; Demo Vehicles — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/cars/subaru-demo</span>
+      <span class="footer-tag">/cars/subaru-demo-collection</span>
+    </div>
+    <h3><span class="ref">1.1.7</span> &middot; New Subaru Model Collections — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/collections/new-subaru-brz</span>
+      <span class="footer-tag">/collections/new-subaru-legacy</span>
+      <span class="footer-tag">/collections/new-subaru-solterra</span>
+    </div>
+    <h3><span class="ref">1.2.6</span> &middot; Price Bands — 8</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/collections/under-15k</span>
+      <span class="footer-tag">/collections/under-20k</span>
+      <span class="footer-tag">/collections/under-30k</span>
+      <span class="footer-tag">/collections/under-40k</span>
+      <span class="footer-tag">/collections/under-50k</span>
+      <span class="footer-tag">/collections/under-60k</span>
+      <span class="footer-tag">/collections/under-70k</span>
+      <span class="footer-tag">/collections/under-80k</span>
+    </div>
+    <h3><span class="ref">1.3.2</span> &middot; Body Style — 9</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/collections/sedan</span>
+      <span class="footer-tag">/collections/suv</span>
+      <span class="footer-tag">/collections/truck</span>
+      <span class="footer-tag">/collections/van</span>
+      <span class="footer-tag">/collections/coupe</span>
+      <span class="footer-tag">/collections/convertible</span>
+      <span class="footer-tag">/collections/sport</span>
+      <span class="footer-tag">/collections/luxury</span>
+      <span class="footer-tag">/collections/family</span>
+    </div>
+    <h3><span class="ref">1.3.3</span> &middot; Drivetrain &amp; Fuel — 8</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/collections/4wd-vehicles</span>
+      <span class="footer-tag">/collections/awd-vehicles</span>
+      <span class="footer-tag">/collections/gasoline-vehicles</span>
+      <span class="footer-tag">/collections/diesel-vehicles</span>
+      <span class="footer-tag">/collections/hybrid-vehicles</span>
+      <span class="footer-tag">/collections/electric-vehicles</span>
+      <span class="footer-tag">/collections/crosstrek-hybrid</span>
+      <span class="footer-tag">/collections/ascent-and-crosstrek</span>
+    </div>
+    <h3><span class="ref">1.3.5</span> &middot; Jeep / Ram / Dodge / Chrysler — 28</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/collections/new-chrysler-pacifica</span>
+      <span class="footer-tag">/collections/new-chrysler-pacifica-hybrid</span>
+      <span class="footer-tag">/collections/new-chrysler-pacifica-phev</span>
+      <span class="footer-tag">/collections/new-dodge-durango</span>
+      <span class="footer-tag">/collections/new-dodge-hornet</span>
+      <span class="footer-tag">/collections/new-jeep-compass</span>
+      <span class="footer-tag">/collections/new-jeep-gladiator</span>
+      <span class="footer-tag">/collections/new-jeep-grand-cherokee</span>
+      <span class="footer-tag">/collections/new-jeep-grand-cherokee-l</span>
+      <span class="footer-tag">/collections/new-jeep-grand-wagoneer</span>
+      <span class="footer-tag">/collections/new-jeep-grand-wagoneer-l</span>
+      <span class="footer-tag">/collections/new-jeep-wagoneer</span>
+      <span class="footer-tag">/collections/new-jeep-wagoneer-l</span>
+      <span class="footer-tag">/collections/new-jeep-wrangler</span>
+      <span class="footer-tag">/collections/new-jeep-wrangler-4xe</span>
+      <span class="footer-tag">/collections/new-ram-1500</span>
+      <span class="footer-tag">/collections/new-ram-1500-classic</span>
+      <span class="footer-tag">/collections/new-ram-1500-pickup</span>
+      <span class="footer-tag">/collections/new-ram-2500</span>
+      <span class="footer-tag">/collections/new-ram-2500-pickup</span>
+      <span class="footer-tag">/collections/new-ram-3500</span>
+      <span class="footer-tag">/collections/new-ram-3500-chassis-cab</span>
+      <span class="footer-tag">/collections/new-ram-3500-pickup</span>
+      <span class="footer-tag">/collections/new-ram-4500-chassis-cab</span>
+      <span class="footer-tag">/collections/new-ram-5500-chassis-cab</span>
+      <span class="footer-tag">/collections/new-ram-promaster-cargo-van</span>
+      <span class="footer-tag">/collections/new-ram-promaster-cutaway</span>
+      <span class="footer-tag">/collections/new-ram-promaster-window-van</span>
+    </div>
+    <h3><span class="ref">1.4.1</span> &middot; Model Launch Pages — 34</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2025-subaru-ascent-launch</span>
+      <span class="footer-tag">/2025-subaru-brz-launch</span>
+      <span class="footer-tag">/2025-subaru-crosstrek-launch</span>
+      <span class="footer-tag">/2025-subaru-crosstrek-wilderness-launch</span>
+      <span class="footer-tag">/2025-subaru-forester-launch</span>
+      <span class="footer-tag">/2025-subaru-forester-wilderness-launch</span>
+      <span class="footer-tag">/2025-subaru-impreza-launch</span>
+      <span class="footer-tag">/2025-subaru-outback-launch</span>
+      <span class="footer-tag">/2025-subaru-outback-wilderness-launch</span>
+      <span class="footer-tag">/2025-subaru-solterra-launch</span>
+      <span class="footer-tag">/2025-subaru-wrx-launch</span>
+      <span class="footer-tag">/2026-subaru-ascent-launch</span>
+      <span class="footer-tag">/2026-subaru-brz-launch</span>
+      <span class="footer-tag">/2026-subaru-crosstrek-launch</span>
+      <span class="footer-tag">/2026-subaru-crosstrek-wilderness-launch</span>
+      <span class="footer-tag">/2026-subaru-forester-hybrid-launch</span>
+      <span class="footer-tag">/2026-subaru-forester-launch</span>
+      <span class="footer-tag">/2026-subaru-forester-wilderness-launch</span>
+      <span class="footer-tag">/2026-subaru-impreza-launch</span>
+      <span class="footer-tag">/2026-subaru-outback-launch</span>
+      <span class="footer-tag">/2026-subaru-outback-wilderness-launch</span>
+      <span class="footer-tag">/2026-subaru-solterra-launch</span>
+      <span class="footer-tag">/2026-subaru-trailseeker-launch</span>
+      <span class="footer-tag">/2026-subaru-uncharted-launch</span>
+      <span class="footer-tag">/2026-subaru-wrx-launch</span>
+      <span class="footer-tag">/2027-subaru-ascent-launch</span>
+      <span class="footer-tag">/2027-subaru-brz-launch</span>
+      <span class="footer-tag">/2027-subaru-solterra-launch</span>
+      <span class="footer-tag">/2027-subaru-trailseeker-launch</span>
+      <span class="footer-tag">/2027-subaru-uncharted-launch</span>
+      <span class="footer-tag">/2028-subaru-getaway-launch</span>
+      <span class="footer-tag">/subaru-crosstrek-hybrid-launch</span>
+      <span class="footer-tag">/subaru-forester-hybrid-launch</span>
+      <span class="footer-tag">/subaru-wilderness-launch</span>
+    </div>
+    <h3><span class="ref">1.4.2</span> &middot; Comparison Pages — 4</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2026-subaru-outback-vs-2026-mazda-cx-50</span>
+      <span class="footer-tag">/2026-subaru-forester-vs-2026-honda-cr-v</span>
+      <span class="footer-tag">/2026-subaru-crosstrek-vs-2026-honda-hr-v-in-libertyville-il</span>
+      <span class="footer-tag">/subaru-research/subaru-forester-hybrid-vs-honda-cr-v-hybrid</span>
+    </div>
+    <h3><span class="ref">1.4.3</span> &middot; EV &amp; Hybrid Hub — 7</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/subaru-electric-vehicles</span>
+      <span class="footer-tag">/electric-vehicles-evs</span>
+      <span class="footer-tag">/guide-to-electric-vehicles</span>
+      <span class="footer-tag">/subaru-hybrid-vehicles</span>
+      <span class="footer-tag">/subaru-research/ev-charging-times</span>
+      <span class="footer-tag">/subaru-research/subaru-electric-vehicle-lineup</span>
+      <span class="footer-tag">/subaru-research/subaru-hybrid-models</span>
+    </div>
+    <h3><span class="ref">1.4.7</span> &middot; Safety &amp; Technology — 4</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/subaru-eyesight</span>
+      <span class="footer-tag">/subaru-engine-design</span>
+      <span class="footer-tag">/subaru-connect</span>
+      <span class="footer-tag">/connected-services</span>
+    </div>
+    <h3><span class="ref">1.4.8</span> &middot; Awards &amp; Ratings — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/consumer-reports</span>
+      <span class="footer-tag">/subaru-awards</span>
+    </div>
+    <h3><span class="ref">1.5.3</span> &middot; Model Specials — 4</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/crosstrek-specials</span>
+      <span class="footer-tag">/august-outback-specials</span>
+      <span class="footer-tag">/subaru-outback-august-specials</span>
+      <span class="footer-tag">/rones-outback-specials</span>
+    </div>
+    <h3><span class="ref">1.5.4</span> &middot; Affinity Programs — 4</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/college-grad-program</span>
+      <span class="footer-tag">/subaru-vip-educator-program</span>
+      <span class="footer-tag">/subaru-vip-healthcare-program</span>
+      <span class="footer-tag">/subaru-special-military-incentive</span>
+    </div>
+    <h3><span class="ref">1.6.1</span> &middot; Finance Information — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/finance/finance-information/how-to-trade-in-a-car</span>
+      <span class="footer-tag">/finance/finance-information/trade-in-financed-car</span>
+      <span class="footer-tag">/finance/finance-information/used-car-financing</span>
+    </div>
+    <h3><span class="ref">1.7.2</span> &middot; Service Specials — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/service-specials</span>
+      <span class="footer-tag">/subaru-service-national-promotions</span>
+    </div>
+    <h3><span class="ref">1.7.3</span> &middot; Why Subaru Service — 4</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/why-subaru-service</span>
+      <span class="footer-tag">/why-subaru-service-progress</span>
+      <span class="footer-tag">/subaru-certified-technicians</span>
+      <span class="footer-tag">/subaru-express-service</span>
+    </div>
+    <h3><span class="ref">1.7.4</span> &middot; Maintenance Guides — 5</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/subaru-maintenance-schedule</span>
+      <span class="footer-tag">/subaru-service-oil-fluids</span>
+      <span class="footer-tag">/subaru-brakes-other-maintenance</span>
+      <span class="footer-tag">/subaru-service-weather-vehicle-prep</span>
+      <span class="footer-tag">/subaru-warning-lights</span>
+    </div>
+    <h3><span class="ref">1.7.5</span> &middot; Service &amp; Parts Tips — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/service/service-and-parts-tips/subaru-crosstrek-oil-type</span>
+      <span class="footer-tag">/service/service-and-parts-tips/what-type-of-oil-does-a-subaru-forester-take</span>
+    </div>
+    <h3><span class="ref">1.7.7</span> &middot; Recalls — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/vehicle-recalls</span>
+      <span class="footer-tag">/vehicle-recalls-airbag</span>
+      <span class="footer-tag">/subaru-added-security-info</span>
+    </div>
+    <h3><span class="ref">1.7.8</span> &middot; Certified Collision Center — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/subaru-certified-collision-center</span>
+      <span class="footer-tag">/subaru-certified-collision-centers</span>
+    </div>
+    <h3><span class="ref">1.7.9</span> &middot; Parts — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/parts</span>
+      <span class="footer-tag">/parts-request</span>
+    </div>
+    <h3><span class="ref">1.7.10</span> &middot; Genuine Accessories — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/genuine-subaru-accessories</span>
+      <span class="footer-tag">/genuine-subaru-petfriendly-accessories</span>
+    </div>
+    <h3><span class="ref">1.7.11</span> &middot; Just Drive Rental — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/just-drive-subaru-rental</span>
+      <span class="footer-tag">/just-drive-subaru-rental-1</span>
+    </div>
+    <h3><span class="ref">1.8.1</span> &middot; Meet the Team — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/meet-the-team</span>
+      <span class="footer-tag">/staff</span>
+      <span class="footer-tag">/sales-staff</span>
+    </div>
+    <h3><span class="ref">1.8.7</span> &middot; Subaru Love Promise — 6</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/subaru-love-promise</span>
+      <span class="footer-tag">/subaru-love-promise-lpcomm</span>
+      <span class="footer-tag">/subaru-love-promise-lpcust</span>
+      <span class="footer-tag">/subaru-love-promise-lpgold</span>
+      <span class="footer-tag">/subaru-love-encore</span>
+      <span class="footer-tag">/subaru-a-retailer-you-can-love</span>
+    </div>
+    <h3><span class="ref">1.9.1</span> &middot; Crosstrek Posts — 8</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2024-subaru-crosstrek-trim-levels</span>
+      <span class="footer-tag">/blog/2026-subaru-crosstrek-interior</span>
+      <span class="footer-tag">/blog/2026-subaru-crosstrek-performance</span>
+      <span class="footer-tag">/blog/2026-subaru-crosstrek-trim-levels</span>
+      <span class="footer-tag">/blog/subaru-crosstrek-comparisons</span>
+      <span class="footer-tag">/blog/subaru-crosstrek-exterior</span>
+      <span class="footer-tag">/blog/subaru-crosstrek-interior</span>
+      <span class="footer-tag">/blog/subaru-crosstrek-performance</span>
+    </div>
+    <h3><span class="ref">1.9.2</span> &middot; Forester &amp; Forester Hybrid Posts — 7</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2025-subaru-forester-hybrid-configurations</span>
+      <span class="footer-tag">/blog/2025-subaru-forester-interior</span>
+      <span class="footer-tag">/blog/2026-subaru-forester-interior</span>
+      <span class="footer-tag">/blog/subaru-forester-exterior</span>
+      <span class="footer-tag">/blog/subaru-forester-hybrid-interior</span>
+      <span class="footer-tag">/blog/subaru-forester-hybrid-performance</span>
+      <span class="footer-tag">/blog/subaru-forester-trim-levels</span>
+    </div>
+    <h3><span class="ref">1.9.3</span> &middot; Outback Posts — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/subaru-outback-interior</span>
+      <span class="footer-tag">/blog/subaru-outback-performance</span>
+      <span class="footer-tag">/blog/subaru-outback-trim-levels</span>
+    </div>
+    <h3><span class="ref">1.9.4</span> &middot; Ascent Posts — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/subaru-ascent-performance</span>
+      <span class="footer-tag">/blog/subaru-ascent-trim-levels</span>
+    </div>
+    <h3><span class="ref">1.9.5</span> &middot; EV &amp; Hybrid Posts — 2</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/blog/do-electric-cars-use-oil</span>
+      <span class="footer-tag">/blog/subaru-hybrid-low-emission-lake-county</span>
+    </div>
+  </div>
+
+  <!-- ── UTILITY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Utility &amp; Legal</span>
+  </div>
+  <div class="footer-section">
+    <h3>Utility Pages — 3</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/privacy-policy</span>
+      <span class="footer-tag">/terms-and-conditions</span>
+      <span class="footer-tag">/lead-testing</span>
+    </div>
+    <p class="node-flag" style="margin-top:10px;">&#9873; Review: /lead-testing is a test page in the public sitemap</p>
+  </div>
+
+  <!-- ── VDP SUMMARY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) — 204 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs — 131 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Forester (39)</span>
+      <span class="footer-tag">Crosstrek (34)</span>
+      <span class="footer-tag">Outback (32)</span>
+      <span class="footer-tag">Ascent (12)</span>
+      <span class="footer-tag">WRX (8)</span>
+      <span class="footer-tag">Impreza (5)</span>
+      <span class="footer-tag">BRZ (1)</span>
+    </div>
+    <h3>Used Vehicle VDPs — 73 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Subaru (33)</span>
+      <span class="footer-tag">Jeep (13)</span>
+      <span class="footer-tag">Chevrolet (4)</span>
+      <span class="footer-tag">Volkswagen (2)</span>
+      <span class="footer-tag">Lincoln (2)</span>
+      <span class="footer-tag">Dodge (2)</span>
+      <span class="footer-tag">Kia (2)</span>
+      <span class="footer-tag">GMC (2)</span>
+      <span class="footer-tag">Mazda (2)</span>
+      <span class="footer-tag">Volvo (2)</span>
+      <span class="footer-tag">Saturn (1)</span>
+      <span class="footer-tag">Toyota (1)</span>
+      <span class="footer-tag">Nissan (1)</span>
+      <span class="footer-tag">Ram (1)</span>
+      <span class="footer-tag">Ford (1)</span>
+      <span class="footer-tag">Hyundai (1)</span>
+      <span class="footer-tag">Cadillac (1)</span>
+      <span class="footer-tag">Chrysler (1)</span>
+      <span class="footer-tag">Honda (1)</span>
+    </div>
+  </div>
+
+</div><!-- /sitemap-container -->
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

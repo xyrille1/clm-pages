@@ -1,0 +1,1330 @@
+<meta
+  name="robots"
+  content="index, follow"
+/><!-- Added viewport meta tag to ensure mobile responsiveness actually triggers on devices --><meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0"
+/>
+<script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "AutoDealer", "name": "Haselwood GMC", "url": "https://www.shophaselwoodgmc.com/", "address": {"@type": "PostalAddress", "streetAddress": "501 W Hills Blvd", "addressLocality": "Bremerton", "addressRegion": "WA", "postalCode": "98312"}}, {"@type": "Vehicle", "brand": {"@type": "Brand", "name": "GMC"}, "name": "2027 GMC Terrain", "description": "The 2027 GMC Terrain gives drivers in Bremerton and surrounding Kitsap County communities a compact SUV with turbocharged performance, flexible cargo capacity, modern connectivity, and distinctive GMC styling. Its 1.5L turbocharged four-cylinder engine produces 175 horsepower and 203 lb-ft of torque, paired with an eight-speed automatic transmission. Front-wheel drive is available on Elevation, while all-wheel drive is standard on AT4 and Denali and available on Elevation.", "vehicleConfiguration": ["Elevation", "AT4", "Denali"], "vehicleTransmission": "Eight-speed automatic transmission", "driveWheelConfiguration": "Front-wheel drive or available all-wheel drive on Elevation; standard all-wheel drive on AT4 and Denali", "vehicleEngine": {"@type": "EngineSpecification", "name": "1.5L turbocharged four-cylinder", "enginePower": {"@type": "QuantitativeValue", "value": 175, "unitText": "hp"}, "torque": {"@type": "QuantitativeValue", "value": 203, "unitText": "lb-ft"}}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much horsepower does the 2027 GMC Terrain produce?", "acceptedAnswer": {"@type": "Answer", "text": "The 2027 GMC Terrain produces 175 horsepower and 203 lb-ft of torque from its 1.5L turbocharged four-cylinder engine."}}, {"@type": "Question", "name": "What transmission comes with the 2027 GMC Terrain?", "acceptedAnswer": {"@type": "Answer", "text": "Every 2027 GMC Terrain uses an eight-speed automatic transmission, including front-wheel-drive Elevation models."}}, {"@type": "Question", "name": "Is the 2027 GMC Terrain available with AWD?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All-wheel drive is available on Elevation and standard on AT4 and Denali."}}, {"@type": "Question", "name": "How many passengers can the 2027 GMC Terrain seat?", "acceptedAnswer": {"@type": "Answer", "text": "The Terrain is a two-row compact SUV with seating for up to five passengers."}}, {"@type": "Question", "name": "How much cargo space does the 2027 GMC Terrain offer?", "acceptedAnswer": {"@type": "Answer", "text": "The Terrain provides 29.8 cubic feet behind the second row and up to 63.5 cubic feet with the rear seats folded."}}, {"@type": "Question", "name": "How much can the 2027 GMC Terrain tow?", "acceptedAnswer": {"@type": "Answer", "text": "Properly equipped AWD models can tow up to 1,500 pounds. Front-wheel-drive models have a maximum towing capacity of 800 pounds."}}, {"@type": "Question", "name": "What trim levels are available for the 2027 GMC Terrain?", "acceptedAnswer": {"@type": "Answer", "text": "GMC offers three trims: Elevation, AT4, and Denali. Each has different standard equipment, styling details, and comfort features."}}, {"@type": "Question", "name": "Where can I find the 2027 GMC Terrain in Bremerton, WA?", "acceptedAnswer": {"@type": "Answer", "text": "Haselwood GMC is located at 501 W Hills Blvd, Bremerton, WA 98312. Contact our team to discuss 2027 Terrain configurations and inventory."}}]}]}
+</script>
+<style>
+  /* CSS For Edge-to-Edge display and removing side gaps */
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Prevents scrollbar from 100vw breakout */
+  } /* Target DDC Platform containers to strip default padding on mobile */
+  .container-max-md.page-section.p-4.p-md-5.px-lg-6.px-xl-8 {
+    max-width: 100% !important;
+    padding: 0 !important;
+  } /* Scoped styles for the main content area */
+  #GMCAcadia2026LandingPage {
+    line-height: 1.6;
+    color: #000000;
+    font-family: "DDC Body Font Face", Arial, Helvetica, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    text-align: center;
+  } /* * Breakout Trick: Forces the banners to span 100% of the viewport width, * completely bypassing any platform-level container padding on the left/right. */
+  #GMCAcadia2026LandingPage-banner,
+  #GMCAcadia2026LandingPage-banner-2 {
+    line-height: 1.6;
+    color: #000000;
+    font-family: "DDC Body Font Face", Arial, Helvetica, sans-serif;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #fff;
+  }
+  #GMCAcadia2026LandingPage-banner-2 {
+    display: none; /* Desktop default */
+  }
+  #GMCAcadia2026LandingPage-banner .container-banner,
+  #GMCAcadia2026LandingPage-banner-2 .container-banner {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  #GMCAcadia2026LandingPage .container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+  #GMCAcadia2026LandingPage-banner #heroBanner {
+    position: relative;
+    height: 700px;
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+      url('https://www.gmc.com/content/dam/gmc/na/us/english/index/vehicles/2026/trucks/canyon/overview/masthead/my26-canyon-mov-masthead-2500x1000-26PGCN99127.jpg?imwidth=1920')
+        no-repeat center center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 0; /* Removed 10px radius to prevent corner gaps on edge-to-edge */
+    margin-bottom: 30px;
+    width: 100%;
+  }
+  #GMCAcadia2026LandingPage-banner-2 #heroBanner-2 {
+    position: relative;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 0; /* Removed radius for flush edge */
+    margin-bottom: 30px;
+    width: 100%;
+  } /* Content Typography */
+  #GMCAcadia2026LandingPage-banner #heroBanner h2,
+  #GMCAcadia2026LandingPage-banner-2 #heroBanner-2 h2 {
+    font-size: 3.5em;
+    font-family: "DDC Heading Font Face", Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  #GMCAcadia2026LandingPage h2 {
+    font-size: 2.2em;
+    color: #000000;
+    font-family: "DDC Heading Font Face", Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    margin-bottom: 15px;
+  }
+  #GMCAcadia2026LandingPage h3 {
+    font-size: 1.6em;
+    color: #000000;
+    font-family: "DDC Heading Font Face", Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    margin-top: 25px;
+    margin-bottom: 10px;
+  }
+  #GMCAcadia2026LandingPage p {
+    margin-bottom: 15px;
+  } /* Button Styling */
+  #GMCAcadia2026LandingPage-banner #heroBannerButtons,
+  #GMCAcadia2026LandingPage-banner-2 #heroBannerButtons-2 {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #GMCAcadia2026LandingPage-banner #heroBannerButtons .cta-btn,
+  #GMCAcadia2026LandingPage-banner-2 #heroBannerButtons-2 .cta-btn,
+  #GMCAcadia2026LandingPage #finalCtaButtons .cta-btn,
+  #GMCAcadia2026LandingPage .trim-card .btn-container .cta-btn {
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 0;
+    font-weight: 500;
+    transition:
+      background-color 0.3s ease,
+      transform 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid #CC0000;
+    cursor: pointer;
+  }
+  #GMCAcadia2026LandingPage-banner #heroBannerButtons .cta-btn:hover,
+  #GMCAcadia2026LandingPage-banner-2 #heroBannerButtons-2 .cta-btn:hover,
+  #GMCAcadia2026LandingPage #finalCtaButtons .cta-btn:hover,
+  #GMCAcadia2026LandingPage .trim-card .btn-container .cta-btn:hover {
+    background-color: #CC0000;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+  } /* Grids */
+  #GMCAcadia2026LandingPage #safetyGrid,
+  #GMCAcadia2026LandingPage #designGrid,
+  #GMCAcadia2026LandingPage #interiorGrid,
+  #GMCAcadia2026LandingPage #technologyGrid {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 40px;
+  } /* Convert specs and safety grids to flexbox to center the final items */
+  #GMCAcadia2026LandingPage #performanceHighlightsGrid,
+  #GMCAcadia2026LandingPage #interiorHighlightsGrid,
+  #GMCAcadia2026LandingPage #techHighlightsGrid,
+  #GMCAcadia2026LandingPage #safetyHighlightsGrid,
+  #GMCAcadia2026LandingPage #highlightsGrid2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+  } /* 3 Columns for Safety Highlights */
+  #GMCAcadia2026LandingPage #performanceHighlightsGrid .highlight-card,
+  #GMCAcadia2026LandingPage #interiorHighlightsGrid .highlight-card,
+  #GMCAcadia2026LandingPage #techHighlightsGrid .highlight-card,
+  #GMCAcadia2026LandingPage #safetyHighlightsGrid .highlight-card {
+    flex: 0 0 calc(33.333% - 14px);
+    box-sizing: border-box;
+  } /* 4 Columns for Specs Grid */
+  #GMCAcadia2026LandingPage #highlightsGrid2 .highlight-card {
+    flex: 0 0 calc(25% - 15px);
+    box-sizing: border-box;
+  }
+  #GMCAcadia2026LandingPage #powerGrid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+  #GMCAcadia2026LandingPage #powerGrid .card {
+    flex: 0 0 calc(25% - 7.5px);
+    box-sizing: border-box;
+  }
+  @media (max-width: 992px) {
+    #GMCAcadia2026LandingPage #powerGrid .card {
+      flex: 0 0 calc(50% - 5px);
+    } /* Fallback to 2 columns on tablet */
+    #GMCAcadia2026LandingPage #performanceHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #interiorHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #techHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #safetyHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #highlightsGrid2 .highlight-card {
+      flex: 0 0 calc(50% - 10px);
+    }
+    #GMCAcadia2026LandingPage #trimCardsGrid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 768px) {
+    #GMCAcadia2026LandingPage #powerGrid .card {
+      flex: 0 0 100%;
+    }
+    #GMCAcadia2026LandingPage #performanceHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #interiorHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #techHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #safetyHighlightsGrid .highlight-card,
+    #GMCAcadia2026LandingPage #highlightsGrid2 .highlight-card {
+      flex: 0 0 100%; /* Fallback to 1 column on mobile */
+    }
+  }
+  #GMCAcadia2026LandingPage #interiorGrid,
+  #GMCAcadia2026LandingPage #designGrid,
+  #GMCAcadia2026LandingPage #safetyGrid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+  #GMCAcadia2026LandingPage #technologyGrid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  } /* Cards */
+  #GMCAcadia2026LandingPage .highlight-card,
+  #GMCAcadia2026LandingPage .card {
+    background-color: #F7F7F7;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #EBEBEB;
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease !important;
+  }
+  #GMCAcadia2026LandingPage .highlight-card:hover,
+  #GMCAcadia2026LandingPage .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  #GMCAcadia2026LandingPage .highlight-card h3,
+  #GMCAcadia2026LandingPage .card h3 {
+    color: #000;
+    margin-top: 0;
+  }
+  #GMCAcadia2026LandingPage #trimCardsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  #GMCAcadia2026LandingPage .trim-card {
+    background-color: #F7F7F7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  #GMCAcadia2026LandingPage .trim-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  #GMCAcadia2026LandingPage .trim-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  #GMCAcadia2026LandingPage .trim-card-content {
+    padding: 20px;
+    flex-grow: 1;
+  }
+  #GMCAcadia2026LandingPage .trim-card-content h3 {
+    margin-top: 0;
+    color: #25282A;
+  }
+  #GMCAcadia2026LandingPage .trim-card .btn-container {
+    padding: 20px;
+    background-color: #EBEBEB;
+    text-align: center;
+  } /* ---------------------------------------------------- */ /* IMAGE ZOOM HOVER EFFECT */ /* ---------------------------------------------------- */
+  #GMCAcadia2026LandingPage .image-zoom-wrapper {
+    overflow: hidden;
+    border-radius: 10px; /* Gives images a nice premium rounded edge */
+    margin-bottom: 20px;
+    display: block;
+  }
+  #GMCAcadia2026LandingPage img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  } /* Add smooth transition to images inside zoom wrappers and trim cards */
+  #GMCAcadia2026LandingPage .image-zoom-wrapper img,
+  #GMCAcadia2026LandingPage .trim-card img {
+    transition: transform 0.5s ease-in-out;
+    will-change: transform;
+  } /* Trigger zoom scale on hover */
+  #GMCAcadia2026LandingPage .image-zoom-wrapper:hover img,
+  #GMCAcadia2026LandingPage .trim-card:hover img {
+    transform: scale(1.05);
+  } /* ---------------------------------------------------- */ /* Specifications Table */
+  #GMCAcadia2026LandingPage #specsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+  #GMCAcadia2026LandingPage #specsTable th,
+  #GMCAcadia2026LandingPage #specsTable td {
+    border: 1px solid #D4D4D4;
+    padding: 15px;
+    text-align: left;
+  }
+  #GMCAcadia2026LandingPage #specsTable th {
+    background-color: #CC0000;
+    color: #FFFFFF;
+    font-weight: bold;
+  }
+  #GMCAcadia2026LandingPage #specsTable tr:nth-child(even) {
+    background-color: #F7F7F7;
+  } /* FAQ Section */
+  #GMCAcadia2026LandingPage #faqSection {
+    margin-top: 50px;
+  } /* Pure CSS Accordion */
+  #GMCAcadia2026LandingPage .faq-item {
+    border-bottom: 1px solid #EBEBEB;
+  }
+  #GMCAcadia2026LandingPage .faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 15px 0;
+    user-select: none;
+  }
+  #GMCAcadia2026LandingPage .faq-question h3 {
+    font-size: 1.2em;
+    font-weight: 800;
+    color: #25282A;
+    margin: 0;
+  }
+  #GMCAcadia2026LandingPage .faq-question .icon {
+    font-size: 1.5em;
+    color: #CC0000;
+    transition: transform 0.3s ease;
+  }
+  #GMCAcadia2026LandingPage .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition:
+      max-height 0.4s ease-in-out,
+      padding 0.4s ease-in-out;
+    padding-top: 0;
+    padding-bottom: 0;
+    color: #606060;
+    padding-left: 20px;
+    text-align: left;
+  }
+  #GMCAcadia2026LandingPage .faq-item.active .faq-answer {
+    max-height: 500px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+  #GMCAcadia2026LandingPage .faq-item.active .faq-question .icon {
+    transform: rotate(45deg);
+  } /* CTA Section */
+  #GMCAcadia2026LandingPage #ctaSection {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #25282A;
+    color: #FFFFFF;
+    border-radius: 10px;
+    margin-top: 50px;
+  }
+  #GMCAcadia2026LandingPage #ctaSection h2 {
+    color: #fff;
+  }
+  #GMCAcadia2026LandingPage #ctaSection a {
+    color: #fff;
+    text-decoration: underline;
+  }
+  #GMCAcadia2026LandingPage #finalCtaButtons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+  .banner-Width {
+    width: 70%;
+  } /* ENHANCED RESPONSIVE DESIGN - MOBILE FIXES */
+  @media (max-width: 768px) {
+    #GMCAcadia2026LandingPage-banner-2 {
+      display: block;
+    }
+    #GMCAcadia2026LandingPage-banner {
+      display: none;
+    } /* Fix banner image size on mobile, ensuring 0 spacing and rounded corners */
+    #GMCAcadia2026LandingPage-banner-2 img {
+      width: 100vw !important;
+      max-width: 100vw !important;
+      height: auto;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 0 !important; /* Forces a square edge, removing corner gaps */
+      margin: 0 !important;
+      padding: 0 !important;
+      display: block;
+    } /* Fix text alignment for better mobile reading experience */
+    #GMCAcadia2026LandingPage p,
+    #GMCAcadia2026LandingPage h2,
+    #GMCAcadia2026LandingPage h3 {
+      text-align: left;
+    } /* Mobile Image constraints */
+    #GMCAcadia2026LandingPage img {
+      height: auto;
+      max-height: 250px;
+    } /* Scale down headings for mobile readability */
+    #GMCAcadia2026LandingPage h2 {
+      font-size: 1.8em;
+    }
+    #GMCAcadia2026LandingPage h3 {
+      font-size: 1.4em;
+    }
+    #GMCAcadia2026LandingPage-banner-2 #heroBanner-2 h2 {
+      font-size: 2.2em;
+      margin-top: 15px;
+    }
+    .banner-Width {
+      width: 100%;
+    } /* Make all button groups stack and fill width */
+    #GMCAcadia2026LandingPage #heroBannerButtons,
+    #GMCAcadia2026LandingPage #finalCtaButtons,
+    #GMCAcadia2026LandingPage-banner #heroBannerButtons,
+    #GMCAcadia2026LandingPage-banner-2 #heroBannerButtons-2 {
+      flex-direction: column;
+      width: 100%;
+      gap: 15px;
+    }
+    #GMCAcadia2026LandingPage-banner #heroBannerButtons .cta-btn,
+    #GMCAcadia2026LandingPage-banner-2 #heroBannerButtons-2 .cta-btn,
+    #GMCAcadia2026LandingPage #finalCtaButtons .cta-btn {
+      width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+    } /* Force Grids to collapse to 1 column on mobile to prevent overflow */
+    #GMCAcadia2026LandingPage #performanceHighlightsGrid,
+    #GMCAcadia2026LandingPage #interiorHighlightsGrid,
+    #GMCAcadia2026LandingPage #techHighlightsGrid,
+    #GMCAcadia2026LandingPage #safetyHighlightsGrid,
+    #GMCAcadia2026LandingPage #highlightsGrid2,
+    #GMCAcadia2026LandingPage #safetyGrid,
+    #GMCAcadia2026LandingPage #designGrid,
+    #GMCAcadia2026LandingPage #interiorGrid,
+    #GMCAcadia2026LandingPage #technologyGrid,
+    #GMCAcadia2026LandingPage #trimCardsGrid {
+      grid-template-columns: 1fr;
+    } /* Target inline styles in expertsSection to stack correctly on mobile */
+    #GMCAcadia2026LandingPage #expertsSection div[style*='display: grid'] {
+      grid-template-columns: 1fr !important;
+    } /* Prevent Table from breaking layout on small screens */
+    #GMCAcadia2026LandingPage #specsTable {
+      display: block;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 0;
+    } /* Drop iframe map height on mobile */
+    iframe[src*='google.com/maps'] {
+      height: 300px !important;
+    }
+    #GMCAcadia2026LandingPage {
+      padding: 0px; /* Removed horizontal padding to eliminate left/right dead space on mobile */
+    } /* Ensure the main container doesn't have extra padding on mobile */
+    #GMCAcadia2026LandingPage .container {
+      padding: 0 10px; /* Reduced from 15px to 10px, or set to 0 if full bleed is desired everywhere */
+    }
+    #GMCAcadia2026LandingPage .highlight-card,
+    #GMCAcadia2026LandingPage .card {
+      padding: 15px;
+    } /* Adjust CTA Section to remove side margins/rounding for edge-to-edge look if preferred, or just reduce padding to minimize dead space */
+    #GMCAcadia2026LandingPage #ctaSection {
+      padding: 40px 15px;
+      margin-top: 30px;
+      border-radius: 0; /* Removing border radius helps it look flush with edges if padding is 0 */
+    }
+  }
+  @media (max-width: 480px) {
+    #GMCAcadia2026LandingPage-banner-2 #heroBanner-2 h2 {
+      font-size: 1.8em;
+    }
+  } /* POPUP MODAL STYLES */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding-top: 50px;
+  }
+  .modal-content {
+    background-color: #FFFFFF;
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid #9F9F9F;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 10px;
+    position: relative;
+    animation-name: animatetop;
+    animation-duration: 0.4s;
+  }
+  @keyframes animatetop {
+    from {
+      top: -300px;
+      opacity: 0;
+    }
+    to {
+      top: 0;
+      opacity: 1;
+    }
+  }
+  .close-button {
+    color: #606060;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+  }
+  .close-button:hover,
+  .close-button:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .modal-content .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  .modal-content .form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #BFBFBF;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  .modal-content label span {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  .modal-content .btn-primary {
+    background-color: #FFFFFF !important;
+    border-color: #CC0000 !important;
+    color: #000000 !important;
+    border-radius: 0;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  .modal-content .btn-primary:hover {
+    background-color: #CC0000 !important;
+    border-color: #B40000 !important;
+    color: #FFFFFF !important;
+  }
+  @media (max-width: 600px) {
+    .modal-content .ddc-span4,
+    .modal-content .ddc-span8 {
+      width: 100% !important;
+      float: none !important;
+    }
+    .modal-content .ddc-offset4 {
+      margin-left: 0 !important;
+    }
+    .modal-content {
+      width: 95%;
+      margin: 20px auto;
+    }
+  }
+</style>
+<body>
+  <div id="GMCAcadia2026LandingPage-banner">
+    <div class="container-banner">
+      <header
+        id="heroBanner"
+        style="background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://media.ed.edmunds-media.com/gmc/sierra-1500/2026/oem/2026_gmc_sierra-1500_crew-cab-pickup_denali-ultimate_fq_oem_5_1600x1067.jpg') no-repeat center center/cover;"
+      >
+        <div class="banner-Width">
+          <h2>2027 GMC Terrain in Bremerton, WA</h2>
+        </div>
+        <div id="heroBannerButtons">
+          <a
+            href="https://www.shophaselwoodgmc.com/new-inventory/index.htm?model=Terrain&year=2027-2027"
+            class="cta-btn"
+            >Discover Our GMC Terrain Inventory!</a
+          ><a href="#formscrollid" class="cta-btn">Contact Us</a>
+        </div>
+      </header>
+    </div>
+  </div>
+  <div id="GMCAcadia2026LandingPage-banner-2">
+    <div class="container-banner">
+      <img
+        src="https://media.ed.edmunds-media.com/gmc/sierra-1500/2026/oem/2026_gmc_sierra-1500_crew-cab-pickup_denali-ultimate_fq_oem_5_1600x1067.jpg"
+        alt="2027 GMC Terrain exterior"
+      />
+      <header id="heroBanner-2">
+        <h2>2027 GMC Terrain in Bremerton, WA</h2>
+        <div id="heroBannerButtons-2">
+          <a
+            href="https://www.shophaselwoodgmc.com/new-inventory/index.htm?model=Terrain"
+            class="cta-btn"
+            >Discover Our GMC Terrain Inventory!</a
+          ><a href="#formscrollid" class="cta-btn">Contact Us</a>
+        </div>
+      </header>
+    </div>
+  </div>
+  <div id="GMCAcadia2026LandingPage">
+    <main class="container">
+      <section id="quickTakeawaysSection">
+        <p>
+          The 2027 GMC Terrain gives drivers in Bremerton and surrounding Kitsap County communities a compact SUV with turbocharged performance, flexible cargo capacity, modern connectivity, and distinctive GMC styling. Its 1.5L turbocharged four-cylinder engine produces 175 horsepower and 203 lb-ft of torque, paired with an eight-speed automatic transmission. Front-wheel drive is available on Elevation, while all-wheel drive is standard on AT4 and Denali and available on Elevation.
+        </p>
+        <p>
+          Haselwood GMC welcomes drivers to explore the 2027 GMC Terrain at 501 W Hills Blvd, Bremerton, WA 98312. Our team can help compare trims, drivetrain configurations, interior features, and available technology.
+        </p>
+      </section>
+      <section id="keyHighlightsSection">
+        <h2>2027 GMC Terrain Key Highlights</h2>
+        <div id="highlightsGrid2">
+          <div class="highlight-card">
+            <p>1.5L turbocharged four-cylinder engine producing 175 horsepower.</p>
+          </div>
+          <div class="highlight-card">
+            <p>203 lb-ft of engine torque.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Eight-speed automatic transmission.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Front-wheel drive or available all-wheel drive on Elevation.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Standard all-wheel drive on AT4 and Denali.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Seating for up to five passengers.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Up to 63.5 cubic feet of maximum cargo capacity.</p>
+          </div>
+          <div class="highlight-card">
+            <p>29.8 cubic feet behind the second row.</p>
+          </div>
+          <div class="highlight-card">
+            <p>15-inch diagonal Premium GMC Infotainment System.</p>
+          </div>
+          <div class="highlight-card">
+            <p>11-inch Driver Information Center.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Over 16 standard safety and driver-assistance features.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Elevation, AT4, and Denali trims.</p>
+          </div>
+        </div>
+      </section>
+      <section id="firstImpressionSection">
+        <h2>2027 GMC Terrain Delivers Turbocharged Performance and Available AWD</h2>
+        <p>
+          The 2027 GMC Terrain uses a 1.5L turbocharged four-cylinder engine producing 175 horsepower and 203 lb-ft of torque. For 2027, an eight-speed automatic transmission is standard across the lineup, including front-wheel-drive Elevation models. This replaces the continuously variable transmission previously used on front-wheel-drive versions.
+        </p>
+        <div class="image-zoom-wrapper">
+          <img
+            src="https://media.ed.edmunds-media.com/gmc/sierra-1500/2026/oem/2026_gmc_sierra-1500_crew-cab-pickup_denali-ultimate_fq_oem_2_1600x1067.jpg"
+            alt="2027 GMC Terrain Turbocharged Performance and Available AWD"
+          />
+        </div>
+        <h3>2027 GMC Terrain Performance Highlights</h3>
+        <div id="performanceHighlightsGrid">
+          <div class="highlight-card">
+            <p>1.5L turbocharged four-cylinder engine.</p>
+          </div>
+          <div class="highlight-card">
+            <p>175 horsepower and 203 lb-ft of torque.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Eight-speed automatic transmission.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Front-wheel drive or available AWD on Elevation.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Standard AWD on AT4 and Denali.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Up to six selectable drive modes on applicable AWD configurations.</p>
+          </div>
+          <div class="highlight-card">
+            <p>AT4-exclusive Terrain drive mode.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Hill Descent Control on AT4.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Up to 1,500 pounds of towing capacity with AWD when properly equipped.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Up to 800 pounds of towing capacity with FWD.</p>
+          </div>
+        </div>
+      </section>
+      <section id="comfortSection">
+        <h2>2027 GMC Terrain Offers Flexible Interior and Cargo Space</h2>
+        <p>
+          The Terrain provides two rows of seating for up to five passengers. Its cabin includes a 60/40 split-folding rear seat, allowing drivers to adjust the passenger and cargo areas for groceries, luggage, outdoor equipment, and everyday transportation needs.
+        </p>
+        <div class="image-zoom-wrapper">
+          <img
+            src="https://www.gmc.com/content/dam/gmc/na/us/english/index/vehicles/2026/trucks/sierra-ld/denali/interior/my26-sierra-1500-denali-interior-header-3000x1000-26PGSRLD100729.jpg?imwidth=1920"
+            alt="2027 GMC Terrain Flexible Interior and Cargo Space"
+          />
+        </div>
+        <h3>2027 GMC Terrain Interior and Cargo Highlights</h3>
+        <div id="interiorHighlightsGrid">
+          <div class="highlight-card">
+            <p>Two-row seating for up to five passengers.</p>
+          </div>
+          <div class="highlight-card">
+            <p>29.8 cubic feet behind the second row.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Up to 63.5 cubic feet of maximum cargo capacity.</p>
+          </div>
+          <div class="highlight-card">
+            <p>60/40 split-folding rear seats.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Rear cargo underfloor storage compartment.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Heated front seats and heated steering wheel.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Available CoreTec™ seating material.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Available panoramic sunroof.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Denali perforated leather-appointed seating.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Heated and ventilated front seats and heated rear outboard seats on Denali.</p>
+          </div>
+        </div>
+      </section>
+      <section id="techDisplaySection">
+        <h2>2027 GMC Terrain Integrates Infotainment and Driver Assistance</h2>
+        <p>
+          The 2027 GMC Terrain features a 15-inch diagonal Premium GMC Infotainment System and an 11-inch Driver Information Center. Google built-in provides access to compatible Google services, while wireless Apple CarPlay® and Android Auto™ support smartphone integration. Wireless smartphone charging is also available, depending on configuration.
+        </p>
+        <div class="image-zoom-wrapper">
+          <img
+            src="https://pictures.dealer.com/h/haselwoodgmc/1234/f7fe2bede8c7409180cd94b8eb39c488.jpg"
+            alt="2027 GMC Terrain Infotainment and Driver Assistance"
+          />
+        </div>
+        <h3>2027 GMC Terrain Technology and Safety Highlights</h3>
+        <div id="techHighlightsGrid">
+          <div class="highlight-card">
+            <p>15-inch diagonal Premium GMC Infotainment System.</p>
+          </div>
+          <div class="highlight-card">
+            <p>11-inch Driver Information Center.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Google built-in compatibility.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Wireless Apple CarPlay® and Android Auto™ compatibility.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Available wireless smartphone charging.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Over 16 standard safety and driver-assistance features.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Blind Zone Steering Assist.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Forward Collision Alert.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Front Pedestrian and Bicyclist Braking.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Lane Keep Assist with Lane Departure Warning.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Adaptive Cruise Control.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Available HD Surround Vision.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Available Rear Camera Mirror.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Available interior camera and additional camera views.</p>
+          </div>
+        </div>
+      </section>
+      <section id="safetySection">
+        <h2>The 2027 GMC Terrain Offers Three Trim Levels</h2>
+        <p>
+          GMC offers three Terrain trims, each with a different combination of comfort, styling, and capability features.
+        </p>
+        <div class="image-zoom-wrapper">
+          <img
+            src="https://www.gmc.com/content/dam/gmc/na/us/english/index/vehicles/2026/trucks/sierra-ld/denali/exterior/my26-sierra-1500-denali-exterior-unique-1920x960-26PGSRLD99012.jpg?imwidth=1920"
+            alt="2027 GMC Terrain Three Trim Levels"
+          />
+        </div>
+        <div id="safetyHighlightsGrid">
+          <div class="highlight-card">
+            <p>Elevation: The Elevation establishes the Terrain lineup with heated front seats, a heated steering wheel, a 15-inch infotainment touchscreen, an 11-inch Driver Information Center, and more than 16 standard safety and driver-assistance features. Front-wheel drive is standard, with AWD available.</p>
+          </div>
+          <div class="highlight-card">
+            <p>AT4: Designed for drivers who want additional off-road-oriented equipment, AT4 includes standard AWD, an exclusive Terrain drive mode, lifted ride height, red front recovery hooks, a front skid plate with steel underbody protection, and 17-inch wheels with all-terrain tires.</p>
+          </div>
+          <div class="highlight-card">
+            <p>Denali: The premium Denali adds heated and ventilated front seats, heated rear outboard seats, perforated leather-appointed seating, animated headlamps and taillamps, HD Surround Vision, a Rear Camera Mirror, and 19-inch Midnight Silver machined-face aluminum wheels.</p>
+          </div>
+        </div>
+      </section>
+      <section id="expertsSection">
+        <h2>What Do Automotive Experts Say About the 2027 GMC Terrain?</h2>
+        <p>
+          Car and Driver's 2027 GMC Terrain review recognizes the SUV's passenger space, ride quality, and standard equipment. The publication lists these strengths in its assessment:
+        </p>
+        <div
+          style="display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-bottom: 20px;"
+        >
+          <div class="card" style="margin-bottom: 0">
+            <p style="margin-bottom: 10px">
+              "Roomy interior, commendable ride quality, rich with standard features."
+            </p>
+            <p style="margin-bottom: 0; font-weight: bold; text-align: right">
+              -
+              <span style="color: #000000; text-decoration: none">
+                Source: Car and Driver: 2027 GMC Terrain Review
+              </span>
+            </p>
+            <p
+              style="margin-bottom: 0; font-weight: bold; text-align: right"
+            ></p>
+          </div>
+        </div>
+      </section>
+      <section id="faqSection">
+        <h2>Frequently Asked Questions About the 2027 GMC Terrain</h2>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>How much horsepower does the 2027 GMC Terrain produce?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              The 2027 GMC Terrain produces 175 horsepower and 203 lb-ft of torque from its 1.5L turbocharged four-cylinder engine.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>What transmission comes with the 2027 GMC Terrain?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Every 2027 GMC Terrain uses an eight-speed automatic transmission, including front-wheel-drive Elevation models.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>Is the 2027 GMC Terrain available with AWD?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Yes. All-wheel drive is available on Elevation and standard on AT4 and Denali.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>How many passengers can the 2027 GMC Terrain seat?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              The Terrain is a two-row compact SUV with seating for up to five passengers.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>How much cargo space does the 2027 GMC Terrain offer?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              The Terrain provides 29.8 cubic feet behind the second row and up to 63.5 cubic feet with the rear seats folded.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>How much can the 2027 GMC Terrain tow?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Properly equipped AWD models can tow up to 1,500 pounds. Front-wheel-drive models have a maximum towing capacity of 800 pounds.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>What trim levels are available for the 2027 GMC Terrain?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              GMC offers three trims: Elevation, AT4, and Denali. Each has different standard equipment, styling details, and comfort features.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div
+            class="faq-question"
+            onclick="this.parentElement.classList.toggle('active')"
+          >
+            <h3>Where can I find the 2027 GMC Terrain in Bremerton, WA?</h3>
+            <span class="icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Haselwood GMC is located at 501 W Hills Blvd, Bremerton, WA 98312. Contact our team to discuss 2027 Terrain configurations and inventory.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="ctaSection">
+        <h2>Explore the 2027 GMC Terrain at Haselwood GMC</h2>
+        <p>
+          At Haselwood GMC, we help drivers compare Terrain trim levels, front-wheel-drive and all-wheel-drive configurations, interior appointments, and technology features. Whether you commute through Bremerton, travel along Highway 3, or regularly visit Silverdale, Port Orchard, Poulsbo, and Gig Harbor, our team can help you explore a compact GMC SUV suited to your transportation needs.
+        </p>
+        <p>
+          Visit us at 501 W Hills Blvd in Bremerton, Washington, to explore GMC vehicles, discuss financing and trade-in options, and arrange a test drive. Contact our team to ask about 2027 GMC Terrain availability.
+        </p>
+        <div id="finalCtaButtons">
+          <a
+            href="https://www.shophaselwoodgmc.com/new-inventory/index.htm?model=Terrain&year=2027-2027"
+            class="cta-btn"
+            >Browse New GMC Terrain Inventory!</a
+          ><a href="#formscrollid" class="cta-btn">Contact Us</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2692.527047725596!2d-122.67937222330235!3d47.55753299136406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x549037190cbb9f05%3A0x6fe222e83f319c92!2sHaselwood%20GMC!5e0!3m2!1sen!2sph!4v1782210662503!5m2!1sen!2sph"
+  width="100%"
+  height="450"
+  style="border: 0"
+  allowfullscreen=""
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+></iframe
+><!-- Contact Modal exactly as provided -->
+<div id="contactModal" class="modal">
+  <div class="modal-content">
+    <span class="close-button">&times;</span>
+    <div
+      class="ddc-content contact-form"
+      data-widget-name="contact-form"
+      data-widget-id="contact-form-popup"
+    >
+      <h3 class="display-4 text-center widget-heading" style="color: #000">
+        Connect with Our Sales Team
+      </h3>
+      <p
+        class="form-asterisk-description font-weight-light ddc-font-size-small"
+      >
+        * Indicates a required field
+      </p>
+      <form
+        action="/form/confirm.htm?formId=contact&amp;pageAlias=CONTACT_DEFAULT&amp;formTrackingName=contact&amp;formEventId=1657d5244e664a6d8d04c75739ccc70a"
+        method="post"
+        class="validate form-horizontal"
+        charset="utf8"
+        role="form"
+        data-form-id="xuvdrh5d"
+        data-form-tracking-id="CONTACT"
+        data-form-tracking-name="contact"
+        aria-label="Make an Inquiry"
+        ddc.form.onpage="true"
+        data-email-required="false"
+        data-phone-required="false"
+        novalidate="novalidate"
+        data-focused="true"
+      >
+        <input
+          type="hidden"
+          name="_action"
+          class="hidden"
+          data-id=""
+          value="SubmitGenericLead"
+        /><input
+          type="hidden"
+          name="formId"
+          class="hidden"
+          data-id=""
+          value="contact"
+        /><input
+          type="hidden"
+          name="form.id"
+          class="hidden"
+          data-id=""
+          value="CONTACT"
+        /><input
+          type="hidden"
+          name="formEventId"
+          class="hidden"
+          data-id=""
+          value="1657d5244e664a6d8d04c75739ccc70a"
+        />
+        <fieldset>
+          <input
+            type="hidden"
+            name="accountId"
+            id="ffa6cfb9ae4445e2add8a55a5c44c764-accountId"
+            class="hidden"
+            data-id="accountId"
+            value="haselwoodchevroletbuickgmcwa"
+          />
+          <div class="form-group">
+            <label
+              for="ffa6cfb9ae4445e2add8a55a5c44c764-contact.firstName"
+              class="ddc-span4 name contact-firstName"
+              ><span
+                >First Name<span aria-hidden="true" class="asterisk"
+                  >*</span
+                ></span
+              ></label
+            >
+            <div class="ddc-span8">
+              <input
+                type="text"
+                name="contact.firstName"
+                pattern="(^$)|(^[a-zA-Z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF][-a-zA-Z.' \u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF]{1,}$)"
+                aria-required="true"
+                id="ffa6cfb9ae4445e2add8a55a5c44c764-contact.firstName"
+                class="text form-control required"
+                required="true"
+                data-id="contact.firstName"
+                value=""
+                autocomplete="given-name"
+              />
+            </div>
+          </div>
+          <!-- end .form-group -->
+          <div class="form-group">
+            <label
+              for="ffa6cfb9ae4445e2add8a55a5c44c764-contact.lastName"
+              class="ddc-span4 name contact-lastName"
+              ><span
+                >Last Name<span aria-hidden="true" class="asterisk"
+                  >*</span
+                ></span
+              ></label
+            >
+            <div class="ddc-span8">
+              <input
+                type="text"
+                name="contact.lastName"
+                pattern="(^$)|(^[a-zA-Z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF][-a-zA-Z.' \u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF]{1,}$)"
+                aria-required="true"
+                id="ffa6cfb9ae4445e2add8a55a5c44c764-contact.lastName"
+                class="text form-control required"
+                required="true"
+                data-id="contact.lastName"
+                value=""
+                autocomplete="family-name"
+              />
+            </div>
+          </div>
+          <!-- end .form-group -->
+          <div class="form-group">
+            <label
+              for="ffa6cfb9ae4445e2add8a55a5c44c764-contact.preferredContact"
+              class="ddc-span4 preferred-contact contact-preferredContact"
+              ><span
+                >Contact Me by<span aria-hidden="true" class="asterisk"
+                  >*</span
+                ></span
+              ></label
+            >
+            <div class="ddc-span8">
+              <select
+                name="contact.preferredContact"
+                aria-required="true"
+                data-id="contact.preferredContact"
+                id="ffa6cfb9ae4445e2add8a55a5c44c764-contact.preferredContact"
+                class="form-control required preferred-contact"
+                required="required"
+              >
+                <option value="email">Email</option>
+                <option value="phone">Phone</option>
+              </select>
+            </div>
+          </div>
+          <!-- end form-group -->
+          <div class="form-group">
+            <label
+              for="ffa6cfb9ae4445e2add8a55a5c44c764-contact.email"
+              class="ddc-span4 email contact-email"
+              ><span
+                >Email<span aria-hidden="true" class="asterisk">*</span></span
+              ></label
+            >
+            <div class="ddc-span8">
+              <input
+                type="email"
+                name="contact.email"
+                pattern="(^$)|(^.*(\S+).*$)"
+                id="ffa6cfb9ae4445e2add8a55a5c44c764-contact.email"
+                class="email form-control required"
+                data-id="contact.email"
+                value=""
+                required="required"
+                aria-required="true"
+                autocomplete="email"
+              />
+            </div>
+          </div>
+          <!-- end .form-group -->
+          <div class="form-group">
+            <label
+              for="ffa6cfb9ae4445e2add8a55a5c44c764-contact.phone"
+              class="ddc-span4 phone contact-phone"
+              ><span>Phone</span></label
+            >
+            <div class="ddc-span8">
+              <input
+                type="tel"
+                name="contact.phone"
+                pattern="(^$)|(^.*(\S+).*$)"
+                id="ffa6cfb9ae4445e2add8a55a5c44c764-contact.phone"
+                class="tel form-control"
+                data-id="contact.phone"
+                value=""
+                autocomplete="tel"
+              />
+            </div>
+          </div>
+          <!-- end .form-group -->
+          <div class="form-group">
+            <label
+              for="ffa6cfb9ae4445e2add8a55a5c44c764-comments"
+              class="ddc-span4 textarea comments"
+              role="presentation"
+              ><span>Comments</span></label
+            >
+            <div class="ddc-span8">
+              <textarea
+                class="form-control textarea"
+                name="comments"
+                id="ffa6cfb9ae4445e2add8a55a5c44c764-comments"
+                aria-label="Comments"
+              ></textarea>
+            </div>
+          </div>
+          <!-- form-group -->
+        </fieldset>
+        <div class="form-group clearfix">
+          <div class="ddc-offset4 ddc-span8">
+            <button
+              class="btn btn-primary ui-button-submit pull-right"
+              type="submit"
+              ae="test"
+            >
+              Send Message
+            </button>
+          </div>
+        </div>
+        <input
+          type="hidden"
+          name="portalId"
+          id="ffa6cfb9ae4445e2add8a55a5c44c764-portalId"
+          class="hidden"
+          data-id="portalId"
+          value=""
+        /><input
+          type="hidden"
+          name="source"
+          id="ffa6cfb9ae4445e2add8a55a5c44c764-source"
+          class="hidden"
+          data-id="source"
+          value="CONTACT HASELWOOD CHEVROLET GMC - Dealer.Com Website"
+        /><input
+          type="hidden"
+          name="formTrackingName"
+          class="hidden"
+          data-id=""
+          value="contact"
+        /><input
+          type="hidden"
+          name="custom.form.id"
+          class="hidden"
+          data-id=""
+          value="contact"
+        /><input
+          type="hidden"
+          name="pageAlias"
+          class="hidden"
+          data-id=""
+          value="CONTACT_DEFAULT"
+        /><input
+          type="hidden"
+          name="dl.widgetName"
+          class="hidden"
+          data-id=""
+          value="Make an Inquiry"
+        /><input
+          type="hidden"
+          name="vk"
+          class="hidden"
+          data-id=""
+          value="xuvdrh5d"
+        /><style type="text/css">
+          .grecaptcha-badge {
+            z-index: 300;
+          }</style
+        ><input
+          type="hidden"
+          name="captchaToken"
+          class="hidden"
+          data-id=""
+          value=""
+        /><input
+          type="hidden"
+          name="captchaVersion"
+          class="hidden"
+          data-id=""
+          value="enterprise"
+        />
+        <div class="form-group clearfix clear pt-2">
+          <div class="ddc-offset4 ddc-span8">
+            <div
+              id="recaptcha-container-xuvdrh5d"
+              class="recaptcha-container pull-right"
+            ></div>
+          </div>
+        </div>
+        <script type="text/javascript">
+          window.DDC = window.DDC || {}; window.DDC.recaptcha = window.DDC.recaptcha || { forms: [] }; window.DDC.recaptcha.forms.push({ captchaContainer: "recaptcha-container-xuvdrh5d", formUniqueId: "xuvdrh5d", }); if (window.DDC.recaptcha.refresh) { window.DDC.recaptcha.refresh(); }
+        </script>
+        <div class="hide templates">
+          <small class="alert-danger alert"
+            ><i
+              aria-hidden="true"
+              class="ddc-icon ddc-icon-alert align-left"
+              role="presentation"
+              tabindex="-1"
+            ></i
+          ></small>
+        </div>
+        <input
+          type="hidden"
+          name="userSessionId"
+          class="hidden"
+          data-id=""
+          value="54c6db2b816e49e4b06d6f9c79dfb252"
+        /><input class="hidden" type="hidden" name="vv" value="xuvdrh5d" />
+      </form>
+    </div>
+  </div>
+</div>
+<script>
+  // Bypass DOMContentLoaded delays in CMS by using a safe wrapper that executes inline or when ready function initDDCModals() { var modal = document.getElementById("contactModal"); var btnHeader = document.getElementById("openContactModalHeader"); var btnMobile = document.getElementById("openContactModalMobile"); var btnFooter = document.getElementById("openContactModalFooter"); var span = document.getElementsByClassName("close-button")[0]; function openModal(e) { if (e) { e.preventDefault(); } if (modal) { modal.style.display = "block"; document.body.style.overflow = "hidden"; } } function closeModal() { if (modal) { modal.style.display = "none"; document.body.style.overflow = "auto"; } } if (btnHeader) { btnHeader.addEventListener("click", openModal); } if (btnMobile) { btnMobile.addEventListener("click", openModal); } if (btnFooter) { btnFooter.addEventListener("click", openModal); } if (span) { span.addEventListener("click", closeModal); } window.addEventListener("click", function (event) { if (event.target === modal) { closeModal(); } }); } if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", initDDCModals); } else { initDDCModals(); }
+</script>

@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>West Hills Honda — Visual Sitemap</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Brand typography: Muli Bold (headings) / Muli Regular (body), fallback Arial. Sitemap UI keeps Inter + JetBrains Mono (internal tool). Platform: Dealer.com (DDC), theme LIGHT-BLUE_WHITE. -->
+<style>
+:root {
+  --brand-primary: #007CC0; /* West Hills Honda Primary Blue, --color-primary-500 (brand guideline) */
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #FF4040; /* Accent Red, --color-accent-500 */
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header .sitemap-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="sitemap-header">
+  <div class="sitemap-title">West Hills Honda</div>
+  <p>Visual Sitemap &middot; westhillshonda.com &middot; Dealer.com (DDC) &middot; Generated 2026-10-31</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>653</strong> total URLs</div>
+  <div class="stat"><strong>255</strong> structural pages</div>
+  <div class="stat"><strong>124</strong> new VDPs</div>
+  <div class="stat"><strong>239</strong> used VDPs</div>
+  <div class="stat"><strong>35</strong> wholesale VDPs</div>
+  <div class="stat"><strong>0</strong> certified VDPs</div>
+  <div class="stat"><strong>3</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+
+    <!-- NEW INVENTORY -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+        <div class="node-id">1.1</div>
+        <div class="node-name">New Inventory</div>
+        <div class="node-path">/new-inventory/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">Featured Vehicles</div>
+          <div class="node-path">/featured-vehicles/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">Showroom</div>
+          <div class="node-path">/showroom/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name">New Honda Models</div>
+          <div class="node-path">/new-honda-models-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name">Honda Incentives</div>
+          <div class="node-path">/incentives/Honda/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.5')">
+          <div class="node-id">1.1.5</div>
+          <div class="node-name">Global Incentives</div>
+          <div class="node-path">/global-incentives/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.6')">
+          <div class="node-id">1.1.6</div>
+          <div class="node-name">New Vehicle Specials</div>
+          <div class="node-path">/promotions/new/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.7')">
+          <div class="node-id">1.1.7</div>
+          <div class="node-name">Honda EV Education</div>
+          <div class="node-path">/honda-ev-education.htm</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>124</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/new/Honda/{year}-Honda-{model}-{hash}.htm</span>
+        </div>
+      </div>
+    </div>
+    <!-- HONDA MODELS & RESEARCH -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+        <div class="node-id">1.2</div>
+        <div class="node-name">Honda Models &amp; Research</div>
+        <div class="node-path">/{year}-honda-{model}-{city}-wa.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">Accord</div>
+          <div class="node-path">/{year}-honda-accord-{city}-wa.htm</div>
+          <span class="node-badge vdp">9 pages · 2023–2025</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">Accord Hybrid</div>
+          <div class="node-path">/{year}-honda-accord-hybrid-{city}-wa.htm</div>
+          <span class="node-badge vdp">7 pages · 2023–2025</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">Civic</div>
+          <div class="node-path">/{year}-honda-civic-{city}-wa.htm</div>
+          <span class="node-badge vdp">10 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">Civic Hatchback</div>
+          <div class="node-path">/{year}-honda-civic-hatchback-{city}-wa.htm</div>
+          <span class="node-badge vdp">7 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">Civic Hybrid</div>
+          <div class="node-path">/{year}-honda-civic-hybrid-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages · 2025–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.6')">
+          <div class="node-id">1.2.6</div>
+          <div class="node-name">Civic Hatchback Hybrid</div>
+          <div class="node-path">/{year}-honda-civic-hatchback-hybrid-{city}-wa.htm</div>
+          <span class="node-badge vdp">1 pages · 2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.7')">
+          <div class="node-id">1.2.7</div>
+          <div class="node-name">Civic Si</div>
+          <div class="node-path">/{year}-honda-civic-si-{city}-wa.htm</div>
+          <span class="node-badge vdp">7 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.8')">
+          <div class="node-id">1.2.8</div>
+          <div class="node-name">Civic Type R</div>
+          <div class="node-path">/{year}-honda-civic-type-r-{city}-wa.htm</div>
+          <span class="node-badge vdp">6 pages · 2023–2025</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.9')">
+          <div class="node-id">1.2.9</div>
+          <div class="node-name">CR-V</div>
+          <div class="node-path">/{year}-honda-cr-v-{city}-wa.htm</div>
+          <span class="node-badge vdp">10 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.10')">
+          <div class="node-id">1.2.10</div>
+          <div class="node-name">CR-V Hybrid</div>
+          <div class="node-path">/{year}-honda-cr-v-hybrid-{city}-wa.htm</div>
+          <span class="node-badge vdp">9 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.11')">
+          <div class="node-id">1.2.11</div>
+          <div class="node-name">HR-V</div>
+          <div class="node-path">/{year}-honda-hr-v-{city}-wa.htm</div>
+          <span class="node-badge vdp">10 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.12')">
+          <div class="node-id">1.2.12</div>
+          <div class="node-name">Odyssey</div>
+          <div class="node-path">/{year}-honda-odyssey-{city}-wa.htm</div>
+          <span class="node-badge vdp">6 pages · 2024–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.13')">
+          <div class="node-id">1.2.13</div>
+          <div class="node-name">Passport</div>
+          <div class="node-path">/{year}-honda-passport-{city}-wa.htm</div>
+          <span class="node-badge vdp">9 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.14')">
+          <div class="node-id">1.2.14</div>
+          <div class="node-name">Pilot</div>
+          <div class="node-path">/{year}-honda-pilot-{city}-wa.htm</div>
+          <span class="node-badge vdp">7 pages · 2023–2025</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.15')">
+          <div class="node-id">1.2.15</div>
+          <div class="node-name">Prologue</div>
+          <div class="node-path">/{year}-honda-prologue-{city}-wa.htm</div>
+          <span class="node-badge vdp">7 pages · 2024–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.16')">
+          <div class="node-id">1.2.16</div>
+          <div class="node-name">Ridgeline</div>
+          <div class="node-path">/{year}-honda-ridgeline-{city}-wa.htm</div>
+          <span class="node-badge vdp">6 pages · 2023–2026</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.17')">
+          <div class="node-id">1.2.17</div>
+          <div class="node-name">HR-V vs. Chevrolet Trax</div>
+          <div class="node-path">/2026-honda-hr-v-vs-2026-chevrolet-trax-bremerton-wa.htm</div>
+        </div>
+      </div>
+    </div>
+    <!-- PRE-OWNED -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+        <div class="node-id">1.3</div>
+        <div class="node-name">Pre-Owned</div>
+        <div class="node-path">/used-inventory/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">Used Honda Models</div>
+          <div class="node-path">/used-honda-models-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">Certified Pre-Owned</div>
+          <div class="node-path">/certified-inventory/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">CARFAX One-Owner</div>
+          <div class="node-path">/used-inventory/carfax-one-owner-vehicles.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.4')">
+          <div class="node-id">1.3.4</div>
+          <div class="node-name">Featured Pre-Owned</div>
+          <div class="node-path">/featured-vehicles/pre-owned.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.5')">
+          <div class="node-id">1.3.5</div>
+          <div class="node-name">Bargain Inventory</div>
+          <div class="node-path">/bargain-inventory/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.6')">
+          <div class="node-id">1.3.6</div>
+          <div class="node-name">Cars Under $10K</div>
+          <div class="node-path">/cars-under-10k-for-sale-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.7')">
+          <div class="node-id">1.3.7</div>
+          <div class="node-name">Used Accord</div>
+          <div class="node-path">/used-honda-accord-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.8')">
+          <div class="node-id">1.3.8</div>
+          <div class="node-name">Used Accord Hybrid</div>
+          <div class="node-path">/used-honda-accord-hybrid-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.9')">
+          <div class="node-id">1.3.9</div>
+          <div class="node-name">Used Civic</div>
+          <div class="node-path">/used-honda-civic-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.10')">
+          <div class="node-id">1.3.10</div>
+          <div class="node-name">Used Civic Hatchback</div>
+          <div class="node-path">/used-honda-civic-hatchback-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.11')">
+          <div class="node-id">1.3.11</div>
+          <div class="node-name">Used Civic Hybrid</div>
+          <div class="node-path">/used-honda-civic-hybrid-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.12')">
+          <div class="node-id">1.3.12</div>
+          <div class="node-name">Used Civic Hatchback Hybrid</div>
+          <div class="node-path">/used-honda-civic-hatchback-hybrid-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.13')">
+          <div class="node-id">1.3.13</div>
+          <div class="node-name">Used Civic Si</div>
+          <div class="node-path">/used-honda-civic-si-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.14')">
+          <div class="node-id">1.3.14</div>
+          <div class="node-name">Used Civic Type R</div>
+          <div class="node-path">/used-honda-civic-type-r-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.15')">
+          <div class="node-id">1.3.15</div>
+          <div class="node-name">Used CR-V</div>
+          <div class="node-path">/used-honda-cr-v-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.16')">
+          <div class="node-id">1.3.16</div>
+          <div class="node-name">Used CR-V Hybrid</div>
+          <div class="node-path">/used-honda-cr-v-hybrid-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.17')">
+          <div class="node-id">1.3.17</div>
+          <div class="node-name">Used HR-V</div>
+          <div class="node-path">/used-honda-hr-v-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.18')">
+          <div class="node-id">1.3.18</div>
+          <div class="node-name">Used Odyssey</div>
+          <div class="node-path">/used-honda-odyssey-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.19')">
+          <div class="node-id">1.3.19</div>
+          <div class="node-name">Used Passport</div>
+          <div class="node-path">/used-honda-passport-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.20')">
+          <div class="node-id">1.3.20</div>
+          <div class="node-name">Used Pilot</div>
+          <div class="node-path">/used-honda-pilot-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.21')">
+          <div class="node-id">1.3.21</div>
+          <div class="node-name">Used Prologue</div>
+          <div class="node-path">/used-honda-prologue-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">2 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.22')">
+          <div class="node-id">1.3.22</div>
+          <div class="node-name">Used Ridgeline</div>
+          <div class="node-path">/used-honda-ridgeline-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">3 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.23')">
+          <div class="node-id">1.3.23</div>
+          <div class="node-name">Used Clarity Plug-In Hybrid</div>
+          <div class="node-path">/used-honda-clarity-plug-in-hybrid-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">1 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.24')">
+          <div class="node-id">1.3.24</div>
+          <div class="node-name">Used Fit</div>
+          <div class="node-path">/used-honda-fit-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">1 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.25')">
+          <div class="node-id">1.3.25</div>
+          <div class="node-name">Used Insight</div>
+          <div class="node-path">/used-honda-insight-for-sale-{city}-wa.htm</div>
+          <span class="node-badge vdp">1 pages</span>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>239</strong> used vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/used/{Make}/{year}-{Make}-{model}-{hash}.htm</span>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>35</strong> wholesale used detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/wholesale-used/{Make}/{year}-{Make}-{model}-{hash}.htm</span>
+        </div>
+      </div>
+    </div>
+    <!-- FINANCE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+        <div class="node-id">1.4</div>
+        <div class="node-name">Finance</div>
+        <div class="node-path">/financing/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">Credit Application</div>
+          <div class="node-path">/financing/application.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">Payment Calculator</div>
+          <div class="node-path">/calculator/payment.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">KBB Instant Offer</div>
+          <div class="node-path">/kbb-offer.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.4')">
+          <div class="node-id">1.4.4</div>
+          <div class="node-name">Click n Drive</div>
+          <div class="node-path">/click-n-drive-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.5')">
+          <div class="node-id">1.4.5</div>
+          <div class="node-name">Vehicle Upgrade Program</div>
+          <div class="node-path">/vehicle-upgrade-program.htm</div>
+        </div>
+      </div>
+    </div>
+    <!-- SERVICE & PARTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+        <div class="node-id">1.5</div>
+        <div class="node-name">Service &amp; Parts</div>
+        <div class="node-path">/honda-service-center-bremerton-wa.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">Schedule Service</div>
+          <div class="node-path">/schedule-service.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">Express Service</div>
+          <div class="node-path">/honda-express-service.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">Service Specials</div>
+          <div class="node-path">/promotions/service/index.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.4')">
+          <div class="node-id">1.5.4</div>
+          <div class="node-name">Parts Center</div>
+          <div class="node-path">/parts/center.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.5')">
+          <div class="node-id">1.5.5</div>
+          <div class="node-name">Buy Now, Pay Later</div>
+          <div class="node-path">/service-parts-buy-now-pay-later.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.6')">
+          <div class="node-id">1.5.6</div>
+          <div class="node-name">New Owners Clinic</div>
+          <div class="node-path">/new-owners-clinic.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.7')">
+          <div class="node-id">1.5.7</div>
+          <div class="node-name">Battery Service</div>
+          <div class="node-path">/honda-battery-service-{city}-wa.htm</div>
+          <span class="node-badge vdp">5 cities</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.8')">
+          <div class="node-id">1.5.8</div>
+          <div class="node-name">Tire Wear Guidelines</div>
+          <div class="node-path">/honda-tire-wear-guidelines-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.9')">
+          <div class="node-id">1.5.9</div>
+          <div class="node-name">Oil Change</div>
+          <div class="node-path">/honda-oil-change-{city}-wa.htm</div>
+          <span class="node-badge vdp">5 cities</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.10')">
+          <div class="node-id">1.5.10</div>
+          <div class="node-name">Tire Service</div>
+          <div class="node-path">/honda-tire-service-{city}-wa.htm</div>
+          <span class="node-badge vdp">5 cities</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.11')">
+          <div class="node-id">1.5.11</div>
+          <div class="node-name">Brake Service</div>
+          <div class="node-path">/honda-brake-service-{city}-wa.htm</div>
+          <span class="node-badge vdp">5 cities</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.12')">
+          <div class="node-id">1.5.12</div>
+          <div class="node-name">Brake Pad Replacement</div>
+          <div class="node-path">/honda-brake-pad-replacement-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.13')">
+          <div class="node-id">1.5.13</div>
+          <div class="node-name">Tire Balancing</div>
+          <div class="node-path">/honda-tire-balancing-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.14')">
+          <div class="node-id">1.5.14</div>
+          <div class="node-name">Brake Rotor Replacement</div>
+          <div class="node-path">/honda-brake-rotor-replacement-bremerton-wa.htm</div>
+        </div>
+      </div>
+    </div>
+    <!-- ABOUT US -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+        <div class="node-id">1.6</div>
+        <div class="node-name">About Us</div>
+        <div class="node-path">/dealership/about.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contact.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">Directions</div>
+          <div class="node-path">/dealership/directions.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Meet Our Staff</div>
+          <div class="node-path">/dealership/staff.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">Why Buy From Us</div>
+          <div class="node-path">/why-buy-bremerton-wa.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.5')">
+          <div class="node-id">1.6.5</div>
+          <div class="node-name">Awards &amp; Community</div>
+          <div class="node-path">/awards-and-community.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.6')">
+          <div class="node-id">1.6.6</div>
+          <div class="node-name">Honda&#x27;s Commitment</div>
+          <div class="node-path">/hondas-commitment.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.7')">
+          <div class="node-id">1.6.7</div>
+          <div class="node-name">Military Appreciation</div>
+          <div class="node-path">/military-appreciation.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.8')">
+          <div class="node-id">1.6.8</div>
+          <div class="node-name">Smart Shoppers Buy (Autoplex)</div>
+          <div class="node-path">/west-hills-auto-plex-smart-shoppers-buy.htm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.9')">
+          <div class="node-id">1.6.9</div>
+          <div class="node-name">LLMs Content</div>
+          <div class="node-path">/llms-content.htm</div>
+        </div>
+      </div>
+    </div>
+    <!-- BLOG -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+        <div class="node-id">1.7</div>
+        <div class="node-name">Blog</div>
+        <div class="node-path">/blog/index.htm</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">2023 Posts</div>
+          <div class="node-path">/blog/2023/{month}/{day}/{slug}.htm</div>
+          <span class="node-badge vdp">8 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">2024 Posts</div>
+          <div class="node-path">/blog/2024/{month}/{day}/{slug}.htm</div>
+          <span class="node-badge vdp">13 posts</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">2025 Posts</div>
+          <div class="node-path">/blog/2025/{month}/{day}/{slug}.htm</div>
+          <span class="node-badge vdp">10 posts</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+
+  <div class="section-label-wrap">
+    <span class="section-label">Model Research Pages — 115 URLs</span>
+  </div>
+  <div class="footer-section">
+    <h3>Accord — 9</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-accord-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-accord-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-accord-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-accord-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-accord-seattle-wa.htm</span>
+      <span class="footer-tag">/2025-honda-accord-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-accord-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-accord-tacoma-wa.htm</span>
+      <span class="footer-tag">/2025-honda-accord-wa.htm</span>
+    </div>
+    <h3>Accord Hybrid — 7</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-accord-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-accord-hybrid-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-accord-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-accord-hybrid-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-accord-hybrid-seattle-wa.htm</span>
+      <span class="footer-tag">/2025-honda-accord-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-accord-hybrid-port-orchard-wa.htm</span>
+    </div>
+    <h3>Civic — 10</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-civic-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-civic-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-seattle-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-tacoma-wa.htm</span>
+      <span class="footer-tag">/2026-honda-civic-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-honda-civic-port-orchard-wa.htm</span>
+    </div>
+    <h3>Civic Hatchback — 7</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-civic-hatchback-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-civic-hatchback-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-hatchback-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-hatchback-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-hatchback-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-hatchback-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-civic-hatchback-bremerton-wa.htm</span>
+    </div>
+    <h3>Civic Hybrid — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2025-honda-civic-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-hybrid-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-civic-hybrid-bremerton-wa.htm</span>
+    </div>
+    <h3>Civic Hatchback Hybrid — 1</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2026-honda-civic-hatchback-hybrid-bremerton-wa.htm</span>
+    </div>
+    <h3>Civic Si — 7</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-civic-si-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-civic-si-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-si-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-si-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-si-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-si-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-civic-si-bremerton-wa.htm</span>
+    </div>
+    <h3>Civic Type R — 6</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-civic-type-r-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-civic-type-r-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-type-r-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-civic-type-r-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-type-r-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-civic-type-r-port-orchard-wa.htm</span>
+    </div>
+    <h3>CR-V — 10</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-cr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-cr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-cr-v-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-cr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-cr-v-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-cr-v-seattle-wa.htm</span>
+      <span class="footer-tag">/2025-honda-cr-v-tacoma-wa.htm</span>
+      <span class="footer-tag">/2026-honda-cr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-honda-cr-v-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-cr-v-wa.htm</span>
+    </div>
+    <h3>CR-V Hybrid — 9</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-cr-v-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-cr-v-hybrid-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-cr-v-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-cr-v-hybrid-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-cr-v-hybrid-seattle-wa.htm</span>
+      <span class="footer-tag">/2025-honda-cr-v-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-cr-v-hybrid-tacoma-wa.htm</span>
+      <span class="footer-tag">/2026-honda-cr-v-hybrid-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-honda-cr-v-hybrid-port-orchard-wa.htm</span>
+    </div>
+    <h3>HR-V — 10</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-hr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-hr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-hr-v-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-hr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-hr-v-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-hr-v-seattle-wa.htm</span>
+      <span class="footer-tag">/2025-honda-hr-v-wa.htm</span>
+      <span class="footer-tag">/2026-honda-hr-v-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-honda-hr-v-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-hr-v-tacoma-wa.htm</span>
+    </div>
+    <h3>Odyssey — 6</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2024-honda-odyssey-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-odyssey-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-odyssey-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-odyssey-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-odyssey-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-honda-odyssey-port-orchard-wa.htm</span>
+    </div>
+    <h3>Passport — 9</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-passport-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-passport-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-passport-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-passport-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-passport-seattle-wa.htm</span>
+      <span class="footer-tag">/2025-honda-passport-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-passport-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-passport-bremerton-wa.htm</span>
+      <span class="footer-tag">/2026-honda-passport-port-orchard-wa.htm</span>
+    </div>
+    <h3>Pilot — 7</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-pilot-bremerton-wa.htm</span>
+      <span class="footer-tag">/2023-honda-pilot-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-honda-pilot-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-pilot-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-pilot-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-pilot-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-pilot-tacoma-wa.htm</span>
+    </div>
+    <h3>Prologue — 7</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2024-honda-prologue-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-prologue-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2024-models/2024-honda-prologue.htm</span>
+      <span class="footer-tag">/2025-honda-prologue-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-prologue-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-prologue-wa.htm</span>
+      <span class="footer-tag">/2026-honda-prologue-bremerton-wa.htm</span>
+    </div>
+    <h3>Ridgeline — 6</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/2023-honda-ridgeline-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-ridgeline-bremerton-wa.htm</span>
+      <span class="footer-tag">/2024-honda-ridgeline-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2025-honda-ridgeline-bremerton-wa.htm</span>
+      <span class="footer-tag">/2025-honda-ridgeline-port-orchard-wa.htm</span>
+      <span class="footer-tag">/2026-honda-ridgeline-in-bremerton-washington.htm</span>
+    </div>
+    <h3>HR-V vs. Chevrolet Trax — 1</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/2026-honda-hr-v-vs-2026-chevrolet-trax-bremerton-wa.htm</span>
+    </div>
+  </div>
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Used Model Landing Pages — 45 URLs</span>
+  </div>
+  <div class="footer-section">
+    <h3>Used Accord — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-accord-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-accord-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-accord-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Used Accord Hybrid — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-accord-hybrid-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-accord-hybrid-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Civic — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-civic-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Used Civic Hatchback — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-civic-hatchback-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-hatchback-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Civic Hybrid — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-civic-hybrid-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-hybrid-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Used Civic Hatchback Hybrid — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-civic-hatchback-hybrid-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-hatchback-hybrid-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-hatchback-hybrid-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Civic Si — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-civic-si-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-si-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Civic Type R — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-civic-type-r-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-civic-type-r-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Used CR-V — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-cr-v-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-cr-v-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-cr-v-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Used CR-V Hybrid — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-cr-v-hybrid-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-cr-v-hybrid-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-cr-v-hybrid-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Used HR-V — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-hr-v-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-hr-v-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-hr-v-for-sale-tacoma-wa.htm</span>
+    </div>
+    <h3>Used Odyssey — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-odyssey-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-odyssey-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-odyssey-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Passport — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-passport-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-passport-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-passport-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Pilot — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-pilot-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-pilot-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-pilot-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Prologue — 2</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-prologue-for-sale-port-orchard-wa.htm</span>
+      <span class="footer-tag">/used-honda-prologue-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Ridgeline — 3</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-ridgeline-for-sale-tacoma-wa.htm</span>
+      <span class="footer-tag">/used-honda-ridgeline-for-sale-bremerton-wa.htm</span>
+      <span class="footer-tag">/used-honda-ridgeline-for-sale-port-orchard-wa.htm</span>
+    </div>
+    <h3>Used Clarity Plug-In Hybrid — 1</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-clarity-plug-in-hybrid-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Fit — 1</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/used-honda-fit-for-sale-bremerton-wa.htm</span>
+    </div>
+    <h3>Used Insight — 1</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/used-honda-insight-for-sale-bremerton-wa.htm</span>
+    </div>
+  </div>
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Service Location Pages — 24 URLs</span>
+  </div>
+  <div class="footer-section">
+    <h3>Battery Service — 5</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/honda-battery-service-seattle-wa.htm</span>
+      <span class="footer-tag">/honda-battery-service-tacoma-wa.htm</span>
+      <span class="footer-tag">/honda-battery-service-port-orchard-wa.htm</span>
+      <span class="footer-tag">/honda-battery-service-bremerton-wa.htm</span>
+      <span class="footer-tag">/honda-battery-service-bainbridge-island-wa.htm</span>
+    </div>
+    <h3>Tire Wear Guidelines — 1</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/honda-tire-wear-guidelines-bremerton-wa.htm</span>
+    </div>
+    <h3>Oil Change — 5</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/honda-oil-change-tacoma-wa.htm</span>
+      <span class="footer-tag">/honda-oil-change-bremerton-wa.htm</span>
+      <span class="footer-tag">/honda-oil-change-port-orchard-wa.htm</span>
+      <span class="footer-tag">/honda-oil-change-seattle-wa.htm</span>
+      <span class="footer-tag">/honda-oil-change-bainbridge-island-wa.htm</span>
+    </div>
+    <h3>Tire Service — 5</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/honda-tire-service-tacoma-wa.htm</span>
+      <span class="footer-tag">/honda-tire-service-bremerton-wa.htm</span>
+      <span class="footer-tag">/honda-tire-service-seattle-wa.htm</span>
+      <span class="footer-tag">/honda-tire-service-bainbridge-island-wa.htm</span>
+      <span class="footer-tag">/honda-tire-service-port-orchard-wa.htm</span>
+    </div>
+    <h3>Brake Service — 5</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/honda-brake-service-bainbridge-island-wa.htm</span>
+      <span class="footer-tag">/honda-brake-service-bremerton-wa.htm</span>
+      <span class="footer-tag">/honda-brake-service-seattle-wa.htm</span>
+      <span class="footer-tag">/honda-brake-service-tacoma-wa.htm</span>
+      <span class="footer-tag">/honda-brake-service-port-orchard-wa.htm</span>
+    </div>
+    <h3>Brake Pad Replacement — 1</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/honda-brake-pad-replacement-bremerton-wa.htm</span>
+    </div>
+    <h3>Tire Balancing — 1</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/honda-tire-balancing-bremerton-wa.htm</span>
+    </div>
+    <h3>Brake Rotor Replacement — 1</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/honda-brake-rotor-replacement-bremerton-wa.htm</span>
+    </div>
+  </div>
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Blog Posts — 31 URLs</span>
+  </div>
+  <div class="footer-section">
+    <h3>2023 — 8 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2023/august/2/reasons-to-buy-used-from-a-dealership.htm</span>
+      <span class="footer-tag">/blog/2023/august/8/new-2023-honda-cr-v-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/december/25/new-2024-honda-accord-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/july/3/new-2023-honda-passport-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/june/19/new-2023-honda-civic-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/june/22/why-buy-a-used-car-from-a-dealership.htm</span>
+      <span class="footer-tag">/blog/2023/november/16/new-2023-honda-accord-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2023/october/4/the-2024-honda-cr-v-is-here-waiting-for-you.htm</span>
+    </div>
+    <h3>2024 — 13 posts</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">/blog/2024/april/26/2024-honda-cr-v-perfect-for-bremertons-farmers-markets.htm</span>
+      <span class="footer-tag">/blog/2024/april/3/new-2024-honda-accord-hybrid-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/august/7/new-2024-honda-passport-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/december/5/new-2025-honda-cr-v-hybrid-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/february/1/new-2024-honda-civic-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/february/27/new-2024-honda-civic-hatchback-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/january/4/new-2024-honda-cr-v-hybrid-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/july/11/new-2025-honda-hr-v-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/june/19/new-2025-honda-cr-v-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/may/2/new-2024-honda-hr-v-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/november/12/new-2025-honda-accord-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/october/17/new-2025-honda-pilot-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2024/september/3/new-2025-honda-civic-bremerton-wa-overview.htm</span>
+    </div>
+    <h3>2025 — 10 posts</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/blog/2025/april/12/new-2025-honda-ridgeline-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/august/14/new-2026-honda-cr-v-hybrid-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/august/14/new-2026-kia-seltos-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/february/15/new-2025-honda-accord-hybrid-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/january/14/new-2025-honda-civic-hatchback-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/july/9/new-2026-honda-cr-v-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/june/10/new-2026-honda-hr-v-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/march/24/new-2025-honda-odyssey-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/may/9/new-2026-honda-passport-bremerton-wa-overview.htm</span>
+      <span class="footer-tag">/blog/2025/september/12/new-2026-honda-civic-bremerton-wa-overview.htm</span>
+    </div>
+  </div>
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) — 398 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs — 124 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Accord (3)</span>
+      <span class="footer-tag">Accord Hybrid (6)</span>
+      <span class="footer-tag">CR V (15)</span>
+      <span class="footer-tag">CR V Hybrid (22)</span>
+      <span class="footer-tag">Civic (5)</span>
+      <span class="footer-tag">Civic Hybrid (4)</span>
+      <span class="footer-tag">HR V (9)</span>
+      <span class="footer-tag">Odyssey (3)</span>
+      <span class="footer-tag">Passport (10)</span>
+      <span class="footer-tag">Pilot (9)</span>
+      <span class="footer-tag">Prologue (10)</span>
+      <span class="footer-tag">Ridgeline (28)</span>
+    </div>
+    <h3>Used Vehicle VDPs — 239 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">Acura (2)</span>
+      <span class="footer-tag">BMW (6)</span>
+      <span class="footer-tag">CADILLAC (2)</span>
+      <span class="footer-tag">Chevrolet (11)</span>
+      <span class="footer-tag">Chrysler (2)</span>
+      <span class="footer-tag">Dodge (7)</span>
+      <span class="footer-tag">Ford (41)</span>
+      <span class="footer-tag">Genesis (1)</span>
+      <span class="footer-tag">GMC (6)</span>
+      <span class="footer-tag">Honda (25)</span>
+      <span class="footer-tag">Hyundai (7)</span>
+      <span class="footer-tag">INFINITI (1)</span>
+      <span class="footer-tag">Jeep (14)</span>
+      <span class="footer-tag">Kia (18)</span>
+      <span class="footer-tag">Land Rover (1)</span>
+      <span class="footer-tag">Lexus (5)</span>
+      <span class="footer-tag">Lincoln (1)</span>
+      <span class="footer-tag">Lucid (1)</span>
+      <span class="footer-tag">Mazda (7)</span>
+      <span class="footer-tag">Mercedes Benz (1)</span>
+      <span class="footer-tag">MINI (1)</span>
+      <span class="footer-tag">Mitsubishi (1)</span>
+      <span class="footer-tag">Nissan (7)</span>
+      <span class="footer-tag">Porsche (2)</span>
+      <span class="footer-tag">Ram (10)</span>
+      <span class="footer-tag">Subaru (12)</span>
+      <span class="footer-tag">Tesla (1)</span>
+      <span class="footer-tag">Toyota (34)</span>
+      <span class="footer-tag">Volkswagen (10)</span>
+      <span class="footer-tag">Volvo (2)</span>
+    </div>
+    <h3>Wholesale Used VDPs — 35 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Buick (3)</span>
+      <span class="footer-tag">Chevrolet (12)</span>
+      <span class="footer-tag">Dodge (1)</span>
+      <span class="footer-tag">Ford (1)</span>
+      <span class="footer-tag">GMC (10)</span>
+      <span class="footer-tag">Hyundai (1)</span>
+      <span class="footer-tag">Jaguar (1)</span>
+      <span class="footer-tag">Jeep (2)</span>
+      <span class="footer-tag">Nissan (2)</span>
+      <span class="footer-tag">Toyota (1)</span>
+      <span class="footer-tag">Volkswagen (1)</span>
+    </div>
+  </div>
+  <div class="footer-section">
+    <h3>Dealership NAP</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">West Hills Honda</span>
+      <span class="footer-tag">520 W Hills Blvd, Bremerton, WA 98312</span>
+      <span class="footer-tag">Main (360) 919-1110</span>
+      <span class="footer-tag">Sales (360) 728-3071</span>
+      <span class="footer-tag">Service (360) 728-3072</span>
+      <span class="footer-tag">Parts (360) 728-3075</span>
+    </div>
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

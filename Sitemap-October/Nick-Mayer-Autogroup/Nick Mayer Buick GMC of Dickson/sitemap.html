@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nick Mayer Buick GMC of Dickson — Visual Sitemap</title>
+<!-- Brand notes (Nick Mayer Buick GMC of Dickson guideline): site theme primary #3f4443, CTA indigo #1e1a34, body font Lato + two Typekit kits. Sitemap UI keeps Inter + JetBrains Mono. Platform: DealerOn. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --brand-primary: #3f4443;
+  --brand-secondary: rgba(0,0,0,0.06);
+  --brand-accent: #1e1a34;
+  --brand-dark: #101010;
+  --brand-light: #f8fafc;
+  --card-bg: #ffffff;
+  --card-border: #d5d5d5;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+  --text-primary: #101010;
+  --text-secondary: #5a5a5a;
+  --text-muted: #858585;
+  --bg-page: #f5f5f5;
+  --line-color: #c8c8c8;
+  --badge-bg: #f5f5f5;
+  --badge-text: #5a5a5a;
+  --badge-new-bg: #dcfce7;
+  --badge-new-text: #166534;
+  --badge-redirect-bg: #fef3c7;
+  --badge-redirect-text: #92400e;
+  --badge-removed-bg: #fee2e2;
+  --badge-removed-text: #991b1b;
+  --badge-vdp-bg: #e7e7e7;
+  --badge-vdp-text: #2b2b2b;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-secondary: rgba(255,255,255,0.06);
+    --brand-light: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --bg-page: #0f172a;
+    --line-color: #334155;
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-new-bg: #14532d;
+    --badge-new-text: #86efac;
+    --badge-redirect-bg: #451a03;
+    --badge-redirect-text: #fde68a;
+    --badge-removed-bg: #450a0a;
+    --badge-removed-text: #fca5a5;
+    --badge-vdp-bg: #334155;
+    --badge-vdp-text: #94a3b8;
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-secondary: rgba(255,255,255,0.06);
+  --brand-light: #0f172a;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.4);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-page: #0f172a;
+  --line-color: #334155;
+  --badge-bg: #334155;
+  --badge-text: #cbd5e1;
+  --badge-new-bg: #14532d;
+  --badge-new-text: #86efac;
+  --badge-redirect-bg: #451a03;
+  --badge-redirect-text: #fde68a;
+  --badge-removed-bg: #450a0a;
+  --badge-removed-text: #fca5a5;
+  --badge-vdp-bg: #334155;
+  --badge-vdp-text: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+.sitemap-header {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
+.sitemap-header .site-name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.sitemap-header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 12px 24px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--card-border);
+  flex-wrap: wrap;
+}
+.stat {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.stat strong {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+
+/* ── SITEMAP OUTPUT ── */
+.sitemap-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  overflow-x: auto;
+}
+
+.sitemap-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── TREE ── */
+.tree-level {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 28px;
+}
+
+/* ── NODE CARDS ── */
+.node-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-width: 150px;
+  max-width: 220px;
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+}
+.node-card:hover { box-shadow: var(--card-shadow-hover); }
+
+.node-card.home {
+  background: var(--brand-primary);
+  color: #fff;
+  border-color: var(--brand-primary);
+  text-align: center;
+  min-width: 200px;
+}
+.node-card.home .node-id,
+.node-card.home .node-path { color: rgba(255,255,255,0.6); }
+
+.node-id {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+.node-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.node-path {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+.node-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 5px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.node-badge.new { background: var(--badge-new-bg); color: var(--badge-new-text); }
+.node-badge.redirect { background: var(--badge-redirect-bg); color: var(--badge-redirect-text); }
+.node-badge.removed { background: var(--badge-removed-bg); color: var(--badge-removed-text); }
+.node-badge.vdp { background: var(--badge-vdp-bg); color: var(--badge-vdp-text); }
+
+/* ── MAIN NAV ROW ── */
+.main-nav-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  position: relative;
+  padding-top: 20px;
+}
+.main-nav-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--line-color);
+}
+
+.nav-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 170px;
+  max-width: 220px;
+}
+.nav-column > .node-card {
+  border-top: 3px solid var(--brand-primary);
+  width: 100%;
+}
+
+.child-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-color);
+  width: 100%;
+}
+.child-list .node-card {
+  max-width: none;
+  position: relative;
+}
+.child-list .node-card::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  top: 50%;
+  width: 12px;
+  height: 2px;
+  background: var(--line-color);
+}
+
+/* ── FOOTER / UTILITY ── */
+.footer-section {
+  margin-top: 36px;
+  padding: 18px;
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+}
+.footer-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.footer-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.footer-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-page);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  text-align: center;
+  padding: 4px 12px;
+  background: var(--bg-page);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+
+.section-label-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ── NOTE EDITOR ── */
+.note-editor {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  padding: 16px;
+  width: 280px;
+  z-index: 100;
+  display: none;
+}
+.note-editor.visible { display: block; }
+.note-editor h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.note-editor input {
+  width: 100%;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.note-editor select {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+.note-editor .btn-row { display: flex; gap: 8px; margin-top: 8px; }
+
+button {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--card-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  transition: all 0.15s;
+}
+button:hover { box-shadow: var(--card-shadow-hover); }
+button.primary { background: var(--brand-primary); color: #fff; border-color: var(--brand-primary); }
+button.primary:hover { opacity: 0.9; }
+
+/* ── VDP AGGREGATE CARD ── */
+.vdp-aggregate {
+  background: var(--brand-secondary);
+  border: 1px dashed var(--line-color);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: none;
+}
+.vdp-aggregate strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .main-nav-row { gap: 12px; }
+  .nav-column { min-width: 140px; }
+  .node-card { min-width: 130px; padding: 8px 10px; }
+  .node-name { font-size: 12px; }
+}
+
+/* ── PRINT ── */
+@media print {
+  body { background: #fff; }
+  .sitemap-header { break-after: avoid; }
+  .note-editor { display: none !important; }
+}
+
+/* ── ADDITIONS: full URL inventory (collapsible) ── */
+.url-inventory summary {
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.url-inventory h4 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 16px 0 8px;
+}
+.url-inventory .footer-tag { word-break: break-all; }
+.nap-line { font-size: 12px; color: var(--text-secondary); line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<div class="sitemap-header">
+  <div class="site-name">Nick Mayer Buick GMC of Dickson</div>
+  <p>Visual Sitemap &middot; nickmayerbuickgmcofdickson.com &middot; DealerOn &middot; Generated 2026-10-19</p>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><strong>409</strong> total URLs</div>
+  <div class="stat"><strong>135</strong> structural pages</div>
+  <div class="stat"><strong>126</strong> new VDPs</div>
+  <div class="stat"><strong>129</strong> used VDPs</div>
+  <div class="stat"><strong>19</strong> offer pages</div>
+  <div class="stat"><strong>3</strong> levels deep</div>
+</div>
+
+<div class="sitemap-container">
+
+  <div class="sitemap-title">Site Architecture</div>
+
+  <!-- ── HOME ── -->
+  <div class="tree-level">
+    <div class="node-card home" onclick="openNoteEditor('1.0')" title="Click to annotate">
+      <div class="node-id">1.0</div>
+      <div class="node-name">Home</div>
+      <div class="node-path">/</div>
+    </div>
+  </div>
+
+  <!-- ── MAIN SECTIONS ── -->
+  <div class="main-nav-row">
+
+    <!-- NEW INVENTORY -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.1')" title="Click to annotate">
+        <div class="node-id">1.1</div>
+        <div class="node-name">New Inventory</div>
+        <div class="node-path">/searchnew.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.1.1')">
+          <div class="node-id">1.1.1</div>
+          <div class="node-name">Search All Inventory</div>
+          <div class="node-path">/searchall.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.2')">
+          <div class="node-id">1.1.2</div>
+          <div class="node-name">Find My Car</div>
+          <div class="node-path">/findmycar.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.3')">
+          <div class="node-id">1.1.3</div>
+          <div class="node-name">Order a Vehicle</div>
+          <div class="node-path">/ordervehicle.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.4')">
+          <div class="node-id">1.1.4</div>
+          <div class="node-name">Schedule a Test Drive</div>
+          <div class="node-path">/testdrive.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.1.5')">
+          <div class="node-id">1.1.5</div>
+          <div class="node-name">Get a Quote</div>
+          <div class="node-path">/quote.aspx</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>126</strong> new vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/new-Dickson-{year}-{make}-{model}-{trim}-{VIN}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODEL RESEARCH -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.2')" title="Click to annotate">
+        <div class="node-id">1.2</div>
+        <div class="node-name">Model Research</div>
+        <div class="node-path">/model-research.html</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.2.1')">
+          <div class="node-id">1.2.1</div>
+          <div class="node-name">2026 Buick Encore GX</div>
+          <div class="node-path">/2026-buick-encore-gx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.2')">
+          <div class="node-id">1.2.2</div>
+          <div class="node-name">2027 Buick Enclave</div>
+          <div class="node-path">/2027-buick-enclave.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.3')">
+          <div class="node-id">1.2.3</div>
+          <div class="node-name">2027 Buick Envision</div>
+          <div class="node-path">/2027-buick-envision.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.4')">
+          <div class="node-id">1.2.4</div>
+          <div class="node-name">2026 GMC Terrain</div>
+          <div class="node-path">/2026-gmc-terrain</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.5')">
+          <div class="node-id">1.2.5</div>
+          <div class="node-name">2026 GMC Yukon</div>
+          <div class="node-path">/2026-gmc-yukon</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.6')">
+          <div class="node-id">1.2.6</div>
+          <div class="node-name">2026 GMC Sierra 1500</div>
+          <div class="node-path">/2026-gmc-sierra-1500</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.7')">
+          <div class="node-id">1.2.7</div>
+          <div class="node-name">2027 Next-Gen Sierra 1500</div>
+          <div class="node-path">/2027-next-generation-sierra-1500</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.8')">
+          <div class="node-id">1.2.8</div>
+          <div class="node-name">2027 GMC Savana Cargo Van</div>
+          <div class="node-path">/2027-gmc-savana-cargo-van.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.9')">
+          <div class="node-id">1.2.9</div>
+          <div class="node-name">GMC Sierra EV</div>
+          <div class="node-path">/sierra-ev</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.10')">
+          <div class="node-id">1.2.10</div>
+          <div class="node-name">GMC HUMMER EV</div>
+          <div class="node-path">/hummer-ev</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.2.11')">
+          <div class="node-id">1.2.11</div>
+          <div class="node-name">Trim &amp; Model Landing Pages</div>
+          <div class="node-path">/{year}-{brand}-{model}-{trim}-dickson-tn.html</div>
+          <span class="node-badge">13 pages</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BUICK COMPARE HUB -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.3')" title="Click to annotate">
+        <div class="node-id">1.3</div>
+        <div class="node-name">Buick Compare Hub</div>
+        <div class="node-path">/buick-compare-competitors</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.3.1')">
+          <div class="node-id">1.3.1</div>
+          <div class="node-name">GMC Compare Hub</div>
+          <div class="node-path">/gmc-compare-competitors</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.2')">
+          <div class="node-id">1.3.2</div>
+          <div class="node-name">Buick Comparison Pages</div>
+          <div class="node-path">/{model}-vs-{competitor}</div>
+          <span class="node-badge">4 pages</span>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.3.3')">
+          <div class="node-id">1.3.3</div>
+          <div class="node-name">GMC Comparison Pages</div>
+          <div class="node-path">/{model}-vs-{competitor}</div>
+          <span class="node-badge">11 pages</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRE-OWNED INVENTORY -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.4')" title="Click to annotate">
+        <div class="node-id">1.4</div>
+        <div class="node-name">Pre-Owned Inventory</div>
+        <div class="node-path">/searchused.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.4.1')">
+          <div class="node-id">1.4.1</div>
+          <div class="node-name">CarBravo Search</div>
+          <div class="node-path">/searchused.aspx?carbravo=1</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.2')">
+          <div class="node-id">1.4.2</div>
+          <div class="node-name">About CarBravo</div>
+          <div class="node-path">/about-carbravo</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.3')">
+          <div class="node-id">1.4.3</div>
+          <div class="node-name">Under $20K</div>
+          <div class="node-path">/under-20k.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.4')">
+          <div class="node-id">1.4.4</div>
+          <div class="node-name">Vehicles Under $20K</div>
+          <div class="node-path">/vehicles-under-20k.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.5')">
+          <div class="node-id">1.4.5</div>
+          <div class="node-name">Low Mileage Vehicles</div>
+          <div class="node-path">/low-mileage-vehicles.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.6')">
+          <div class="node-id">1.4.6</div>
+          <div class="node-name">CARFAX 1-Owner</div>
+          <div class="node-path">/carfax-1-owner.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.7')">
+          <div class="node-id">1.4.7</div>
+          <div class="node-name">Used Test Drive</div>
+          <div class="node-path">/testdrive.aspx?type=Used</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.4.8')">
+          <div class="node-id">1.4.8</div>
+          <div class="node-name">Used Vehicle Quote</div>
+          <div class="node-path">/quote.aspx?type=Used</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>129</strong> used vehicle detail pages<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/used-Dickson-{year}-{make}-{model}-{trim}-{VIN}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINANCE & TRADE -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.5')" title="Click to annotate">
+        <div class="node-id">1.5</div>
+        <div class="node-name">Finance &amp; Trade</div>
+        <div class="node-path">/finance.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.5.1')">
+          <div class="node-id">1.5.1</div>
+          <div class="node-name">Payment Calculator</div>
+          <div class="node-path">/paymentcalc.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.2')">
+          <div class="node-id">1.5.2</div>
+          <div class="node-name">Pre-Approved</div>
+          <div class="node-path">/pre-approved.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.3')">
+          <div class="node-id">1.5.3</div>
+          <div class="node-name">Pre-Qualify with Capital One</div>
+          <div class="node-path">/get-pre-qualified-with-capital-one.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.4')">
+          <div class="node-id">1.5.4</div>
+          <div class="node-name">Free Equifax Credit Score</div>
+          <div class="node-path">/free-equifax-credit-score.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.5')">
+          <div class="node-id">1.5.5</div>
+          <div class="node-name">Value Your Trade</div>
+          <div class="node-path">/value-your-trade.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.6')">
+          <div class="node-id">1.5.6</div>
+          <div class="node-name">We'll Buy Your Car</div>
+          <div class="node-path">/well-buy-your-car.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.7')">
+          <div class="node-id">1.5.7</div>
+          <div class="node-name">Buick Protection Plan</div>
+          <div class="node-path">/protection-plan-buick</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.8')">
+          <div class="node-id">1.5.8</div>
+          <div class="node-name">Buick GAP Coverage</div>
+          <div class="node-path">/gap-coverage-buick</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.9')">
+          <div class="node-id">1.5.9</div>
+          <div class="node-name">Buick Pre-Paid Maintenance</div>
+          <div class="node-path">/pre-paid-maintenance-buick</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.5.10')">
+          <div class="node-id">1.5.10</div>
+          <div class="node-name">Buick Tire &amp; Wheel Protection</div>
+          <div class="node-path">/tire-wheel-protection-buick</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPECIALS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.6')" title="Click to annotate">
+        <div class="node-id">1.6</div>
+        <div class="node-name">Specials</div>
+        <div class="node-path">/newspecials.html</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.6.1')">
+          <div class="node-id">1.6.1</div>
+          <div class="node-name">New Inventory Specials</div>
+          <div class="node-path">/new-inventory-specials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.2')">
+          <div class="node-id">1.6.2</div>
+          <div class="node-name">New Car Specials</div>
+          <div class="node-path">/new-car-specials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.3')">
+          <div class="node-id">1.6.3</div>
+          <div class="node-name">Pre-Owned Specials</div>
+          <div class="node-path">/pre-owned-specials.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.6.4')">
+          <div class="node-id">1.6.4</div>
+          <div class="node-name">Service &amp; Parts Specials</div>
+          <div class="node-path">/service-parts-specials.html</div>
+        </div>
+        <div class="vdp-aggregate">
+          <strong>19</strong> offer detail pages (17 service, 2 new vehicle)<br>
+          <span style="font-family:var(--font-mono);font-size:10px;">/offerdetails-{OEM|New}-Dickson-Tennessee-{offer}-{id}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICE & PARTS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.7')" title="Click to annotate">
+        <div class="node-id">1.7</div>
+        <div class="node-name">Service &amp; Parts</div>
+        <div class="node-path">/service</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.7.1')">
+          <div class="node-id">1.7.1</div>
+          <div class="node-name">Schedule Service</div>
+          <div class="node-path">/serviceappmt.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.2')">
+          <div class="node-id">1.7.2</div>
+          <div class="node-name">Order Parts</div>
+          <div class="node-path">/orderparts.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.3')">
+          <div class="node-id">1.7.3</div>
+          <div class="node-name">Parts Warranty</div>
+          <div class="node-path">/parts-warranty.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.4')">
+          <div class="node-id">1.7.4</div>
+          <div class="node-name">Certified Service: Oil Change</div>
+          <div class="node-path">/certified-service-oil-change</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.5')">
+          <div class="node-id">1.7.5</div>
+          <div class="node-name">Certified Service: Brakes</div>
+          <div class="node-path">/certified-service-brake</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.6')">
+          <div class="node-id">1.7.6</div>
+          <div class="node-name">Certified Service: Battery</div>
+          <div class="node-path">/certified-service-battery</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.7')">
+          <div class="node-id">1.7.7</div>
+          <div class="node-name">Tire Match Program</div>
+          <div class="node-path">/tire-match-program.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.8')">
+          <div class="node-id">1.7.8</div>
+          <div class="node-name">New Tires</div>
+          <div class="node-path">/new-tires</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.9')">
+          <div class="node-id">1.7.9</div>
+          <div class="node-name">Tire Store</div>
+          <div class="node-path">/tirestore.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.7.10')">
+          <div class="node-id">1.7.10</div>
+          <div class="node-name">Tire Finder</div>
+          <div class="node-path">/tire-finder.aspx</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TECHNOLOGY & GM PROGRAMS -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.8')" title="Click to annotate">
+        <div class="node-id">1.8</div>
+        <div class="node-name">Technology &amp; GM Programs</div>
+        <div class="node-path">/ev.html</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.8.1')">
+          <div class="node-id">1.8.1</div>
+          <div class="node-name">GM Energy</div>
+          <div class="node-path">/gm-energy</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.2')">
+          <div class="node-id">1.8.2</div>
+          <div class="node-name">Super Cruise</div>
+          <div class="node-path">/super-cruise</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.3')">
+          <div class="node-id">1.8.3</div>
+          <div class="node-name">OnStar Buick</div>
+          <div class="node-path">/onstar-buick</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.4')">
+          <div class="node-id">1.8.4</div>
+          <div class="node-name">OnStar GMC</div>
+          <div class="node-path">/onstar-gmc</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.5')">
+          <div class="node-id">1.8.5</div>
+          <div class="node-name">My Rewards GM</div>
+          <div class="node-path">/my-rewards-gm</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.8.6')">
+          <div class="node-id">1.8.6</div>
+          <div class="node-name">Buick Awards</div>
+          <div class="node-path">/buick-awards</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.9')" title="Click to annotate">
+        <div class="node-id">1.9</div>
+        <div class="node-name">About Us</div>
+        <div class="node-path">/aboutus.aspx</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.9.1')">
+          <div class="node-id">1.9.1</div>
+          <div class="node-name">Why Buy Nick Mayer</div>
+          <div class="node-path">/why-buy-nick-mayer.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.2')">
+          <div class="node-id">1.9.2</div>
+          <div class="node-name">Hours &amp; Directions</div>
+          <div class="node-path">/hours.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.3')">
+          <div class="node-id">1.9.3</div>
+          <div class="node-name">Contact Us</div>
+          <div class="node-path">/contactus.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.4')">
+          <div class="node-id">1.9.4</div>
+          <div class="node-name">Meet the Staff</div>
+          <div class="node-path">/staff.aspx</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.5')">
+          <div class="node-id">1.9.5</div>
+          <div class="node-name">Careers: Technicians</div>
+          <div class="node-path">/careers-technicians-opportunities-1</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.6')">
+          <div class="node-id">1.9.6</div>
+          <div class="node-name">Employment</div>
+          <div class="node-path">/employment</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.7')">
+          <div class="node-id">1.9.7</div>
+          <div class="node-name">Chevrolet &amp; American Cancer Society</div>
+          <div class="node-path">/chevrolet-american-cancer-society</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.9.8')">
+          <div class="node-id">1.9.8</div>
+          <div class="node-name">Donations &amp; Sponsorships</div>
+          <div class="node-path">/donations-and-sponsorships.html</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICE AREA -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.10')" title="Click to annotate">
+        <div class="node-id">1.10</div>
+        <div class="node-name">Service Area</div>
+        <div class="node-path">/your-trusted-buick-gmc-dealership-in-dickson-tn.html</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.10.1')">
+          <div class="node-id">1.10.1</div>
+          <div class="node-name">Serving Charlotte, TN</div>
+          <div class="node-path">/buick-gmc-dealer-serving-charlotte-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.2')">
+          <div class="node-id">1.10.2</div>
+          <div class="node-name">Serving Fairview, TN</div>
+          <div class="node-path">/buick-gmc-dealer-serving-fairview-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.3')">
+          <div class="node-id">1.10.3</div>
+          <div class="node-name">Serving White Bluff, TN</div>
+          <div class="node-path">/buick-gmc-dealership-in-white-bluff-tn.html</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.10.4')">
+          <div class="node-id">1.10.4</div>
+          <div class="node-name">Serving Burns, TN</div>
+          <div class="node-path">/buick-gmc-dealer-serving-burns-tn.html</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG -->
+    <div class="nav-column">
+      <div class="node-card" onclick="openNoteEditor('1.11')" title="Click to annotate">
+        <div class="node-id">1.11</div>
+        <div class="node-name">Blog</div>
+        <div class="node-path">/blog</div>
+      </div>
+      <div class="child-list">
+        <div class="node-card" onclick="openNoteEditor('1.11.1')">
+          <div class="node-id">1.11.1</div>
+          <div class="node-name">Your Local Buick Destination</div>
+          <div class="node-path">/blog/about-nick-mayer-buick-gmc-of-dickson-your-local-buick-destination</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.2')">
+          <div class="node-id">1.11.2</div>
+          <div class="node-name">Buick Service at Every Visit</div>
+          <div class="node-path">/blog/what-to-expect-from-buick-service-at-every-visit</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.3')">
+          <div class="node-id">1.11.3</div>
+          <div class="node-name">Your Local GMC Dealer</div>
+          <div class="node-path">/blog/about-nick-mayer-buick-gmc-of-dickson-your-local-gmc-dealer-in-dickson-tn</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.4')">
+          <div class="node-id">1.11.4</div>
+          <div class="node-name">GMC Service: Why It Matters</div>
+          <div class="node-path">/blog/what-you-need-to-know-about-gmc-service-and-why-it-matters</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.5')">
+          <div class="node-id">1.11.5</div>
+          <div class="node-name">2026 GMC Sierra 3500</div>
+          <div class="node-path">/blog/what-you-need-to-know-about-the-2026-gmc-sierra-3500</div>
+        </div>
+        <div class="node-card" onclick="openNoteEditor('1.11.6')">
+          <div class="node-id">1.11.6</div>
+          <div class="node-name">Is the 2026 GMC Canyon Right for You?</div>
+          <div class="node-path">/blog/is-the-2026-gmc-canyon-the-right-truck-for-you</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /main-nav-row -->
+
+  <!-- ── PRIOR MODEL YEARS ── -->
+  <div class="section-label-wrap">
+    <span class="section-label">Prior Model Year Pages (2023&ndash;2025)</span>
+  </div>
+  <div class="footer-section">
+    <h3>Prior Model Years &mdash; 20 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/2025-gmc-sierra-hd</span>
+      <span class="footer-tag">/2025-buick-enclave</span>
+      <span class="footer-tag">/2025-buick-envision</span>
+      <span class="footer-tag">/2025-gmc-acadia</span>
+      <span class="footer-tag">/2025-gmc-terrain</span>
+      <span class="footer-tag">/2025-gmc-sierra-1500</span>
+      <span class="footer-tag">/2025-gmc-canyon</span>
+      <span class="footer-tag">/2025-gmc-yukon</span>
+      <span class="footer-tag">/2024-buick-envista</span>
+      <span class="footer-tag">/2024-gmc-terrain</span>
+      <span class="footer-tag">/2024-gmc-sierra-hd</span>
+      <span class="footer-tag">/2024-buick-enclave</span>
+      <span class="footer-tag">/2024-buick-encore-gx</span>
+      <span class="footer-tag">/2024-gmc-sierra-1500</span>
+      <span class="footer-tag">/2025-buick-envista</span>
+      <span class="footer-tag">/2024-gmc-canyon</span>
+      <span class="footer-tag">/2025-buick-encore-gx</span>
+      <span class="footer-tag">/2024-gmc-acadia</span>
+      <span class="footer-tag">/2024-gmc-yukon</span>
+      <span class="footer-tag">/2023-gmc-sierra-1500</span>
+    </div>
+  </div>
+
+  <!-- ── UTILITY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Utility &amp; Conversion Pages</span>
+  </div>
+  <div class="footer-section">
+    <h3>Utility &mdash; 3 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">/privacy.aspx</span>
+      <span class="footer-tag">/amp-contact-request-confirmation.html</span>
+      <span class="footer-tag">/ai-discovery-page.html</span>
+    </div>
+  </div>
+
+  <!-- ── VDP SUMMARY ── -->
+  <div class="section-label-wrap" style="margin-top:28px;">
+    <span class="section-label">Vehicle Detail Pages (VDPs) &mdash; 255 Individual Listings</span>
+  </div>
+  <div class="footer-section">
+    <h3>New Vehicle VDPs &mdash; 126 pages</h3>
+    <div class="footer-tags" style="margin-bottom:14px;">
+      <span class="footer-tag">GMC Sierra (34)</span>
+      <span class="footer-tag">Buick Envision (18)</span>
+      <span class="footer-tag">Buick Envista (14)</span>
+      <span class="footer-tag">GMC Acadia (12)</span>
+      <span class="footer-tag">GMC Terrain (12)</span>
+      <span class="footer-tag">Buick Enclave (9)</span>
+      <span class="footer-tag">Buick Encore (9)</span>
+      <span class="footer-tag">GMC Yukon (9)</span>
+      <span class="footer-tag">GMC Canyon (7)</span>
+      <span class="footer-tag">GMC Savana (2)</span>
+    </div>
+    <h3>Used Vehicle VDPs &mdash; 129 pages</h3>
+    <div class="footer-tags">
+      <span class="footer-tag">Chevrolet (37)</span>
+      <span class="footer-tag">Ford (17)</span>
+      <span class="footer-tag">GMC (16)</span>
+      <span class="footer-tag">Jeep (8)</span>
+      <span class="footer-tag">Hyundai (7)</span>
+      <span class="footer-tag">Buick (6)</span>
+      <span class="footer-tag">Nissan (6)</span>
+      <span class="footer-tag">Cadillac (4)</span>
+      <span class="footer-tag">Chrysler (4)</span>
+      <span class="footer-tag">RAM (4)</span>
+      <span class="footer-tag">Toyota (4)</span>
+      <span class="footer-tag">Volkswagen (3)</span>
+      <span class="footer-tag">BMW (2)</span>
+      <span class="footer-tag">Dodge (2)</span>
+      <span class="footer-tag">Kia (2)</span>
+      <span class="footer-tag">Mitsubishi (2)</span>
+      <span class="footer-tag">Acura (1)</span>
+      <span class="footer-tag">Audi (1)</span>
+      <span class="footer-tag">Honda (1)</span>
+      <span class="footer-tag">Other (1)</span>
+      <span class="footer-tag">Volvo (1)</span>
+    </div>
+  </div>
+
+  <!-- ── FULL URL INVENTORY ── -->
+  <div class="footer-section url-inventory">
+    <details>
+      <summary>Full URL inventory &mdash; all 409 sitemap paths</summary>
+    <h4>Structural pages shown as nodes — 87</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/</span>
+      <span class="footer-tag">/searchnew.aspx</span>
+      <span class="footer-tag">/value-your-trade.html</span>
+      <span class="footer-tag">/testdrive.aspx</span>
+      <span class="footer-tag">/2026-buick-encore-gx</span>
+      <span class="footer-tag">/onstar-buick</span>
+      <span class="footer-tag">/super-cruise</span>
+      <span class="footer-tag">/2026-gmc-yukon</span>
+      <span class="footer-tag">/buick-awards</span>
+      <span class="footer-tag">/onstar-gmc</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500</span>
+      <span class="footer-tag">/hummer-ev</span>
+      <span class="footer-tag">/sierra-ev</span>
+      <span class="footer-tag">/buick-compare-competitors</span>
+      <span class="footer-tag">/gmc-compare-competitors</span>
+      <span class="footer-tag">/2027-next-generation-sierra-1500</span>
+      <span class="footer-tag">/your-trusted-buick-gmc-dealership-in-dickson-tn.html</span>
+      <span class="footer-tag">/buick-gmc-dealer-serving-charlotte-tn.html</span>
+      <span class="footer-tag">/buick-gmc-dealer-serving-fairview-tn.html</span>
+      <span class="footer-tag">/buick-gmc-dealership-in-white-bluff-tn.html</span>
+      <span class="footer-tag">/buick-gmc-dealer-serving-burns-tn.html</span>
+      <span class="footer-tag">/2027-buick-enclave.html</span>
+      <span class="footer-tag">/2027-buick-envision.html</span>
+      <span class="footer-tag">/2027-gmc-savana-cargo-van.html</span>
+      <span class="footer-tag">/searchused.aspx</span>
+      <span class="footer-tag">/searchused.aspx?carbravo=1</span>
+      <span class="footer-tag">/about-carbravo</span>
+      <span class="footer-tag">/under-20k.html</span>
+      <span class="footer-tag">/low-mileage-vehicles.html</span>
+      <span class="footer-tag">/testdrive.aspx?type=Used</span>
+      <span class="footer-tag">/carfax-1-owner.html</span>
+      <span class="footer-tag">/quote.aspx?type=Used</span>
+      <span class="footer-tag">/searchall.aspx</span>
+      <span class="footer-tag">/vehicles-under-20k.html</span>
+      <span class="footer-tag">/my-rewards-gm</span>
+      <span class="footer-tag">/2026-gmc-terrain</span>
+      <span class="footer-tag">/free-equifax-credit-score.html</span>
+      <span class="footer-tag">/well-buy-your-car.html</span>
+      <span class="footer-tag">/new-inventory-specials.html</span>
+      <span class="footer-tag">/quote.aspx</span>
+      <span class="footer-tag">/findmycar.aspx</span>
+      <span class="footer-tag">/paymentcalc.aspx</span>
+      <span class="footer-tag">/finance.aspx</span>
+      <span class="footer-tag">/pre-approved.html</span>
+      <span class="footer-tag">/get-pre-qualified-with-capital-one.html</span>
+      <span class="footer-tag">/protection-plan-buick</span>
+      <span class="footer-tag">/gap-coverage-buick</span>
+      <span class="footer-tag">/pre-paid-maintenance-buick</span>
+      <span class="footer-tag">/tire-wheel-protection-buick</span>
+      <span class="footer-tag">/ordervehicle.aspx</span>
+      <span class="footer-tag">/ev.html</span>
+      <span class="footer-tag">/newspecials.html</span>
+      <span class="footer-tag">/pre-owned-specials.html</span>
+      <span class="footer-tag">/service-parts-specials.html</span>
+      <span class="footer-tag">/new-car-specials.html</span>
+      <span class="footer-tag">/service</span>
+      <span class="footer-tag">/serviceappmt.aspx</span>
+      <span class="footer-tag">/orderparts.aspx</span>
+      <span class="footer-tag">/tire-match-program.html</span>
+      <span class="footer-tag">/certified-service-oil-change</span>
+      <span class="footer-tag">/certified-service-brake</span>
+      <span class="footer-tag">/certified-service-battery</span>
+      <span class="footer-tag">/new-tires</span>
+      <span class="footer-tag">/tirestore.aspx</span>
+      <span class="footer-tag">/parts-warranty.html</span>
+      <span class="footer-tag">/tire-finder.aspx</span>
+      <span class="footer-tag">/gm-energy</span>
+      <span class="footer-tag">/why-buy-nick-mayer.html</span>
+      <span class="footer-tag">/aboutus.aspx</span>
+      <span class="footer-tag">/hours.aspx</span>
+      <span class="footer-tag">/contactus.aspx</span>
+      <span class="footer-tag">/staff.aspx</span>
+      <span class="footer-tag">/careers-technicians-opportunities-1</span>
+      <span class="footer-tag">/chevrolet-american-cancer-society</span>
+      <span class="footer-tag">/donations-and-sponsorships.html</span>
+      <span class="footer-tag">/employment</span>
+      <span class="footer-tag">/blog</span>
+      <span class="footer-tag">/model-research.html</span>
+      <span class="footer-tag">/blog/about-nick-mayer-buick-gmc-of-dickson-your-local-buick-destination</span>
+      <span class="footer-tag">/blog/what-to-expect-from-buick-service-at-every-visit</span>
+      <span class="footer-tag">/blog/about-nick-mayer-buick-gmc-of-dickson-your-local-gmc-dealer-in-dickson-tn</span>
+      <span class="footer-tag">/blog/what-you-need-to-know-about-gmc-service-and-why-it-matters</span>
+      <span class="footer-tag">/blog/what-you-need-to-know-about-the-2026-gmc-sierra-3500</span>
+      <span class="footer-tag">/blog/is-the-2026-gmc-canyon-the-right-truck-for-you</span>
+      <span class="footer-tag">/privacy.aspx</span>
+      <span class="footer-tag">/amp-contact-request-confirmation.html</span>
+      <span class="footer-tag">/ai-discovery-page.html</span>
+    </div>
+    <h4>Prior model year pages (2023–2025) — 20</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/2025-gmc-sierra-hd</span>
+      <span class="footer-tag">/2025-buick-enclave</span>
+      <span class="footer-tag">/2025-buick-envision</span>
+      <span class="footer-tag">/2025-gmc-acadia</span>
+      <span class="footer-tag">/2025-gmc-terrain</span>
+      <span class="footer-tag">/2025-gmc-sierra-1500</span>
+      <span class="footer-tag">/2025-gmc-canyon</span>
+      <span class="footer-tag">/2025-gmc-yukon</span>
+      <span class="footer-tag">/2024-buick-envista</span>
+      <span class="footer-tag">/2024-gmc-terrain</span>
+      <span class="footer-tag">/2024-gmc-sierra-hd</span>
+      <span class="footer-tag">/2024-buick-enclave</span>
+      <span class="footer-tag">/2024-buick-encore-gx</span>
+      <span class="footer-tag">/2024-gmc-sierra-1500</span>
+      <span class="footer-tag">/2025-buick-envista</span>
+      <span class="footer-tag">/2024-gmc-canyon</span>
+      <span class="footer-tag">/2025-buick-encore-gx</span>
+      <span class="footer-tag">/2024-gmc-acadia</span>
+      <span class="footer-tag">/2024-gmc-yukon</span>
+      <span class="footer-tag">/2023-gmc-sierra-1500</span>
+    </div>
+    <h4>Trim &amp; model landing pages — 13</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/2026-buick-enclave-for-sale-in-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500-for-sale-in-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500-denali-in-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500-elevation-in-dickson-tn.html</span>
+      <span class="footer-tag">/2027-buick-enclave-avenir-in-dickson-tn.html</span>
+      <span class="footer-tag">/2026-buick-enclave-avenir-in-dickson-tn.html</span>
+      <span class="footer-tag">/2027-gmc-savana-cargo-van-in-dickson-tn.html</span>
+      <span class="footer-tag">/2026-buick-encore-gx-sport-touring-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-terrain-elevation-dickson-tn.html</span>
+      <span class="footer-tag">/2026-buick-encore-gx-preferred-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500-elevation-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-sierra-3500-hd-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-sierra-ev-elevation-dickson-tn.html</span>
+    </div>
+    <h4>Buick comparison pages — 4</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/enclave-vs-acura-mdx-vs-infiniti-qx60</span>
+      <span class="footer-tag">/envision-vs-acura-rdx-vs-lexus-nx</span>
+      <span class="footer-tag">/2026-buick-enclave-vs-2026-acura-mdx.html</span>
+      <span class="footer-tag">/2027-buick-enclave-vs.-2027-kia-telluride.html</span>
+    </div>
+    <h4>GMC comparison pages — 11</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/sierra-1500-vs-ford-f150</span>
+      <span class="footer-tag">/sierra-1500-vs-ram-1500</span>
+      <span class="footer-tag">/sierra-1500-vs-toyota-tundra</span>
+      <span class="footer-tag">/sierra-ev-vs-rivian-r1t</span>
+      <span class="footer-tag">/sierra-ev-vs-ford-lightning</span>
+      <span class="footer-tag">/sierra-ev-vs-cybertruck</span>
+      <span class="footer-tag">/hummer-ev-vs-cybertruck</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500-vs.-2026-toyota-tundra-dickson-tn.html</span>
+      <span class="footer-tag">/2026-gmc-terrain-vs-2026-chevrolet-equinox-dickson-dickson-tn.html</span>
+      <span class="footer-tag">/canyon-vs-nissan-frontier</span>
+      <span class="footer-tag">/2026-gmc-sierra-1500-vs.-2026-ford-f-150.html</span>
+    </div>
+    <h4>Offer detail pages — 19</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Brake-Pad-Rebate-1746101</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Brake-Rotor-Rebate-1746103</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-6-Quart-ACDelco-GM-OE-dexos1-Full-Synthetic-Oil-Change-on-most-vehicles-1746105</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-8-Quart-ACDelco-GM-OE-dexos1-Full-Synthetic-Oil-Change-on-most-vehicles-1746107</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Most-ACDelco-Silver-Front-Brake-Pads-Installed-1746109</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Most-ACDelco-Gold-Front-Brake-Pads-Installed-1746111</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-ACDelco-Silver-Front-Brake-Rotors-installed-on-most-cars--small-SUVs-1746113</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-ACDelco-Silver-Front-Brake-Rotors-installed-on-most-trucks-and-full-size-SUVs-1746115</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Most-ACDelco-Gold-42-Mo-Batteries-Installed-1746117</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Most-ACDelco-GM-Original-Equipment-Wiper-Blades-per-pair-Installed-1746119</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Most-ACDelco-Gold-36-Mo-AGM-Batteries-Installed-1746121</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Most-ACDelco-GM-Original-Equipment-Engine-Air-Filters-Installed-1746123</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Multi-Point-Inspection-1746125</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Tire-Offer-1808498</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Tire-Pressure-Monitor-Sensor-Rebate-1808500</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Shock-Rebate-1808502</span>
+      <span class="footer-tag">/offerdetails-OEM-Dickson-Tennessee-Strut-Rebate-1808504</span>
+      <span class="footer-tag">/offerdetails-New-Dickson-Tennessee-2026-GMC-Sierra-1500-Elevation-1945460</span>
+      <span class="footer-tag">/offerdetails-New-Dickson-Tennessee-2026-GMC-Terrain-AT4-1945462</span>
+    </div>
+    <h4>New vehicle detail pages — 126</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-AT4-3GKALYEGXVL174785</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Acadia-Denali-1GKEMRKS1VJ157216</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-Denali-3GKALZEG0VL238175</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Acadia-AT4-1GKEMPKSXVJ173726</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Yukon+XL-AT4+Ultimate-1GKS2WKL4VR102664</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Acadia-Elevation-1GKENKKS1VJ180385</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Acadia-Elevation-1GKENKKS2VJ180766</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-AT4-3GKALYEG5VL200483</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Acadia-Elevation-1GKENKKS4VJ169543</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-AT4-3GKALYEG8VL228360</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Yukon-Denali-1GKS2DKL5VR101804</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-Denali-3GKALZEG0VL237852</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-Elevation-3GKALUEG3VL233359</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Sport+Touring-5GAEVBKS6VJ133897</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Preferred-5GAERAKS2VJ162490</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-Denali-3GKALZEGXVL242072</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Avenir-5GAEVCKS5VJ169537</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Yukon-Denali-1GKS2DKLXVR145068</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Acadia-Elevation-1GKENKKS9VJ147098</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Avenir-5GAERCKS1VJ131856</span>
+      <span class="footer-tag">/new-Dickson-2027-GMC-Terrain-Denali-3GKALZEG9VL240488</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Avenir-5GAERCKS7VJ150766</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Sport+Touring-5GAERBKS9VJ176537</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Avenir-5GAERCKS3VJ170920</span>
+      <span class="footer-tag">/new-Dickson-2027-Buick-Enclave-Avenir-5GAERCKS2VJ135687</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Canyon-Elevation-1GTP1BEK1T1332142</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+EV-Elevation+Extended+Range-1GT1ETED9TU414216</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-SLT-3GTUUDELXTG391917</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-SLT-1GTUUDEDXTZ536804</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Canyon-AT4-1GTP2DEK9T1316618</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Canyon-Elevation-1GTP1BEK6T1317801</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Canyon-Elevation-1GTP1BEK8T1282260</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+2500+HD-Denali-1GT4UREYXTF316807</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Acadia-Elevation-1GKENKKS1TJ220073</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-Pro-1GTUUAED8TZ539912</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Acadia-Elevation-1GKENKKS5TJ318183</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Acadia-AT4-1GKENPKS0TJ142611</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Canyon-Elevation-1GTP2BEK5T1326549</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-AT4-1GTUUEE85TZ260721</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Savana+Cargo-Work+Van-1GTW7AF77T1239804</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-AT4-1GTUUEEL0TZ350282</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-Denali-1GTUUGED9TZ540716</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Canyon-Elevation-1GTP2BEK1T1209695</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Savana+Cargo-Work+Van-1GTW7AF74T1217470</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Yukon-AT4-1GKS2CKLXTR423216</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Sport+Touring-KL4AMDSL5TB202777</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+2500+HD-Denali-1GT4UREY3TF254327</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-SLT-3GTUUDEL3TG363960</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR4XTD093636</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR40TD109295</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+2500+HD-Denali+Ultimate-1GT4UXEY4TF353047</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Avenir-KL4AMFSL8TB308149</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-AT4X-3GTUUFEL1TG409815</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+3500+HD-AT4-1GT4UVE70TF323880</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+2500+HD-SLT-1GT4UNE78TF352978</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Preferred-KL4AMCSL2TB310297</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR4XTD069689</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-SLT-3GTUUDEL1TG363956</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-Denali-3GTUUGE87TG360735</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+3500+HD-SLT+DRW-1GT4UUEY5TF346915</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-Denali-1GTUUGEL6TZ430116</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-Denali-1GTUUGEL3TZ431482</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP6TB223928</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR46TD047429</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Preferred-LRBFZMR40TD022265</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP6TB219507</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR43TD108767</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR46TD109170</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP7TB223212</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Yukon-Denali-1GKS2DK80TR446456</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-SLT-3GTUUDEL5TG296343</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP4TB235771</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Yukon-AT4+Ultimate-1GKS2VKL9TR478395</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-AT4-3GTUUEEL0TG359886</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP1TB272972</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-SLT-3GTUUDEL2TG296672</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR42TD099138</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR48TD028951</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+2500+HD-Denali+Ultimate-1GT4UXEY9TF259813</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP7TB271180</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR44TD109459</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Acadia-Elevation-1GKENKKS7TJ330481</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Terrain-Elevation-3GKALUEG9TL504681</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Terrain-Denali-3GKALZEG8TL524336</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Canyon-Elevation-1GTP1BEK6T1180987</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Acadia-Elevation-1GKENKKS5TJ278445</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Acadia-Elevation-1GKENKKS0TJ207847</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Preferred-LRBFZMR46TD022870</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Terrain-AT4-3GKALYEG0TL497823</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Sport+Touring-KL4AMESLXTB298248</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Preferred-KL47LAEP2TB194969</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Sport+Touring-KL4AMDSL2TB281731</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Preferred-KL47LAEP4TB193094</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Preferred-KL47LAEP4TB110019</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-SLT-3GTUUDED8TG363171</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-Denali-1GTUUGEL7TZ476697</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Sport+Touring-KL4AMESL3TB310059</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP3TB223921</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP0TB279072</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP5TB263126</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR41TD093038</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-AT4X-3GTUUFEL1TG355903</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR49TD028764</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Sport+Touring-KL4AMDSL5TB307139</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR42TD022143</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Avenir-KL47LCEP0TB282091</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Enclave-Preferred-5GAERAKS5TJ259969</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Yukon-Denali-1GKS2DK83TR455457</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+1500-Denali-3GTUUGED4TG359765</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Preferred-KL4AMCSL6TB201888</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR41TD094757</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+3500+HD-Denali+Ultimate-1GT4UYEY6TF316667</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+3500+HD-Denali+DRW-1GT4UWEY5TF324165</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+2500+HD-AT4-1GT4UPE73TF408661</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envista-Sport+Touring-KL47LBEP2TB287271</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Yukon-AT4-1GKS2CKL0TR476782</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR46TD095127</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Sport+Touring-LRBFZPR49TD093577</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Yukon-Denali-1GKS2DKL6TR456445</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Terrain-AT4-3GKALYEG5TL494979</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+3500+HD-Denali-1GT4UWEY5TF346747</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Envision-Avenir-LRBFZSR49TD109084</span>
+      <span class="footer-tag">/new-Dickson-2026-Buick-Encore+GX-Preferred-KL4AMCSL0TB202261</span>
+      <span class="footer-tag">/new-Dickson-2026-GMC-Sierra+2500+HD-SLT-1GT4UNEY9TF346521</span>
+      <span class="footer-tag">/new-Dickson-2025-GMC-Sierra+1500-Pro-3GTNUAED7SG237269</span>
+      <span class="footer-tag">/new-Dickson-2025-GMC-Sierra+2500+HD-SLT-1GT4UNEYXSF370339</span>
+    </div>
+    <h4>Used vehicle detail pages — 129</h4>
+    <div class="footer-tags">
+      <span class="footer-tag">/used-Dickson-2026-Buick-Enclave-Preferred-5GAERAKS7TJ314258</span>
+      <span class="footer-tag">/used-Dickson-2026-Chevrolet-Silverado+1500-WT-3GCPKAEK3TG158311</span>
+      <span class="footer-tag">/used-Dickson-2026-Buick-Encore+GX-Sport+Touring-KL4AMDSL6TB143108</span>
+      <span class="footer-tag">/used-Dickson-2026-Ford-F+150-STX-1FTEW2L59TFA47889</span>
+      <span class="footer-tag">/used-Dickson-2026-Buick-Envision-Avenir-LRBFZSR4XTD022648</span>
+      <span class="footer-tag">/used-Dickson-2026-Nissan-Pathfinder-SV-5N1DR3BE1TC219257</span>
+      <span class="footer-tag">/used-Dickson-2026-GMC-Terrain-Elevation-3GKALMEG2TL246262</span>
+      <span class="footer-tag">/used-Dickson-2026-Ford-F+150-STX-1FTEW2L55TFA48554</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Silverado+1500-Custom+Trail+Boss-3GCUKCE84SG131958</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Suburban-LT-1GNS6CRDXSR352801</span>
+      <span class="footer-tag">/used-Dickson-2025-GMC-Sierra+1500-Denali+Ultimate-1GTUUHEL8SZ191947</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Traverse-High+Country-1GNERKRS3SJ289021</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Equinox-ACTIV-3GNAXSEG0SL176108</span>
+      <span class="footer-tag">/used-Dickson-2025-Nissan-Altima-SV+FWD-1N4BL4DV3SN360534</span>
+      <span class="footer-tag">/used-Dickson-2025-Ford-Escape-ST+Line-1FMCU0MN4SUA09959</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Equinox-RS-3GNAXTEG4SL157857</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Trax-ACTIV-KL77LKEP8SC213316</span>
+      <span class="footer-tag">/used-Dickson-2025-Ford-F+150-XLT-1FTFW3L57SKD68829</span>
+      <span class="footer-tag">/used-Dickson-2025-Ford-F+150-XLT-1FTEW3LP3SKE06232</span>
+      <span class="footer-tag">/used-Dickson-2025-Ford-Escape-ST+Line-1FMCU0MN2SUB44681</span>
+      <span class="footer-tag">/used-Dickson-2025-Cadillac-XT4-Premium+Luxury-1GYFZCR4XSF123483</span>
+      <span class="footer-tag">/used-Dickson-2025-GMC-Yukon-AT4+Ultimate-1GKS2VRL4SR239079</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Trax-2RS-KL77LJEPXSC241094</span>
+      <span class="footer-tag">/used-Dickson-2025-Jeep-Compass-Limited+4x4-3C4NJDCN9ST511374</span>
+      <span class="footer-tag">/used-Dickson-2025-BMW-2+Series-228+xDrive-WBA23GG02S7S55271</span>
+      <span class="footer-tag">/used-Dickson-2025-Hyundai-Palisade-SEL-KM8R2DGE1SU842315</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Trailblazer-LT-KL79MPSP9SB171459</span>
+      <span class="footer-tag">/used-Dickson-2025-Hyundai-Tucson-SEL-5NMJB3DE5SH478777</span>
+      <span class="footer-tag">/used-Dickson-2025-Audi-Q3-S+line+Premium-WA1DECF38S1020137</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Trax-LT-KL77LHEP6SC289975</span>
+      <span class="footer-tag">/used-Dickson-2025-+-Mazda+CX+5-25+S+Select+Package-JM3KFBBL3S0672994</span>
+      <span class="footer-tag">/used-Dickson-2025-GMC-Acadia-Denali-1GKENLRS3SJ230470</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Equinox-LT-3GNAXHEG5SL167228</span>
+      <span class="footer-tag">/used-Dickson-2025-Ford-Mustang-GT+Premium+Fastback-1FA6P8CFXS5411986</span>
+      <span class="footer-tag">/used-Dickson-2025-Hyundai-Sonata-SEL-KMHL64JA2SA467181</span>
+      <span class="footer-tag">/used-Dickson-2025-Ford-Bronco-Badlands-1FMDE9AH9SLB27273</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Silverado+1500-Custom-1GCPKBEK3SZ182175</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Silverado+2500+HD-LT-2GC1KNEY5S1228576</span>
+      <span class="footer-tag">/used-Dickson-2025-Mitsubishi-Outlander+Sport-S-JA4ARUAU5SU001623</span>
+      <span class="footer-tag">/used-Dickson-2025-Volkswagen-Jetta-Sport-3VWBX7BU9SM011928</span>
+      <span class="footer-tag">/used-Dickson-2025-Chevrolet-Malibu-1LT-1G1ZD5STXSF136158</span>
+      <span class="footer-tag">/used-Dickson-2025-Nissan-Kicks-SR+FWD-3N8AP6DC2SL389760</span>
+      <span class="footer-tag">/used-Dickson-2024-Dodge-Durango-GT+Plus-1C4RDJDG9RC197884</span>
+      <span class="footer-tag">/used-Dickson-2024-Hyundai-Tucson-SEL-5NMJBCDE8RH343724</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Sierra+2500+HD-Pro-1GT59LEY1RF218115</span>
+      <span class="footer-tag">/used-Dickson-2024-Honda-Accord+Hybrid-Sport-1HGCY2F53RA069164</span>
+      <span class="footer-tag">/used-Dickson-2024-Jeep-Compass-Trailhawk+4x4-3C4NJDDN1RT609355</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Canyon-AT4X-1GTP6EEK3R1134139</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Sierra+1500-Denali-1GTUUGE81RZ322202</span>
+      <span class="footer-tag">/used-Dickson-2024-Dodge-Durango-GT+Plus-1C4RDJDG9RC237932</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Acadia-Elevation-1GKENKKS8RJ220032</span>
+      <span class="footer-tag">/used-Dickson-2024-Volkswagen-Jetta-SE-3VW7M7BU3RM016812</span>
+      <span class="footer-tag">/used-Dickson-2024-RAM-ProMaster+Cargo+Van-Tradesman-3C6LRVCG9RE153173</span>
+      <span class="footer-tag">/used-Dickson-2024-Volkswagen-Jetta-SE-3VW7M7BU6RM003486</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Tahoe-LT-1GNSKNKT0RR106133</span>
+      <span class="footer-tag">/used-Dickson-2024-Mitsubishi-Outlander+Sport-S-JA4ARUAU4RU007780</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Trax-ACTIV-KL77LKE25RC150657</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Silverado+1500-LT-1GCUDDED8RZ204790</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Sierra+2500+HD-AT4-1GT49PE7XRF220441</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Silverado+1500-RST-1GCUDEED4RZ304388</span>
+      <span class="footer-tag">/used-Dickson-2024-RAM-2500-Tradesman+Crew+Cab+4x4+8+Box-3C6UR5HL0RG176274</span>
+      <span class="footer-tag">/used-Dickson-2024-Jeep-Grand+Cherokee+4xe-Overland-1C4RJYD69RC100157</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Canyon-Elevation-1GTP5BEK0R1127473</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Silverado+3500+HD-High+Country-2GC4YVEYXR1150365</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Sierra+1500-Elevation-3GTPUJEK4RG358746</span>
+      <span class="footer-tag">/used-Dickson-2024-Acura-RDX-A+SPEC+Advance+Package-5J8TC2H80RL803009</span>
+      <span class="footer-tag">/used-Dickson-2024-GMC-Terrain-SLE-3GKALMEG7RL298477</span>
+      <span class="footer-tag">/used-Dickson-2024-RAM-1500-Rebel+Crew+Cab+4x4+57+Box-1C6SRFLT2RN150626</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Blazer-3LT-3GNKBDRS1RS194257</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Silverado+1500-RST-1GCUDEE88RZ244375</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Silverado+1500-LT-2GCUDDED2R1229516</span>
+      <span class="footer-tag">/used-Dickson-2024-Ford-Edge-SEL-2FMPK4J99RBA81889</span>
+      <span class="footer-tag">/used-Dickson-2024-Buick-Envision-Preferred-LRBFZME49RD064416</span>
+      <span class="footer-tag">/used-Dickson-2024-Chevrolet-Equinox-RS-3GNAXMEG2RS105827</span>
+      <span class="footer-tag">/used-Dickson-2023-Buick-Enclave-Avenir-5GAEVCKW8PJ269685</span>
+      <span class="footer-tag">/used-Dickson-2023-Toyota-Camry-SE-4T1G11AK8PU089008</span>
+      <span class="footer-tag">/used-Dickson-2023-Chevrolet-Trailblazer-LT-KL79MPS21PB034995</span>
+      <span class="footer-tag">/used-Dickson-2023-Chevrolet-Traverse-LT+Leather-1GNERHKW2PJ137450</span>
+      <span class="footer-tag">/used-Dickson-2023-Hyundai-Santa+Fe-SEL-5NMS24AJ8PH578892</span>
+      <span class="footer-tag">/used-Dickson-2023-Chevrolet-Traverse-RS-1GNERJKW3PJ271519</span>
+      <span class="footer-tag">/used-Dickson-2023-Chrysler-Voyager-LX-2C4RC1CG2PR596550</span>
+      <span class="footer-tag">/used-Dickson-2023-Jeep-Wagoneer-4x4-1C4SJVAT4PS526058</span>
+      <span class="footer-tag">/used-Dickson-2023-GMC-Acadia-AT4-1GKKNLLSXPZ134890</span>
+      <span class="footer-tag">/used-Dickson-2023-BMW-3+Series-330e+xDrive+Sedan-3MW39FS00P8C90904</span>
+      <span class="footer-tag">/used-Dickson-2023-GMC-Sierra+1500-AT4X-3GTUUFEL5PG102461</span>
+      <span class="footer-tag">/used-Dickson-2023-Kia-Telluride-EX+X+Line-5XYP3DGC8PG402799</span>
+      <span class="footer-tag">/used-Dickson-2023-Jeep-Renegade-Trailhawk-ZACNJDC12PPP70264</span>
+      <span class="footer-tag">/used-Dickson-2023-Chrysler-Voyager-LX-2C4RC1CG4PR606379</span>
+      <span class="footer-tag">/used-Dickson-2023-Nissan-Sentra-SR+Xtronic+CVT-3N1AB8DV6PY302835</span>
+      <span class="footer-tag">/used-Dickson-2023-Buick-Envision-Avenir-LRBFZSR43PD185048</span>
+      <span class="footer-tag">/used-Dickson-2023-Nissan-Altima-25+SV-1N4BL4DVXPN349067</span>
+      <span class="footer-tag">/used-Dickson-2023-Chevrolet-Silverado+1500-ZR2-3GCUDHEL3PG137530</span>
+      <span class="footer-tag">/used-Dickson-2023-Kia-K5-LXS-5XXG14J28PG175429</span>
+      <span class="footer-tag">/used-Dickson-2023-Ford-Explorer-Limited-1FMSK8FH7PGB69198</span>
+      <span class="footer-tag">/used-Dickson-2023-Hyundai-Kona-SEL-KM8K6CABXPU046278</span>
+      <span class="footer-tag">/used-Dickson-2022-Ford-Bronco-Outer+Banks-1FMDE5DH1NLB17314</span>
+      <span class="footer-tag">/used-Dickson-2022-Hyundai-Tucson+Hybrid-SEL+Convenience-KM8JFCA10NU053563</span>
+      <span class="footer-tag">/used-Dickson-2022-Chevrolet-Silverado+1500+LTD-LT-3GCPWCED2NG107435</span>
+      <span class="footer-tag">/used-Dickson-2022-Chrysler-Pacifica-Hybrid+Limited-2C4RC1S74NR148101</span>
+      <span class="footer-tag">/used-Dickson-2022-Chevrolet-Silverado+1500+LTD-Custom-1GCRYBEK2NZ173916</span>
+      <span class="footer-tag">/used-Dickson-2022-Chevrolet-Silverado+1500-LTZ-1GCUDGED1NZ561613</span>
+      <span class="footer-tag">/used-Dickson-2022-Chevrolet-Traverse-LT+Leather-1GNEVHKW6NJ149447</span>
+      <span class="footer-tag">/used-Dickson-2022-GMC-Sierra+2500+HD-Denali-1GT49REY6NF109884</span>
+      <span class="footer-tag">/used-Dickson-2022-Ford-Explorer-Limited-1FMSK8FH1NGB93803</span>
+      <span class="footer-tag">/used-Dickson-2022-Jeep-Wrangler+Unlimited-Sport+S+4x4-1C4HJXDG5NW161741</span>
+      <span class="footer-tag">/used-Dickson-2022-Chrysler-Pacifica-Touring+L-2C4RC1BG4NR144582</span>
+      <span class="footer-tag">/used-Dickson-2021-Chevrolet-Silverado+2500+HD-LTZ-1GC4YPE72MF100595</span>
+      <span class="footer-tag">/used-Dickson-2021-Cadillac-XT5-FWD+Premium+Luxury-1GYKNCRS7MZ197096</span>
+      <span class="footer-tag">/used-Dickson-2021-Nissan-TITAN-Crew+Cab+PRO+4X+4x4-1N6AA1ED3MN526891</span>
+      <span class="footer-tag">/used-Dickson-2021-Jeep-Wrangler+Unlimited-Sahara+4x4-1C4HJXEG0MW622938</span>
+      <span class="footer-tag">/used-Dickson-2021-Chevrolet-Blazer-LT-3GNKBCRS9MS566091</span>
+      <span class="footer-tag">/used-Dickson-2021-Cadillac-XT5-AWD+Premium+Luxury-1GYKNDR48MZ131891</span>
+      <span class="footer-tag">/used-Dickson-2021-Toyota-Highlander-XLE-5TDHZRAH5MS063681</span>
+      <span class="footer-tag">/used-Dickson-2021-Chevrolet-Silverado+2500+HD-LTZ-1GC1YPEY7MF128307</span>
+      <span class="footer-tag">/used-Dickson-2021-Chevrolet-Blazer-RS-3GNKBERS5MS576404</span>
+      <span class="footer-tag">/used-Dickson-2021-Ford-Mustang+Mach+E-Premium-3FMTK3RM8MMA25533</span>
+      <span class="footer-tag">/used-Dickson-2020-Volvo-XC90-T6+Momentum+6+Passenger-YV4A221KXL1554507</span>
+      <span class="footer-tag">/used-Dickson-2020-Ford-Expedition-XLT-1FMJU1HT2LEA26986</span>
+      <span class="footer-tag">/used-Dickson-2020-Toyota-Tundra+4WD-SR-5TFUY5F15LX872547</span>
+      <span class="footer-tag">/used-Dickson-2020-Chevrolet-Traverse-LS-1GNERFKW3LJ310147</span>
+      <span class="footer-tag">/used-Dickson-2019-GMC-Sierra+1500-SLT-3GTU9DEL6KG176244</span>
+      <span class="footer-tag">/used-Dickson-2019-Jeep-Wrangler+Unlimited-Rubicon+4x4-1C4HJXFG0KW633286</span>
+      <span class="footer-tag">/used-Dickson-2019-Chevrolet-Tahoe-LT-1GNSKBKC0KR258014</span>
+      <span class="footer-tag">/used-Dickson-2019-Toyota-Camry-SE-4T1B11HK2KU738522</span>
+      <span class="footer-tag">/used-Dickson-2017-RAM-1500-Laramie+Crew+Cab+4x4+57+Box-1C6RR7NT9HS523033</span>
+      <span class="footer-tag">/used-Dickson-2016-Ford-F+150-LARIAT-1FTEW1EP0GFC05387</span>
+      <span class="footer-tag">/used-Dickson-2016-Ford-F+150-LARIAT-1FTEW1EF6GFD33320</span>
+      <span class="footer-tag">/used-Dickson-2016-Cadillac-CT6-Premium+Luxury+AWD-1G6KF5RS5GU161149</span>
+      <span class="footer-tag">/used-Dickson-2002-Ford-Super+Duty+F+350+DRW-XL-1FTWW32F82EA50646</span>
+    </div>
+    </details>
+  </div>
+
+  <!-- ── NAP ── -->
+  <div class="footer-section">
+    <h3>Dealership</h3>
+    <p class="nap-line"><strong>Nick Mayer Buick GMC of Dickson</strong><br>2211 Highway 46 South, Dickson, TN 37055<br>Sales: 615-639-0282</p>
+  </div>
+
+</div><!-- /sitemap-container -->
+
+<!-- ── ANNOTATION EDITOR ── -->
+<div id="noteEditor" class="note-editor">
+  <h4>Annotate Node</h4>
+  <input type="text" id="noteText" placeholder="e.g. NEW PAGE, 301 FROM /old-url/">
+  <select id="noteType">
+    <option value="">Default</option>
+    <option value="new">New</option>
+    <option value="redirect">Redirect / 301</option>
+    <option value="removed">Removed</option>
+  </select>
+  <div class="btn-row">
+    <button class="primary" onclick="saveNote()">Save</button>
+    <button onclick="closeNoteEditor()">Cancel</button>
+    <button onclick="removeNote()" style="color:var(--badge-removed-text);">Remove</button>
+  </div>
+</div>
+
+<script>
+let annotations = {};
+let editingNodeId = null;
+
+function openNoteEditor(nodeId) {
+  editingNodeId = nodeId;
+  const ann = annotations[nodeId] || { text: '', type: '' };
+  document.getElementById('noteText').value = ann.text;
+  document.getElementById('noteType').value = ann.type;
+  document.getElementById('noteEditor').classList.add('visible');
+}
+
+function saveNote() {
+  if (!editingNodeId) return;
+  const text = document.getElementById('noteText').value.trim();
+  const type = document.getElementById('noteType').value;
+  if (text) {
+    annotations[editingNodeId] = { text, type };
+    // Find and update the card
+    const cards = document.querySelectorAll('.node-card');
+    cards.forEach(card => {
+      const idEl = card.querySelector('.node-id');
+      if (idEl && idEl.textContent === editingNodeId) {
+        let badge = card.querySelector('.node-badge');
+        if (!badge) {
+          badge = document.createElement('span');
+          badge.className = 'node-badge';
+          card.appendChild(badge);
+        }
+        badge.className = 'node-badge ' + type;
+        badge.textContent = text;
+      }
+    });
+  }
+  closeNoteEditor();
+}
+
+function removeNote() {
+  if (!editingNodeId) return;
+  delete annotations[editingNodeId];
+  const cards = document.querySelectorAll('.node-card');
+  cards.forEach(card => {
+    const idEl = card.querySelector('.node-id');
+    if (idEl && idEl.textContent === editingNodeId) {
+      const badge = card.querySelector('.node-badge');
+      if (badge) badge.remove();
+    }
+  });
+  closeNoteEditor();
+}
+
+function closeNoteEditor() {
+  document.getElementById('noteEditor').classList.remove('visible');
+  editingNodeId = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeNoteEditor();
+});
+</script>
+
+</body>
+</html>

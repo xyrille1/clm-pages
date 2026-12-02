@@ -1,0 +1,804 @@
+<article id="nm-seo-page">
+  <!-- ============================================================ SCHEMA 1: LocalBusiness / AutoDealer ============================================================ -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": ["AutoDealer", "LocalBusiness"], "@id": "/#business", "name": "Wellesley Mazda", "legalName": "Wellesley Mazda", "description": "Wellesley Mazda serves drivers throughout Wellesley, Newton, Boston, Waltham, Quincy, and surrounding Massachusetts communities.", "url": "/", "telephone": "781-304-4948", "address": {"@type": "PostalAddress", "streetAddress": "965 Worcester St", "addressLocality": "Wellesley", "addressRegion": "MA", "postalCode": "02482", "addressCountry": "US"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "00:00", "closes": "00:00"}], "areaServed": [{"@type": "City", "name": "Wellesley"}, {"@type": "City", "name": "Newton"}, {"@type": "City", "name": "Boston"}, {"@type": "City", "name": "Waltham"}, {"@type": "City", "name": "Quincy"}]}
+  </script>
+  <!-- ============================================================ SCHEMA 2: Organization ============================================================ -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Organization", "@id": "/#organization", "name": "Wellesley Mazda", "url": "/", "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "781-304-4909", "areaServed": "MA"}, "address": {"@type": "PostalAddress", "streetAddress": "965 Worcester St", "addressLocality": "Wellesley", "addressRegion": "MA", "postalCode": "02482", "addressCountry": "US"}}
+  </script>
+  <!-- ============================================================ SCHEMA 3: Vehicle Listing - Car ============================================================ -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Car", "@id": "/#mazda-cx-30", "name": "2026 Mazda CX-30", "description": "The 2026 Mazda CX-30 uses a 2.5-liter SKYACTIV®-G four-cylinder engine with 186 horsepower, a six-speed automatic transmission, and standard i-ACTIV AWD®.", "brand": {"@type": "Brand", "name": "Mazda"}, "model": "CX-30", "modelDate": "2026", "bodyType": "SUV", "manufacturer": {"@type": "Organization", "name": "Mazda"}, "driveWheelConfiguration": ["i-ACTIV AWD®"], "vehicleEngine": [{"@type": "EngineSpecification", "engineType": "SKYACTIV®-G", "name": "2.5L SKYACTIV®-G four-cylinder", "engineDisplacement": {"@type": "QuantitativeValue", "value": "2.5", "unitCode": "LTR"}, "enginePower": {"@type": "QuantitativeValue", "value": "186", "unitCode": "BHP"}}], "seatingCapacity": 5, "fuelType": "Gasoline"}
+  </script>
+  <!-- ============================================================ SCHEMA 4: Product (Dealership Inventory as Product) ============================================================ -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Product", "@id": "/#cx-30-inventory", "name": "2026 Mazda CX-30", "description": "At Wellesley Mazda, we help drivers explore the 2026 Mazda CX-30 and experience available CX-30 models at our Wellesley dealership.", "brand": {"@type": "Brand", "name": "Mazda"}, "category": "New Vehicles"}
+  </script>
+  <!-- ============================================================ SCHEMA 5: BreadcrumbList ============================================================ -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "/"}, {"@type": "ListItem", "position": 2, "name": "New Vehicles", "item": "/new-vehicles/"}, {"@type": "ListItem", "position": 3, "name": "2026 Mazda CX-30 vs. 2026 Honda HR-V"}]}
+  </script>
+  <!-- ============================================================ SCHEMA 8: FAQPage ============================================================ -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which has more horsepower, the 2026 Mazda CX-30 or 2026 Honda HR-V?", "acceptedAnswer": {"@type": "Answer", "text": "The 2026 Mazda CX-30 produces 186 horsepower, compared with 158 horsepower for the 2026 Honda HR-V."}}, {"@type": "Question", "name": "Does the 2026 Mazda CX-30 have standard all-wheel drive?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The 2026 Mazda CX-30 comes with standard i-ACTIV AWD® across its lineup."}}, {"@type": "Question", "name": "What is the 2026 Mazda CX-30 fuel economy?", "acceptedAnswer": {"@type": "Answer", "text": "The 2026 Mazda CX-30 is rated at 24 city and 31 highway MPG with AWD."}}, {"@type": "Question", "name": "Where can I experience the 2026 Mazda CX-30 in Wellesley?", "acceptedAnswer": {"@type": "Answer", "text": "At Wellesley Mazda, we help drivers explore the 2026 Mazda CX-30 and experience available CX-30 models at our Wellesley dealership."}}]}
+  </script>
+  <style>
+    body {
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+    }
+    #nm-seo-page {
+      --brand-primary: #101010;
+      --brand-secondary: #767676;
+      --brand-accent: #767676;
+      --btn-bg: #101010;
+      --text-main: #2b2b2b;
+      --text-light: #5a5a5a;
+      --bg-light: #f5f5f5;
+      --white: #ffffff;
+      --border: #d5d5d5;
+      --max-width: 1200px;
+      font-family: inherit;
+      color: var(--text-main);
+      line-height: 1.7;
+      background-color: var(--white);
+      -webkit-font-smoothing: antialiased;
+      width: 100vw !important;
+      position: relative;
+      left: 50%;
+      right: 50%;
+      margin-left: -50vw !important;
+      margin-right: -50vw !important;
+      max-width: none !important;
+      padding: 0 !important;
+    }
+    #nm-seo-page *,
+    #nm-seo-page *::before,
+    #nm-seo-page *::after {
+      box-sizing: border-box;
+    }
+    #nm-seo-page .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    #nm-seo-page section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+      width: 100%;
+    }
+    #nm-seo-page section:last-child {
+      border-bottom: none;
+    }
+    #nm-seo-page .bg-light-section {
+      background-color: var(--bg-light);
+      border-bottom: none;
+      width: 100%;
+    }
+    #nm-seo-page .cta-section {
+      background-color: var(--brand-primary);
+      color: var(--white);
+    }
+    #nm-seo-page .cta-section h2,
+    #nm-seo-page .cta-section p {
+      color: var(--white);
+    }
+    #nm-seo-page .content-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      width: 100%;
+    }
+    @media (min-width: 768px) {
+      #nm-seo-page .content-grid.two-col {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: stretch;
+      }
+    }
+    #nm-seo-page .main-title {
+      font-family: inherit;
+      font-size: clamp(36px, 5vw, 52px);
+      color: var(--white);
+      font-weight: 600;
+      line-height: 1.2;
+      margin: 0;
+      text-align: center;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    #nm-seo-page h2 {
+      font-family: inherit;
+      font-size: clamp(28px, 4vw, 35px);
+      color: var(--brand-primary);
+      font-weight: 700;
+      margin: 0 0 24px;
+      line-height: 1.3;
+      text-transform: uppercase;
+    }
+    #nm-seo-page h3 {
+      font-family: inherit;
+      font-size: 22px;
+      color: var(--brand-primary);
+      margin-top: 0;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    #nm-seo-page p {
+      margin: 0 0 16px;
+      font-size: 17px;
+      color: var(--text-light);
+    }
+    #nm-seo-page .nm-img-fluid {
+      width: 100%;
+      height: auto;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: block;
+    }
+    #nm-seo-page .hero-title-section {
+      position: relative;
+      background-color: var(--brand-primary);
+      min-height: 650px;
+      padding: 50px 24px 40px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      overflow: hidden;
+      width: 100%;
+    }
+    #nm-seo-page .hero-title-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('https://www.mazdausa.com/siteassets/vehicles/2026/cx-30/02_gallery/001_gallery-grid/2026-cx30-galleryexpanded-image-0007.jpg?w={width}')
+        center center / cover no-repeat;
+      z-index: 0;
+    }
+    #nm-seo-page .hero-title-section::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5));
+      z-index: 1;
+    }
+    #nm-seo-page .hero-title-section .container {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      flex-grow: 1;
+    }
+    @media (min-width: 992px) {
+      #nm-seo-page .hero-title-section {
+        min-height: 800px;
+        padding: 70px 24px 40px;
+      }
+    }
+    #nm-seo-page .hero-buttons {
+      padding-top: 204px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: auto;
+      flex-wrap: wrap;
+    }
+    #nm-seo-page .nm-btn {
+      display: inline-block;
+      background-color: var(--brand-primary);
+      color: var(--white);
+      padding: 14px 36px;
+      border-radius: 0;
+      font-size: 14px;
+      font-family: inherit;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      text-decoration: none;
+      border: 2px solid var(--brand-primary);
+      transition: all 0.3s ease;
+      cursor: pointer;
+      letter-spacing: 2px;
+    }
+    #nm-seo-page .nm-btn:hover {
+      background-color: var(--white);
+      color: var(--brand-primary);
+      border-color: var(--brand-primary);
+    }
+    #nm-seo-page .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 40px 0;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+    #nm-seo-page .comparison-table {
+      width: 100%;
+      min-width: 800px;
+      border-collapse: collapse;
+      background-color: var(--white);
+    }
+    #nm-seo-page .comparison-table th,
+    #nm-seo-page .comparison-table td {
+      padding: 20px 24px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      font-size: 16px;
+      color: var(--text-main);
+    }
+    #nm-seo-page .comparison-table th {
+      font-family: inherit;
+      background-color: var(--brand-primary);
+      color: var(--white);
+      font-weight: 700;
+      vertical-align: middle;
+    }
+    #nm-seo-page .comparison-table th:first-child {
+      text-align: left;
+      font-size: 22px;
+    }
+    #nm-seo-page .comparison-table td:first-child {
+      font-weight: 700;
+      text-align: left;
+      color: var(--text-main);
+      width: 25%;
+    }
+    #nm-seo-page .comparison-table td:nth-child(2) {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+    #nm-seo-page .comp-box {
+      background: var(--white);
+      padding: 40px 32px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      border: 2px solid transparent;
+      transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+    }
+    #nm-seo-page .comp-box:hover {
+      border-color: var(--brand-primary);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      transform: translateY(-8px);
+    }
+    #nm-seo-page .comp-img {
+      width: 100%;
+      height: 200px;
+      min-height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: block;
+      background-color: var(--border);
+      color: var(--text-light);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    #nm-seo-page .comp-box ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      flex-grow: 1;
+    }
+    #nm-seo-page .comp-box ul li {
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 16px;
+      color: var(--text-light);
+    }
+    #nm-seo-page .comp-box.lincoln ul li::before {
+      content: '•';
+      position: absolute;
+      left: 8px;
+      top: 0;
+      color: var(--brand-primary);
+      font-weight: bold;
+    }
+    #nm-seo-page .comp-box.competitor ul li::before {
+      content: '•';
+      position: absolute;
+      left: 8px;
+      top: 0;
+      color: var(--brand-secondary);
+      font-weight: bold;
+    }
+    #nm-seo-page .faq-container {
+      margin-top: 40px;
+      border: 1px solid var(--border);
+      background-color: var(--white);
+    }
+    #nm-seo-page details {
+      border-bottom: 1px solid var(--border);
+    }
+    #nm-seo-page details:last-child {
+      border-bottom: none;
+    }
+    #nm-seo-page summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 32px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-main);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      list-style: none;
+      transition: color 0.2s ease;
+    }
+    #nm-seo-page summary::-webkit-details-marker {
+      display: none;
+    }
+    #nm-seo-page summary::after {
+      content: '+';
+      font-size: 24px;
+      font-weight: 300;
+      color: #999999;
+      transition: transform 0.3s ease;
+      margin-left: 16px;
+      line-height: 1;
+    }
+    #nm-seo-page details[open] summary::after {
+      transform: rotate(45deg);
+    }
+    #nm-seo-page .faq-answer {
+      padding: 0 32px 24px;
+    }
+    #nm-seo-page .faq-answer p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text-light);
+    }
+    #nm-seo-page .pill-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+    #nm-seo-page .pill-container li {
+      background-color: var(--white);
+      color: var(--brand-primary);
+      border: 2px solid var(--brand-primary);
+      padding: 8px 24px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0;
+      transition: all 0.3s ease;
+    }
+    #nm-seo-page .pill-container li:hover {
+      background-color: var(--brand-primary);
+      color: var(--white);
+    }
+    #nm-seo-page .nowrap {
+      white-space: nowrap;
+    }
+  </style>
+  <header class="hero-title-section">
+    <div class="container">
+      <div class="main-title">
+        <span style="white-space: nowrap"
+          >2026 Mazda CX-30 vs. 2026 Honda HR-V:</span
+        ><br />
+        Which Small SUV Fits Wellesley Drivers?
+      </div>
+      <div class="hero-buttons">
+        <a
+          href="https://www.wellesleymazda.com/new-inventory/index.htm?model=CX-30&status=1-1&status=7-7"
+          class="nm-btn"
+          >VIEW INVENTORY</a
+        >
+      </div>
+    </div>
+  </header>
+  <section>
+    <div class="container" style="text-align: center">
+      <p
+        style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;"
+      >
+        The 2026 Mazda CX-30 and 2026 Honda HR-V are five-passenger subcompact
+        SUVs designed for commuting, errands, and everyday driving around
+        Wellesley and Greater Boston. The Mazda CX-30 uses a 2.5-liter
+        SKYACTIV®-G four-cylinder engine with 186 horsepower, a six-speed
+        automatic transmission, and standard i-ACTIV AWD®. The Honda HR-V uses a
+        2.0-liter four-cylinder engine producing 158 horsepower, a CVT, and
+        available Real Time AWD™.
+      </p>
+      <p
+        style="max-width: 900px; margin-left: auto; margin-right: auto; font-size: 19px;"
+      >
+        At Wellesley Mazda, we help local drivers compare these two SUVs by
+        looking at power, fuel economy, drivetrain availability, cargo capacity,
+        technology, and standard driver-assistance equipment.
+      </p>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container">
+      <h2 style="text-align: center">
+        2026 Mazda CX-30 vs. 2026 Honda HR-V Key Highlights
+      </h2>
+      <div class="table-responsive">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>2026 Mazda CX-30</th>
+              <th>2026 Honda HR-V</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Engine</td>
+              <td>2.5L SKYACTIV®-G four-cylinder</td>
+              <td>2.0L four-cylinder</td>
+            </tr>
+            <tr>
+              <td>Horsepower</td>
+              <td>186 hp</td>
+              <td>158 hp</td>
+            </tr>
+            <tr>
+              <td>Torque</td>
+              <td>186 lb-ft</td>
+              <td>138 lb-ft</td>
+            </tr>
+            <tr>
+              <td>Transmission</td>
+              <td>SKYACTIV®-Drive six-speed automatic</td>
+              <td>CVT</td>
+            </tr>
+            <tr>
+              <td>All-Wheel Drive</td>
+              <td>Standard i-ACTIV AWD®</td>
+              <td>Available Real Time AWD™</td>
+            </tr>
+            <tr>
+              <td>Fuel Economy</td>
+              <td>24 city / 31 highway MPG with AWD</td>
+              <td>Up to 26 city / 32 highway MPG with 2WD</td>
+            </tr>
+            <tr>
+              <td>Seating</td>
+              <td>5 passengers</td>
+              <td>5 passengers</td>
+            </tr>
+            <tr>
+              <td>Apple CarPlay® / Android Auto™</td>
+              <td>Wireless</td>
+              <td>Wireless</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <h2 style="text-align: center">
+        2026 Mazda CX-30 Delivers More Standard Engine Output
+      </h2>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto">
+        The 2026 Mazda CX-30 uses a SKYACTIV®-G 2.5-liter naturally aspirated
+        four-cylinder engine producing 186 horsepower and 186 lb-ft of torque. A
+        six-speed automatic transmission and i-ACTIV AWD® are standard. Mazda
+        also adds a brake limited-slip differential and updated dampers for
+        2026.
+      </p>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto">
+        The 2026 Honda HR-V uses a 2.0-liter four-cylinder producing 158
+        horsepower and 138 lb-ft of torque. A CVT is standard, with front-wheel
+        drive standard and Real Time AWD™ available.
+      </p>
+      <div class="content-grid two-col">
+        <div class="comp-box lincoln">
+          <img
+            src="https://www.mazdausa.com/siteassets/vehicles/2026/cx-30/02_gallery/001_gallery-grid/2026-cx30-galleryexpanded-image-0012.jpg?w={width}"
+            alt="2026 Mazda CX-30 Performance"
+            class="comp-img"
+            loading="lazy"
+          />
+          <h3>2026 Mazda CX-30 Performance Highlights</h3>
+          <ul>
+            <li>186 horsepower</li>
+            <li>186 lb-ft of torque</li>
+            <li>SKYACTIV®-G 2.5-liter four-cylinder</li>
+            <li>Six-speed automatic transmission</li>
+            <li>Standard i-ACTIV AWD®</li>
+            <li>Standard Off-road Traction Assist</li>
+            <li>G-Vectoring Control Plus</li>
+            <li>24 city / 31 highway MPG with AWD</li>
+            <li>Available 250-hp Turbo engine</li>
+          </ul>
+        </div>
+        <div class="comp-box competitor">
+          <img
+            src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2027/HR-V/Gallery/Exterior/Thumb/2027-honda-hrv-exl-nordic-forest-pearl-07.jpg?sc_lang=en&mw=665&hash=0090A4DD355100B2280BD581B1195CE5"
+            alt="2026 Honda HR-V Performance"
+            class="comp-img"
+            loading="lazy"
+          />
+          <h3 style="color: var(--brand-secondary)">
+            2026 Honda HR-V Performance Highlights
+          </h3>
+          <ul>
+            <li>158 horsepower</li>
+            <li>138 lb-ft of torque</li>
+            <li>2.0-liter four-cylinder engine</li>
+            <li>Continuously variable transmission</li>
+            <li>Front-wheel drive standard</li>
+            <li>Available Real Time AWD™</li>
+            <li>ECON, Normal, and Snow drive modes</li>
+            <li>Up to 26 city / 32 highway MPG with 2WD</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container">
+      <h2 style="text-align: center">
+        2026 Mazda CX-30 Balances everyday cargo space with driving comfort
+      </h2>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto">
+        The Mazda CX-30 provides 20.2 cubic feet behind the rear seats and 45.2
+        cubic feet with the rear seats folded. The Honda HR-V offers 24.4 cubic
+        feet behind the second row and 55.1 cubic feet with the seats folded.
+      </p>
+      <div class="content-grid two-col">
+        <div class="comp-box lincoln">
+          <img
+            src="https://www.mazdausa.com/siteassets/vehicles/2026/cx-30/02_gallery/001_gallery-grid/2026-cx30-galleryexpanded-image-0006.jpg?w={width}"
+            alt="2026 Mazda CX-30 Interior"
+            class="comp-img"
+            loading="lazy"
+          />
+          <h3>2026 Mazda CX-30 Cargo and Interior Highlights</h3>
+          <ul>
+            <li>Five-passenger seating</li>
+            <li>20.2 cubic feet behind the second row</li>
+            <li>45.2 cubic feet maximum cargo volume</li>
+            <li>41.7 inches of front legroom</li>
+            <li>36.3 inches of rear legroom</li>
+            <li>Available leather seating</li>
+            <li>Available heated front seats</li>
+            <li>8.8-inch center display with Mazda Connect™</li>
+          </ul>
+        </div>
+        <div class="comp-box competitor">
+          <img
+            src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2027/HR-V/Gallery/Interior/Modal/2027-honda-hrv-elx-interior-expansive-cargo-space-11.jpg?sc_lang=en&mw=2000&hash=EDBAB60A1C38C24A74D17A70870843D6"
+            alt="2026 Honda HR-V Interior"
+            class="comp-img"
+            loading="lazy"
+          />
+          <h3 style="color: var(--brand-secondary)">
+            2026 Mazda CX-30 Cargo and Interior Highlights
+          </h3>
+          <ul>
+            <li>Five-passenger seating</li>
+            <li>24.4 cubic feet behind the second row</li>
+            <li>55.1 cubic feet maximum cargo volume</li>
+            <li>41.9 inches of front legroom</li>
+            <li>37.7 inches of rear legroom</li>
+            <li>Available heated front seats</li>
+            <li>Available leather-trimmed seating</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <h2 style="text-align: center">
+        2026 Mazda CX-30 and 2026 Honda HR-V Connect Drivers
+      </h2>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto">
+        The 2026 CX-30 includes wireless Apple CarPlay and Android Auto, while
+        select trims receive larger displays and upgraded audio equipment. Mazda
+        also provides Mazda Connected Services and available Alexa Built-in.
+      </p>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto">
+        For 2026, Honda makes a 9-inch touchscreen standard across the HR-V
+        lineup, along with wireless Apple CarPlay, wireless Android Auto, and a
+        wireless phone charger.
+      </p>
+      <div class="content-grid two-col">
+        <div class="comp-box lincoln">
+          <img
+            src="https://www.mazdausa.com/siteassets/vehicles/2026/cx-30/02_gallery/001_gallery-grid/2026-cx30-galleryexpanded-image-0003.jpg?w={width}"
+            alt="2026 Mazda CX-30 Technology"
+            class="comp-img"
+            loading="lazy"
+          />
+          <h3>2026 Mazda CX-30 Technology Highlights</h3>
+          <ul>
+            <li>Standard wireless Apple CarPlay</li>
+            <li>Standard wireless Android Auto</li>
+            <li>Mazda Connected Services</li>
+            <li>Available 10.25-inch center display</li>
+            <li>Available Bose® premium audio</li>
+            <li>Available Alexa Built-in</li>
+          </ul>
+        </div>
+        <div class="comp-box competitor">
+          <img
+            src="https://automobiles.honda.com/-/media/Honda-Automobiles/Vehicles/2027/HR-V/Gallery/Interior/Modal/2027-honda-hrv-sport-interior-9-inch-color-touchscreen-03.jpg?sc_lang=en&mw=2000&hash=B6FDE662B9751938A7DBD3E7CD880184"
+            alt="2026 Honda HR-V Technology"
+            class="comp-img"
+            loading="lazy"
+          />
+          <h3 style="color: var(--brand-secondary)">
+            2026 Honda HR-V Technology Highlights
+          </h3>
+          <ul>
+            <li>Standard 9-inch touchscreen</li>
+            <li>Wireless Apple CarPlay</li>
+            <li>Wireless Android Auto</li>
+            <li>Wireless phone charger</li>
+            <li>Bluetooth® connectivity</li>
+            <li>Available eight-speaker audio system</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container">
+      <h2 style="text-align: center">
+        What Do Automotive Experts Say About the 2026 Mazda CX-30?
+      </h2>
+      <div class="comp-box" style="margin-top: 40px">
+        <p
+          style="text-align: center; margin: 0; font-style: italic; color: var(--text-main);"
+        >
+          MotorTrend's evaluation of the 2026 Mazda CX-30 highlights its upscale
+          cabin, responsive handling, and available turbocharged performance.
+          Its review describes the CX-30 as stylish, refined, and engaging to
+          drive, while also noting that the standard engine provides adequate
+          performance without the optional turbo. "The non-turbo CX-30 reminds
+          us that Mazda’s smallest SUV is more entertaining than many rivals." -
+          Source:
+          <a
+            href="https://www.motortrend.com/cars/mazda/cx-30/2026"
+            style="color: inherit; text-decoration: underline"
+            >MotorTrend: 2026 Mazda CX-30 Expert Review</a
+          >
+        </p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <h2 style="text-align: center">
+        What Are 2026 Mazda CX-30 Owners Saying?
+      </h2>
+      <div class="comp-box" style="margin-top: 40px">
+        <p
+          style="text-align: center; margin: 0; font-style: italic; color: var(--text-main);"
+        >
+          A 2026 Mazda CX-30 owner who purchased a new model described the
+          vehicle after putting approximately 1,700 miles on it. The owner
+          specifically discussed highway driving, fuel economy, and overall
+          ownership experience. "I bought a CX-30 in April, put about 1700 miles
+          on it so far. Average MPG is 28 for me (I do a lot of highway travel).
+          I have no complaints so far." - Source:
+          <a
+            href="https://www.reddit.com/r/MazdaCX30/comments/1tpcbvh/2026/"
+            style="color: inherit; text-decoration: underline"
+            >Reddit: 2026 Mazda CX-30 Owner Experience</a
+          >
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container">
+      <h2 style="text-align: center">
+        We Help Wellesley Drivers Compare the 2026 Mazda CX-30
+      </h2>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto">
+        At Wellesley Mazda, we can help you evaluate the CX-30 against the other
+        vehicles based on how you actually plan to use your SUV. The CX-30
+        brings more horsepower and standard all-wheel drive, while the HR-V
+        provides greater cargo capacity and an available AWD system.
+      </p>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 40px auto">
+        We serve drivers throughout Wellesley, Newton, Boston, Waltham, Quincy,
+        and surrounding Massachusetts communities. Our dealership is located at
+        965 Worcester St. in Wellesley.
+        
+      </p>
+      <div class="action-buttons" style="margin-top: 24px; text-align: center;">
+        <a href="https://www.wellesleymazda.com/contact.htm" class="nm-btn">CONTACT US</a>
+      </div>
+      
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <h2 style="text-align: center">
+        Frequently Asked Questions About the 2026 Mazda CX-30 vs. 2026 Honda
+        HR-V
+      </h2>
+      <div class="faq-container">
+        <details>
+          <summary>
+            Which has more horsepower, the 2026 Mazda CX-30 or 2026 Honda HR-V?
+          </summary>
+          <div class="faq-answer">
+            <p>
+              The 2026 Mazda CX-30 produces 186 horsepower, compared with 158
+              horsepower for the 2026 Honda HR-V.
+            </p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Does the 2026 Mazda CX-30 have standard all-wheel drive?
+          </summary>
+          <div class="faq-answer">
+            <p>
+              Yes. The 2026 Mazda CX-30 comes with standard i-ACTIV AWD® across
+              its lineup.
+            </p>
+          </div>
+        </details>
+        <details>
+          <summary>What is the 2026 Mazda CX-30 fuel economy?</summary>
+          <div class="faq-answer">
+            <p>
+              The 2026 Mazda CX-30 is rated at 24 city and 31 highway MPG with
+              AWD.
+            </p>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Where can I experience the 2026 Mazda CX-30 in Wellesley?
+          </summary>
+          <div class="faq-answer">
+            <p>
+              At Wellesley Mazda, we help drivers explore the 2026 Mazda CX-30
+              and experience available CX-30 models at our Wellesley dealership.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2950.754201273985!2d-71.32627992342223!3d42.30510993857064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e3868d851ffdff%3A0xc962c786ef5e8ca3!2sWellesley%20Mazda!5e0!3m2!1sen!2sus!4v1785507725257!5m2!1sen!2sus"
+    width="100%"
+    height="450"
+    style="border: 0"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+  ></iframe>
+</article>

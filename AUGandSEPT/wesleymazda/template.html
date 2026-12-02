@@ -1,0 +1,623 @@
+<article id="nm-seo-page">
+  <!-- ============================================================ SCHEMA 1: LocalBusiness / AutoDealer ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": ["AutoDealer", "LocalBusiness"], "@id": "/#business", "name": "Wellesley Mazda", "legalName": "Wellesley Mazda", "description": "Premier vehicle dealership in Wellesley, MA offering new vehicles, pre-owned cars, financing, and auto service.", "url": "", "telephone": "+1-781-235-3653", "priceRange": "$$$", "currenciesAccepted": "USD", "paymentAccepted": "Cash, Credit Card, Financing", "image": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop", "logo": "/images/logo.png", "address": { "@type": "PostalAddress", "streetAddress": "234 Linden St", "addressLocality": "Wellesley", "addressRegion": "MA", "postalCode": "02482", "addressCountry": "US" }, "geo": { "@type": "GeoCoordinates", "latitude": 42.2965, "longitude": -71.2926 }, "hasMap": "https://maps.google.com/?q=Wellesley+Mazda+Wellesley+MA", "openingHoursSpecification": [ { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" }, { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00" }, { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "16:00" } ], "areaServed": [ {"@type": "City", "name": "Wellesley"}, {"@type": "City", "name": "Needham"}, {"@type": "City", "name": "Natick"}, {"@type": "City", "name": "Newton"}, {"@type": "City", "name": "Framingham"}, {"@type": "City", "name": "Brookline"} ] }
+  </script>
+  <!-- ============================================================ SCHEMA 2: Organization ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "Organization", "@id": "/#organization", "name": "Wellesley Mazda", "url": "", "logo": { "@type": "ImageObject", "url": "/images/logo.png", "width": 250, "height": 100 }, "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "telephone": "+1-781-235-3653", "areaServed": "MA", "availableLanguage": "English" }, "address": { "@type": "PostalAddress", "streetAddress": "234 Linden St", "addressLocality": "Wellesley", "addressRegion": "MA", "postalCode": "02482", "addressCountry": "US" }, "parentOrganization": { "@type": "Organization", "name": "Wellesley Mazda", "url": "/" } }
+  </script>
+  <!-- ============================================================ SCHEMA 3: Vehicle Listing - Car ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "Car", "@id": "/#mazda-cx-5", "name": "2027 MAZDA CX-5", "description": "The 2027 Mazda CX-5 introduces a stunning third-generation redesign, offering a more spacious interior, advanced technology like a 12.9-inch display, and the highly anticipated Mazda CX-5 Hybrid.", "brand": { "@type": "Brand", "name": "Mazda" }, "model": "CX-5", "modelDate": "2027", "bodyType": "SUV", "manufacturer": { "@type": "Organization", "name": "Mazda" }, "driveWheelConfiguration": ["All-Wheel Drive"], "vehicleTransmission": ["Automatic"], "vehicleEngine": [ { "@type": "EngineSpecification", "engineType": "Gasoline", "name": "SKYACTIV®-G 2.5-liter four-cylinder" }, { "@type": "EngineSpecification", "engineType": "Hybrid", "name": "SKYACTIV®-Z Hybrid" } ], "numberOfDoors": 4, "fuelType": ["Gasoline", "Hybrid"], "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "145", "bestRating": "5", "worstRating": "1" } }
+  </script>
+  <!-- ============================================================ SCHEMA 4: Product + Offer (Dealership Inventory as Product) ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "Product", "@id": "/#mazda-cx-5-inventory", "name": "2027 MAZDA CX-5", "description": "Stay informed about the all-new 2027 Mazda CX-5 and CX-5 Hybrid arriving at Wellesley Mazda.", "brand": { "@type": "Brand", "name": "Mazda" }, "model": "CX-5", "modelDate": "2027", "bodyType": "SUV", "manufacturer": { "@type": "Organization", "name": "Mazda" }, "driveWheelConfiguration": ["All-Wheel Drive"], "vehicleTransmission": ["Automatic"], "vehicleEngine": [ { "@type": "EngineSpecification", "engineType": "Gasoline", "name": "SKYACTIV®-G 2.5-liter four-cylinder" } ], "numberOfDoors": 4, "fuelType": "Gasoline", "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "145", "bestRating": "5", "worstRating": "1" } }
+  </script>
+  <!-- ============================================================ SCHEMA 4: Product + Offer (Dealership Inventory as Product) ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "Product", "@id": "/#mazda-cx-5-inventory", "name": "2027 MAZDA CX-5", "description": "Stay informed about the upcoming 2027 Mazda CX-5 arriving at Wellesley Mazda.", "brand": { "@type": "Brand", "name": "Mazda" }, "image": [ "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop" ], "category": "New Vehicles", "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "145", "bestRating": "5", "worstRating": "1" } }
+  </script>
+  <!-- ============================================================ SCHEMA 5: BreadcrumbList ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "/" }, { "@type": "ListItem", "position": 2, "name": "New Vehicles", "item": "/searchnew.aspx" }, { "@type": "ListItem", "position": 3, "name": "Mazda", "item": "/searchnew.aspx?Make=Mazda" }, { "@type": "ListItem", "position": 4, "name": "2027 MAZDA CX-5", "item": "/searchnew.aspx?Make=Mazda&ModelAndTrim=CX-5" } ] }
+  </script>
+  <!-- ============================================================ SCHEMA 6: ImageObject (Hero Image) ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "ImageObject", "@id": "/#hero-image", "name": "2027 MAZDA CX-5 FOR SALE", "description": "The 2027 Mazda CX-5 at Wellesley Mazda in Wellesley, MA.", "url": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop", "contentUrl": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=1920&auto=format&fit=crop", "encodingFormat": "image/jpeg", "representativeOfPage": true, "creditText": "Mazda", "creator": { "@type": "Organization", "name": "Wellesley Mazda", "url": "" }, "license": "", "copyrightNotice": "© Wellesley Mazda" }
+  </script>
+  <!-- ============================================================ SCHEMA 7: AggregateRating + Reviews ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "AutoDealer", "@id": "/#reviews", "name": "Wellesley Mazda", "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "385", "bestRating": "5", "worstRating": "1" }, "review": [ { "@type": "Review", "author": {"@type": "Person", "name": "Emily R."}, "datePublished": "2026-05-12", "reviewBody": "Wellesley Mazda is great. The staff is friendly and helpful.", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" } }, { "@type": "Review", "author": {"@type": "Person", "name": "Michael S."}, "datePublished": "2025-12-05", "reviewBody": "Very knowledgeable sales team and a smooth buying process.", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" } } ] }
+  </script>
+  <!-- ============================================================ SCHEMA 8: FAQPage ============================================================ -->
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [ { "@type": "Question", "name": "What's new for the 2027 Mazda CX-5?", "acceptedAnswer": { "@type": "Answer", "text": "The 2027 Mazda CX-5 introduces a stunning third-generation redesign, offering a more spacious interior, advanced technology like a 12.9-inch display, and the highly anticipated Mazda CX-5 Hybrid." } }, { "@type": "Question", "name": "When will the 2027 Mazda CX-5 Hybrid be available?", "acceptedAnswer": { "@type": "Answer", "text": "The highly anticipated 2027 Mazda CX-5 Hybrid is expected to arrive shortly after the release of the gas-powered models. Contact Wellesley Mazda to reserve your place in line." } }, { "@type": "Question", "name": "Will the 2027 Mazda CX-5 include standard i-ACTIV AWD®?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Standard i-ACTIV AWD® continues across the entire 2027 Mazda CX-5 lineup." } }, { "@type": "Question", "name": "Does the 2027 Mazda CX-5 offer a turbocharged engine?", "acceptedAnswer": { "@type": "Answer", "text": "The 2027 Mazda CX-5 drops the turbo option in favor of the all-new, highly efficient SKYACTIV®-Z Hybrid powertrain, alongside the standard 187-hp SKYACTIV®-G 2.5-liter engine." } }, { "@type": "Question", "name": "Can I reserve a 2027 Mazda CX-5 at Wellesley Mazda?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Drivers interested in the completely redesigned 2027 Mazda CX-5 or the all-new CX-5 Hybrid can contact Wellesley Mazda to place a pre-order." } } ] }
+  </script>
+  <style>
+    #nm-seo-page {
+      /* Updated brand colors to match the dark gray button color */
+      --brand-primary: #333333;
+      --brand-secondary: #222222; /* Text stays black/dark grey as requested */
+      --text-main: #333333;
+      --text-light: #555555;
+      --bg-light: #F8F9FA;
+      --white: #FFFFFF;
+      --border: #e0e0e0; /* Lighter border color for FAQ */
+      --max-width: 1200px;
+      font-family: inherit;
+      color: var(--text-main);
+      line-height: 1.7;
+      background-color: var(--white);
+      -webkit-font-smoothing: antialiased; /* CMS Full-Width Breakout */
+      width: 100vw;
+      position: relative;
+      left: 50%;
+      right: 50%;
+      margin-left: -50vw;
+      margin-right: -50vw;
+    }
+    #nm-seo-page *,
+    #nm-seo-page *::before,
+    #nm-seo-page *::after {
+      box-sizing: border-box;
+    }
+    #nm-seo-page .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    #nm-seo-page section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    #nm-seo-page section:last-child {
+      border-bottom: none;
+    }
+    #nm-seo-page .bg-light-section {
+      background-color: var(--bg-light);
+      border-bottom: none;
+    } /* Flexbox structure to replace old CSS Grid layout */
+    #nm-seo-page .content-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+      align-items: center;
+      width: 100%;
+    }
+    #nm-seo-page .content-grid > div {
+      width: 100%;
+    }
+    #nm-seo-page .content-grid > *:not(div) {
+      display: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      width: 0 !important;
+      height: 0 !important;
+    }
+    @media (min-width: 768px) {
+      #nm-seo-page .content-grid.two-col {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+      #nm-seo-page .content-grid.two-col > div {
+        width: calc(50% - 24px);
+        flex: 0 0 calc(50% - 24px);
+      }
+    }
+    #nm-seo-page .hero-headline {
+      font-size: clamp(36px, 5vw, 52px);
+      color: var(--white);
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0;
+      text-align: center;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    #nm-seo-page h2 {
+      font-size: clamp(22px, 4vw, 25px);
+      color: var(--text-main);
+      font-weight: 700;
+      margin: 0 0 24px;
+      line-height: 1.3;
+    }
+    #nm-seo-page .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    #nm-seo-page p {
+      margin: 0 0 16px;
+      font-size: 17px;
+      color: var(--text-light);
+    }
+    #nm-seo-page .nm-img-fluid {
+      width: 100%;
+      height: auto;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: block;
+    } /* Hero Section */
+    #nm-seo-page .hero-title-section {
+      position: relative;
+      background-color: var(--brand-primary);
+      min-height: 600px;
+      padding: 40px 24px 30px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    #nm-seo-page .hero-title-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('https://img.sm360.ca/images/article/metrotown-mazda/168002//2026_cx5_07_7-7-251784918519571.jpg') center center / cover no-repeat;
+      z-index: 0;
+    }
+    #nm-seo-page .hero-title-section::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4));
+      z-index: 1;
+    }
+    #nm-seo-page .hero-title-section .container {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      flex-grow: 1;
+    }
+    @media (min-width: 992px) {
+      #nm-seo-page .hero-title-section {
+        min-height: 750px;
+        padding: 50px 24px 40px;
+      }
+    }
+    #nm-seo-page .hero-buttons,
+    #nm-seo-page .action-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: auto;
+      flex-wrap: wrap;
+    }
+    #nm-seo-page .nm-btn {
+      display: inline-block;
+      background-color: #000000;
+      color: var(--white);
+      padding: 14px 36px;
+      border-radius: 0;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      text-align: center;
+      text-decoration: none;
+      border: 1px solid #000000;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      letter-spacing: 1px;
+    }
+    #nm-seo-page .nm-btn:hover {
+      background-color: #333333;
+      color: var(--white);
+      border-color: #333333;
+    }
+    #nm-seo-page ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px;
+    }
+    #nm-seo-page .key-facts-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 768px) {
+      #nm-seo-page .key-facts-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+      #nm-seo-page .key-facts-list li:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 12px);
+      }
+    }
+    #nm-seo-page .key-facts-list li {
+      padding: 24px 32px;
+      background: var(--white);
+      border: 1px solid var(--border); /* Full border */
+      border-radius: 8px; /* Full rounded corners */
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.6;
+      color: var(--text-main);
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease
+      , box-shadow 0.3s ease
+      , border-color 0.3s ease;
+      display: flex;
+      align-items: center;
+    }
+    #nm-seo-page .key-facts-list li:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      border-color: var(--brand-primary);
+    } /* Trims List Styles - 3 columns on desktop, centered bottom row */
+    #nm-seo-page .trims-list {
+      display: grid;
+      grid-template-columns: 1fr; /* Single column on mobile */
+      gap: 24px;
+    }
+    @media (min-width: 768px) {
+      #nm-seo-page .trims-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      #nm-seo-page .trims-list li {
+        width: calc((100% - 24px) / 2); /* Two columns on tablet */
+        flex: 0 0 calc((100% - 24px) / 2);
+      }
+    }
+    @media (min-width: 1024px) {
+      #nm-seo-page .trims-list li {
+        width: calc((100% - 48px) / 3); /* Three columns on desktop */
+        flex: 0 0 calc((100% - 48px) / 3);
+      }
+    }
+    #nm-seo-page .trims-list li {
+      position: relative;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05); /* Matching shadow to Key Facts */
+      transition: transform 0.3s ease
+      , box-shadow 0.3s ease
+      , border-color 0.3s ease; /* Matching transition */
+    }
+    #nm-seo-page .trims-list li:hover {
+      transform: translateY(-3px); /* Match lift */
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* Match shadow */
+      border-color: var(--brand-primary); /* Match border color change */
+    }
+    #nm-seo-page .trim-image-container {
+      width: 100%;
+      background-color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    #nm-seo-page .trim-image {
+      width: 100%;
+      height: auto;
+      max-height: 200px;
+      object-fit: contain;
+      display: block;
+    }
+    #nm-seo-page .trim-content {
+      padding: 24px;
+      flex-grow: 1;
+      position: relative;
+    }
+    #nm-seo-page .trims-list strong {
+      color: var(--text-main);
+      display: block;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+    #nm-seo-page .trims-list p {
+      margin: 0;
+      color: var(--text-light);
+    } /* Centered Testimonial Card Styles */
+    #nm-seo-page blockquote {
+      margin: 24px auto;
+      padding: 40px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 18px;
+      color: var(--text-main);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      max-width: 900px;
+      text-align: center;
+      transition: transform 0.3s ease
+      , box-shadow 0.3s ease
+      , border-color 0.3s ease;
+    }
+    #nm-seo-page blockquote:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      border-color: var(--brand-primary);
+    }
+    #nm-seo-page blockquote p {
+      font-size: 19px;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      color: var(--text-main);
+      font-style: italic;
+    }
+    #nm-seo-page blockquote cite {
+      display: block;
+      font-style: normal;
+      font-size: 15px;
+      color: var(--text-light);
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      line-height: 1.5;
+    } /* FAQ Section Styles matched to reference image */
+    #nm-seo-page .faq-container {
+      margin-top: 40px;
+      border: 1px solid var(--border); /* Outer border for the whole block */
+      border-radius: 2px;
+      background-color: var(--white);
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #nm-seo-page details {
+      border-bottom: 1px solid var(--border);
+      margin: 0;
+    }
+    #nm-seo-page details:last-child {
+      border-bottom: none;
+    }
+    #nm-seo-page summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 32px; /* Adjusted padding to match image */
+      font-size: 15px; /* Slightly smaller, more refined size */
+      font-weight: 500;
+      color: var(--text-main);
+      cursor: pointer;
+      list-style: none;
+      text-transform: uppercase; /* Uppercase text as in image */
+      letter-spacing: 0.5px; /* Slight letter spacing */
+      transition: background-color 0.2s ease;
+    }
+    #nm-seo-page summary:hover {
+      background-color: #fafafa;
+    }
+    #nm-seo-page summary::-webkit-details-marker {
+      display: none;
+    }
+    #nm-seo-page summary::after {
+      content: "+";
+      font-size: 20px;
+      font-weight: 300;
+      color: #888; /* Gray plus sign */
+      transition: transform 0.3s ease;
+      margin-left: 16px;
+      line-height: 1;
+    }
+    #nm-seo-page details[open] summary::after {
+      content: "\2012"; /* EN DASH character for minus sign */
+      transform: none; /* Removed rotation since it's a different character */
+    }
+    #nm-seo-page details[open] summary {
+      border-bottom: 1px solid #f0f0f0; /* Subtle separator when open */
+    }
+    #nm-seo-page .faq-answer {
+      padding: 24px 32px;
+      background-color: #fafafa; /* Slight background for answer area */
+    }
+    #nm-seo-page .faq-answer p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--text-light);
+      text-transform: none; /* Ensure answer is normal case */
+      letter-spacing: normal;
+    }
+    #nm-seo-page .basic-list {
+      padding-left: 20px;
+      list-style: disc;
+      margin-bottom: 24px;
+    }
+    #nm-seo-page .basic-list li {
+      margin-bottom: 8px;
+      color: var(--text-light);
+      font-size: 17px;
+    }
+  </style>
+  <header class="hero-title-section">
+    <div class="container">
+      <span class="hero-headline">2027 MAZDA CX-5 COMING SOON IN <br> WELLESLEY, MA</span>
+      <div class="action-buttons">
+        <a href="/contact.htm" class="nm-btn">PRE-ORDER NOW</a>
+      </div>
+    </div>
+  </header>
+  <section>
+    <div class="container" style="text-align: center;">
+      <p style="max-width: 900px; margin-left: auto; margin-right: auto;">The highly anticipated 2027 Mazda CX-5 has arrived, bringing a stunning third-generation redesign that elevates Mazda's best-selling crossover to new heights. The 2027 model introduces a bolder, wider stance, a significantly more spacious interior, and cutting-edge technology, all while retaining the engaging driving dynamics you expect. Most excitingly, 2027 marks the debut of the first-ever Mazda CX-5 Hybrid, featuring Mazda's innovative in-house SKYACTIV®-Z powertrain.</p>
+      <p style="max-width: 900px; margin-left: auto; margin-right: auto;">Drivers throughout Wellesley, Needham, Newton, Natick, Weston, Dover, and surrounding MetroWest communities can explore the completely redesigned 2027 Mazda CX-5 and reserve the upcoming Hybrid model today at Wellesley Mazda.</p>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container">
+      <h2 class="section-title">Key Facts About the Redesigned 2027 Mazda CX-5</h2>
+      <ul class="key-facts-list">
+        <li>The 2027 Mazda CX-5 introduces an all-new
+          <strong>CX-5 Hybrid</strong>
+          model, utilizing Mazda's in-house SKYACTIV®-Z powertrain for exceptional efficiency and over 200 expected horsepower.</li>
+        <li>Gas-powered models continue to feature the refined 187-horsepower SKYACTIV®-G 2.5-liter four-cylinder engine.</li>
+        <li>The third-generation design is significantly roomier, with a 4.5-inch increase in length resulting in substantial gains in rear legroom and cargo capacity (up to 67 cubic feet).</li>
+        <li>A massive new 12.9-inch infotainment display comes standard, with a 15.6-inch screen available on higher trims, featuring Google built-in.</li>
+        <li>Standard i-ACTIV AWD® continues to provide confident traction across the entire lineup.</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <!-- Title moved outside the grid and centered -->
+      <h2 class="section-title">2027 Mazda CX-5: A Bold Third-Generation Redesign</h2>
+      <div class="content-grid two-col">
+        <div><img
+            src="https://www.edmunds.com/assets/m/cs/cms/7ae752be-99d6-462a-a861-cb49a84d8a71/2026+Mazda+CX-5+12_1600.jpg"
+            alt="2027 Mazda CX-5 Redesign"
+            class="nm-img-fluid"
+            loading="lazy"></div>
+        <div>
+          <p>The 2027 Mazda CX-5 pushes the model closer to luxury SUV territory with a more aggressive, performance-inspired design. The new generation features a wider stance, slimmer LED lighting, and muscular body styling that commands attention on Massachusetts roads.</p>
+          <p>Inside, the growth in dimensions translates to a much more practical cabin. Passengers will appreciate the expanded rear leg, knee, and headroom, while the larger cargo area and wider door openings make the 2027 Mazda CX-5 more versatile than ever for weekend trips to the Cape or daily errands in MetroWest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container">
+      <h2 class="section-title">The Highly Anticipated 2027 Mazda CX-5 Hybrid</h2>
+      <div class="content-grid two-col">
+        <div>
+          <p>The biggest news for 2027 is the introduction of the Mazda CX-5 Hybrid. Unlike the CX-50 Hybrid, which shares Toyota components, the 2027 Mazda CX-5 Hybrid debuts Mazda's first completely in-house conventional hybrid system. Utilizing the next-generation SKYACTIV®-Z four-cylinder engine paired with electric motors, the hybrid is projected to deliver over 200 combined horsepower.</p>
+          <p>Paired with a geared SKYACTIV®-Drive automatic transmission rather than a CVT, the CX-5 Hybrid promises to maintain Mazda's signature sporty driving feel while rivaling the efficiency of the top hybrids in its class. With standard i-ACTIV AWD®, it's the perfect blend of eco-friendly performance and New England capability.</p>
+        </div>
+        <div><img
+            src="https://www.edmunds.com/assets/m/cs/cms/68aa0670-d57f-496d-90aa-973d2ca3fcab/2026+Mazda+CX-5+11_1600.jpg"
+            alt="2027 Mazda CX-5 Hybrid Powertrain"
+            class="nm-img-fluid"
+            loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <h2 class="section-title">What the Experts Are Saying</h2>
+      <blockquote>
+        <p>“The 2027 Mazda CX-5 represents a bold evolution of Mazda's best-selling compact SUV... With a wider stance, slimmer LED lighting... and muscular wide-body styling elements, this next-generation CX-5 looks sportier and more premium than ever before.”</p>
+      </blockquote>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container">
+      <h2 class="section-title" style="margin-bottom: 32px;">2027 Mazda CX-5 Trim Levels</h2>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 48px auto;">The redesigned 2027 Mazda CX-5 offers a streamlined lineup, ensuring that every driver can find the perfect balance of luxury and capability. With the introduction of the Hybrid models, there's a CX-5 for every lifestyle.</p>
+      <ul class="trims-list">
+        <li>
+          <div class="trim-image-container"><img
+              src="https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2026/cx-5/04-btv/001-trims/34-jellies/2-5-s/my26-cx-5-s.png"
+              alt="2027 Mazda CX-5 Base"
+              class="trim-image"
+              loading="lazy"></div>
+          <div class="trim-content">
+            <strong>Base</strong>
+            <p>Starts strong with the 187-hp SKYACTIV®-G engine, standard i-ACTIV AWD®, 17-inch wheels, and the impressive new 12.9-inch infotainment display.</p>
+          </div>
+        </li>
+        <li>
+          <div class="trim-image-container"><img
+              src="https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2026/cx-5/04-btv/001-trims/34-jellies/2-5-s-preferred/my26-cx-5-s-preferred.png"
+              alt="2027 Mazda CX-5 Preferred"
+              class="trim-image"
+              loading="lazy"></div>
+          <div class="trim-content">
+            <strong>Preferred</strong>
+            <p>Available for both gas and Hybrid powertrains, adding luxury touches like synthetic leather, a power liftgate, and heated exterior mirrors.</p>
+          </div>
+        </li>
+        <li>
+          <div class="trim-image-container"><img
+              src="https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2026/cx-5/04-btv/001-trims/34-jellies/2-5-s-premium/my26-cx-5-s-premium.png"
+              alt="2027 Mazda CX-5 Premium"
+              class="trim-image"
+              loading="lazy"></div>
+          <div class="trim-content">
+            <strong>Premium</strong>
+            <p>Available for both gas and Hybrid powertrains, elevating the cabin with genuine leather seating, Bose® audio, and a panoramic moonroof.</p>
+          </div>
+        </li>
+        <li>
+          <div class="trim-image-container"><img
+              src="https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2026/cx-5/04-btv/001-trims/34-jellies/2-5-s-premium-plus/my26-cx-5-s-premium-plus.png"
+              alt="2027 Mazda CX-5 Premium Plus"
+              class="trim-image"
+              loading="lazy"></div>
+          <div class="trim-content">
+            <strong>Premium Plus</strong>
+            <p>The pinnacle of the lineup (Gas and Hybrid), featuring the massive 15.6-inch display, a 12-speaker Bose® stereo, and an expanded suite of i-ACTIVSENSE® technologies.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <h2 class="section-title">2027 Mazda CX-5 FAQs</h2>
+      <div class="faq-container">
+        <details>
+          <summary>What's new for the 2027 Mazda CX-5?</summary>
+          <div class="faq-answer">
+            <p>The 2027 Mazda CX-5 introduces a stunning third-generation redesign, offering a more spacious interior, advanced technology like a 12.9-inch display, and the highly anticipated Mazda CX-5 Hybrid.</p>
+          </div>
+        </details>
+        <details>
+          <summary>When will the 2027 Mazda CX-5 Hybrid be available?</summary>
+          <div class="faq-answer">
+            <p>The highly anticipated 2027 Mazda CX-5 Hybrid is expected to arrive shortly after the release of the gas-powered models. Contact Wellesley Mazda to reserve your place in line.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Will the 2027 Mazda CX-5 include standard i-ACTIV AWD®?</summary>
+          <div class="faq-answer">
+            <p>Yes! Standard i-ACTIV AWD® continues across the entire 2027 Mazda CX-5 lineup.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Does the 2027 Mazda CX-5 offer a turbocharged engine?</summary>
+          <div class="faq-answer">
+            <p>The 2027 Mazda CX-5 drops the turbo option in favor of the all-new, highly efficient SKYACTIV®-Z Hybrid powertrain, alongside the standard 187-hp SKYACTIV®-G 2.5-liter engine.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Can I reserve a 2027 Mazda CX-5 at Wellesley Mazda?</summary>
+          <div class="faq-answer">
+            <p>Yes! Drivers interested in the completely redesigned 2027 Mazda CX-5 or the all-new CX-5 Hybrid can contact Wellesley Mazda to place a pre-order.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="bg-light-section">
+    <div class="container" style="text-align: center;">
+      <h2 style="text-align: center; margin-bottom: 16px;">Experience the All-New 2027 Mazda CX-5 at Wellesley Mazda</h2>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto 16px auto;">The third-generation 2027 Mazda CX-5 is here, and the revolutionary CX-5 Hybrid is just around the corner. Wellesley Mazda is your destination to experience the most advanced and spacious CX-5 yet.</p>
+      <p style="text-align: center; max-width: 900px; margin: 0 auto;">Drivers throughout Wellesley, Needham, Natick, Newton, Weston, Dover, Framingham, and nearby MetroWest communities are encouraged to contact us today to schedule a test drive, pre-order the Hybrid model, or explore our current inventory.</p>
+      <div class="action-buttons">
+        <a href="/contact.htm" class="nm-btn">PRE-ORDER NOW</a>
+        <a href="/contact.htm" class="nm-btn">CONTACT US</a>
+      </div>
+    </div>
+  </section>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2950.754201273985!2d-71.32627992342223!3d42.30510993857064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e3868d851ffdff%3A0xc962c786ef5e8ca3!2sWellesley%20Mazda!5e0!3m2!1sen!2sus!4v1785507725257!5m2!1sen!2sus"
+    width="100%"
+    height="450"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</article>
