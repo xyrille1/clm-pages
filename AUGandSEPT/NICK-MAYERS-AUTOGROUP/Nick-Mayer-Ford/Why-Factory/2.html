@@ -1,0 +1,1075 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AutoDealer",
+      "@id": "https://www.nickmayerford.com/#dealership",
+      "name": "Nick Mayer Ford",
+      "url": "https://www.nickmayerford.com/",
+      "telephone": "440-697-3590",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6200 Mayfield Road",
+        "addressLocality": "Mayfield Heights",
+        "addressRegion": "OH",
+        "postalCode": "44124",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.5165,
+        "longitude": -81.4445
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.nickmayerford.com/how-factory-ordering-works.html#webpage",
+      "url": "https://www.nickmayerford.com/how-factory-ordering-works.html",
+      "name": "How Factory Ordering Works at Nick Mayer Ford",
+      "description": "Learn the step-by-step process of placing a factory order for a new Ford vehicle at Nick Mayer Ford in Mayfield Heights, OH.",
+      "isPartOf": {
+        "@id": "https://www.nickmayerford.com/#dealership"
+      },
+      "publisher": {
+        "@id": "https://www.nickmayerford.com/#dealership"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Factory Order a New Ford Vehicle",
+      "description": "A complete 8-stage guide from talking through your build specifications to final home or dealership delivery at Nick Mayer Ford.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Talk through the build",
+          "text": "Discuss your preferences with a Sales Representative and use Ford's Build & Price tool to explore available options and transparent pricing."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Compare your options",
+          "text": "Review quotes and vehicle specifications communicated via phone and email with your Sales Representative."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Commit remotely",
+          "text": "Complete paperwork virtually via e-signatures, review disclosures, and provide your deposit to kick off the build process."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Your price is protected",
+          "text": "Once submitted, your vehicle's price is protected against manufacturer MSRP increases."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Ford assigns a VIN",
+          "text": "Receive notification once your vehicle has entered the build process and is assigned a VIN."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Track your build online",
+          "text": "Monitor progress online alongside your Sales Representative as the build takes approximately 4 to 6 months."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "The call before it lands",
+          "text": "A General Manager calls when your vehicle is 7–10 days away to finalize trade-ins, delivery options, and financing paperwork."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Delivery day",
+          "text": "Your vehicle arrives at Nick Mayer Ford, undergoes a consumer-ready inspection and prep, and is handed over or shipped to your door."
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+	.fo-page {
+		/* ---- colour ---- */
+		--fo-navy: #0c3470; --fo-navy-deep: #082550; --fo-navy-tint: #f2f5fa; --fo-blue: #257aa7; --fo-blue-dark: #1d5f82; --fo-accent: #2d96cd; --fo-amber: #f7b245; --fo-amber-dark: #e09a29; --fo-ink: #333333; --fo-muted: #5f6875; --fo-line: #dfe4ec; --fo-line-soft: #edf0f6; --fo-white: #ffffff;
+		/* ---- type scale: six steps, px only ---- */
+		--fo-t-xs: 12px;/* uppercase micro-labels     */
+		--fo-t-sm: 14px;/* secondary / meta           */
+		--fo-t-md: 16px;/* body copy (default)        */
+		--fo-t-lg: 18px;/* lede, h3, card + FAQ titles*/
+		--fo-t-h2: clamp(21px, 18px + 0.85vw, 27px); --fo-t-h1: clamp(28px, 23px + 1.30vw, 40px);
+		/* ---- spacing (4/8 rhythm) ---- */
+		--fo-1: 4px; --fo-2: 8px; --fo-3: 12px; --fo-4: 16px; --fo-5: 24px; --fo-6: 32px; --fo-7: 48px; --fo-8: 64px; --fo-9: 80px;
+		/* ---- shape ---- */
+		--fo-r-sm: 6px; --fo-r-md: 10px; --fo-r-pill: 999px; --fo-shadow: 0 1px 2px rgba(12, 52, 112, .06), 0 4px 16px rgba(12, 52, 112, .07);
+		/* ---- motion ---- */
+		--fo-ease: cubic-bezier(.2, .7, .3, 1); --fo-dur: 180ms;
+		/* ---- scrollbar width, measured at runtime (see page script) ---- */
+		--fo-sbw: 0px; margin: 0; padding: 0 0 var(--fo-9); font-family: inherit; font-size: var(--fo-t-md); line-height: 1.7; color: var(--fo-ink);
+	}
+	
+	.fo-page *,
+	.fo-page *::before,
+	.fo-page *::after {
+		box-sizing: border-box;
+	}
+	/* ---- full-bleed: escape the CMS content column, edge to edge ----
+   Scoped with .fo-page so the negative margins beat `.fo-section { margin: 0 0 X }`,
+   which is declared later and would otherwise reset margin-left back to 0 and
+   leave the band correctly sized but wrongly positioned. */
+	
+	.fo-page .fo-hero,
+	.fo-page .fo-section--tint,
+	.fo-page .fo-cta {
+		width: calc(100vw - var(--fo-sbw)); margin-left: calc(50% - (100vw - var(--fo-sbw)) / 2); margin-right: calc(50% - (100vw - var(--fo-sbw)) / 2);
+	}
+	/* The readable column inside every band. */
+	
+	.fo-wrap {
+		max-width: 1180px; margin-left: auto; margin-right: auto; padding-left: 16px; padding-right: 16px;
+	}
+	
+	@media (min-width: 640px) {
+		.fo-wrap {
+			padding-left: 24px; padding-right: 24px;
+		}
+	}
+	
+	@media (min-width: 1024px) {
+		.fo-wrap {
+			padding-left: 32px; padding-right: 32px;
+		}
+	}
+	
+	.fo-page p,
+	.fo-page ul,
+	.fo-page ol,
+	.fo-page dl,
+	.fo-page figure {
+		margin: 0 0 var(--fo-4);
+	}
+	
+	.fo-page h1,
+	.fo-page h2,
+	.fo-page h3,
+	.fo-page h4 {
+		font-family: inherit; color: var(--fo-navy); margin: 0; line-height: 1.2; font-weight: 700;
+	}
+	
+	.fo-page img {
+		max-width: 100%; height: auto; display: block;
+	}
+	
+	.fo-page svg {
+		display: inline-block; flex: none;
+	}
+	
+	.fo-page strong,
+	.fo-page b {
+		font-weight: 700; color: var(--fo-navy);
+	}
+	
+	.fo-page em {
+		font-style: italic;
+	}
+	/* Links: #2d96cd fails AA at body size, so body links use navy + underline.
+   Accent is reserved for rules, large text and dark surfaces. */
+	
+	.fo-page a {
+		color: var(--fo-navy); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; text-decoration-color: rgba(37, 122, 167, .5); transition: color var(--fo-dur) var(--fo-ease), text-decoration-color var(--fo-dur) var(--fo-ease);
+	}
+	
+	.fo-page a:hover {
+		color: var(--fo-blue); text-decoration-color: currentColor;
+	}
+	
+	.fo-page a:focus-visible,
+	.fo-page summary:focus-visible {
+		outline: 3px solid var(--fo-accent); outline-offset: 3px; border-radius: var(--fo-r-sm);
+	}
+	/* ============================================================================
+   1. HERO
+   ========================================================================== */
+	
+	.fo-hero {
+		background: var(--fo-navy); background-image: radial-gradient(120% 140% at 100% 0%, rgba(45, 150, 205, .26) 0%, rgba(45, 150, 205, 0) 55%), linear-gradient(180deg, var(--fo-navy) 0%, var(--fo-navy-deep) 100%); color: var(--fo-white); padding: var(--fo-7) 0; margin-bottom: var(--fo-8);
+	}
+	
+	@media (min-width: 768px) {
+		.fo-hero {
+			padding: var(--fo-8) 0;
+		}
+	}
+	
+	.fo-hero__grid {
+		display: grid; gap: var(--fo-6); align-items: center;
+	}
+	
+	@media (min-width: 900px) {
+		.fo-hero--split .fo-hero__grid {
+			grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: var(--fo-7);
+		}
+	}
+	
+	.fo-hero h1,
+	.fo-hero h2 {
+		color: var(--fo-white);
+	}
+	
+	.fo-page .fo-hero__title {
+		font-size: var(--fo-t-h1); line-height: 1.22; margin-bottom: var(--fo-5); text-wrap: balance;
+	}
+	
+	.fo-hero__lede {
+		font-size: var(--fo-t-lg); line-height: 1.6; color: rgba(255, 255, 255, .88); max-width: 54ch; margin-bottom: var(--fo-6);
+	}
+	
+	.fo-hero__media {
+		margin: 0;
+	}
+	
+	.fo-hero__media img {
+		width: 100%; border-radius: var(--fo-r-md); box-shadow: 0 18px 40px rgba(0, 0, 0, .3);
+	}
+	
+	.fo-hero__media figcaption {
+		margin-top: var(--fo-3); font-size: var(--fo-t-xs); letter-spacing: .06em; text-transform: uppercase; color: rgba(255, 255, 255, .62); line-height: 1.5;
+	}
+	/* proof row: a quiet footnote at the bottom of the hero, centred on one line */
+	
+	.fo-hero__proof {
+		display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--fo-2) var(--fo-6); list-style: none; margin: var(--fo-6) 0 0; padding: var(--fo-5) 0 0; border-top: 1px solid rgba(255, 255, 255, .14);
+	}
+	
+	.fo-hero__proof li {
+		display: inline-flex; align-items: center; gap: var(--fo-2); margin: 0; font-size: var(--fo-t-sm); font-weight: 400; color: rgba(255, 255, 255, .7); line-height: 1.5;
+	}
+	
+	.fo-hero__proof svg {
+		width: 16px; height: 16px; stroke: rgba(247, 178, 69, .8);
+	}
+	/* eyebrow / kicker */
+	
+	.fo-eyebrow {
+		display: inline-block; font-size: var(--fo-t-xs); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--fo-amber); margin-bottom: var(--fo-3);
+	}
+	/* --fo-blue is 4.35:1 on the tint surface and fails AA, so the light-surface
+   eyebrow uses the darker blue (6.4:1). */
+	
+	.fo-eyebrow--dark {
+		color: var(--fo-blue-dark);
+	}
+	/* ============================================================================
+   2. BUTTONS  -  amber pill on navy, blue on white. 48px targets.
+   ========================================================================== */
+	
+	.fo-actions {
+		display: flex; flex-wrap: wrap; gap: var(--fo-3);
+	}
+	
+	.fo-btn {
+		display: inline-flex; align-items: center; justify-content: center; gap: var(--fo-2); min-height: 48px; padding: 12px 24px; border: 2px solid transparent; border-radius: var(--fo-r-pill); font-family: inherit; font-size: var(--fo-t-md); font-weight: 700; letter-spacing: .01em; text-align: center; text-decoration: none; cursor: pointer; transition: background-color var(--fo-dur) var(--fo-ease), border-color var(--fo-dur) var(--fo-ease), color var(--fo-dur) var(--fo-ease);
+	}
+	
+	.fo-btn svg {
+		width: 18px; height: 18px;
+	}
+	/* Scoped with .fo-page so these win over the generic .fo-page a colour. */
+	
+	.fo-page .fo-btn--primary {
+		background: var(--fo-amber); border-color: var(--fo-amber); color: var(--fo-navy);
+	}
+	
+	.fo-page .fo-btn--primary:hover {
+		background: var(--fo-amber-dark); border-color: var(--fo-amber-dark); color: var(--fo-navy);
+	}
+	
+	.fo-page .fo-btn--ghost {
+		background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .72); color: var(--fo-white);
+	}
+	
+	.fo-page .fo-btn--ghost:hover {
+		background: rgba(255, 255, 255, .16); border-color: var(--fo-white); color: var(--fo-white);
+	}
+	
+	.fo-page .fo-btn--blue {
+		background: var(--fo-blue); border-color: var(--fo-blue); color: var(--fo-white);
+	}
+	
+	.fo-page .fo-btn--blue:hover {
+		background: var(--fo-blue-dark); border-color: var(--fo-blue-dark); color: var(--fo-white);
+	}
+	
+	.fo-page a.fo-btn {
+		text-decoration: none;
+	}
+	/* ============================================================================
+   3. SECTIONS & HEADINGS
+   ========================================================================== */
+	
+	.fo-section {
+		margin: 0 0 var(--fo-9); scroll-margin-top: 90px;
+	}
+	
+	.fo-section:last-child {
+		margin-bottom: 0;
+	}
+	
+	.fo-section--tint {
+		background: var(--fo-navy-tint); border-top: 1px solid var(--fo-line-soft); border-bottom: 1px solid var(--fo-line-soft); padding: var(--fo-8) 0;
+	}
+	
+	.fo-page .fo-h2 {
+		font-size: var(--fo-t-h2); margin-bottom: var(--fo-4); text-wrap: balance;
+	}
+	
+	.fo-page .fo-h3 {
+		font-size: var(--fo-t-lg); margin-bottom: var(--fo-2);
+	}
+	/* short amber rule under a heading - the homepage's signature detail */
+	
+	.fo-rule {
+		display: block; width: 52px; height: 4px; border-radius: 2px; background: var(--fo-amber); margin: 14px 0 var(--fo-5);
+	}
+	
+	.fo-lede {
+		font-size: var(--fo-t-lg); line-height: 1.6; color: var(--fo-muted); max-width: 58ch; margin-bottom: var(--fo-6);
+	}
+	/* readable measure - the single biggest fix vs. the old pages */
+	
+	.fo-prose {
+		max-width: 68ch;
+	}
+	
+	.fo-prose > p {
+		margin-bottom: var(--fo-4);
+	}
+	
+	.fo-prose > ul,
+	.fo-prose > ol {
+		padding-left: 1.35em; margin-bottom: var(--fo-4);
+	}
+	
+	.fo-prose li {
+		margin-bottom: var(--fo-2);
+	}
+	
+	.fo-prose li::marker {
+		color: var(--fo-blue); font-weight: 700;
+	}
+	/* inline emphasised term - replaces the old .highlight-term, which was used
+   on three pages but never actually defined */
+	
+	.fo-key {
+		font-weight: 700; color: var(--fo-navy); box-shadow: inset 0 -0.45em 0 rgba(247, 178, 69, .32);
+	}
+	/* ============================================================================
+   4. CARDS
+   ========================================================================== */
+	
+	.fo-grid {
+		display: grid; gap: var(--fo-4);
+	}
+	
+	@media (min-width: 640px) {
+		.fo-grid--2 {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+	
+	@media (min-width: 900px) {
+		.fo-grid--3 {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+	}
+	
+	@media (min-width: 640px) and (max-width: 899px) {
+		.fo-grid--3 {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+	
+	.fo-card {
+		background: var(--fo-white); border: 1px solid var(--fo-line); border-radius: var(--fo-r-md); padding: var(--fo-5); transition: box-shadow var(--fo-dur) var(--fo-ease), border-color var(--fo-dur) var(--fo-ease);
+	}
+	
+	.fo-card:hover {
+		border-color: #c9d3e4; box-shadow: var(--fo-shadow);
+	}
+	
+	.fo-card__icon {
+		display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: var(--fo-r-md); background: var(--fo-navy-tint); margin-bottom: var(--fo-4);
+	}
+	
+	.fo-card__icon svg {
+		width: 21px; height: 21px; stroke: var(--fo-navy);
+	}
+	
+	.fo-card p {
+		color: var(--fo-ink); margin: 0; font-size: var(--fo-t-md); line-height: 1.65;
+	}
+	
+	.fo-card p + p {
+		margin-top: var(--fo-3);
+	}
+	/* ============================================================================
+   5. NUMBERED STEPS
+   ========================================================================== */
+	
+	.fo-steps {
+		list-style: none; padding: 0; margin: 0; counter-reset: fostep;
+	}
+	
+	.fo-steps > li {
+		counter-increment: fostep; display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: var(--fo-4); padding: var(--fo-5) 0; border-top: 1px solid var(--fo-line); margin: 0;
+	}
+	
+	.fo-steps > li:first-child {
+		border-top: 0; padding-top: 0;
+	}
+	
+	.fo-steps > li::before {
+		content: counter(fostep, decimal-leading-zero); font-size: var(--fo-t-lg); font-weight: 700; line-height: 1.55; color: var(--fo-blue); font-variant-numeric: tabular-nums;
+	}
+	
+	.fo-steps__label {
+		display: block; font-size: var(--fo-t-xs); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--fo-muted); margin-bottom: var(--fo-2);
+	}
+	
+	.fo-steps p {
+		margin: 0; font-size: var(--fo-t-md); max-width: 68ch;
+	}
+	
+	.fo-steps p + p {
+		margin-top: var(--fo-3);
+	}
+	/* ============================================================================
+   6. TIMELINE  -  order status tracker
+   ========================================================================== */
+	
+	.fo-timeline {
+		list-style: none; padding: 0; margin: 0;
+	}
+	
+	.fo-timeline > li {
+		position: relative; padding: 0 0 var(--fo-6) 42px; margin: 0;
+	}
+	
+	.fo-timeline > li::before {
+		/* connector */
+		content: ""; position: absolute; left: 13px; top: 22px; bottom: -6px; width: 2px; background: var(--fo-line);
+	}
+	
+	.fo-timeline > li:last-child {
+		padding-bottom: 0;
+	}
+	
+	.fo-timeline > li:last-child::before {
+		display: none;
+	}
+	
+	.fo-timeline > li::after {
+		/* node */
+		content: ""; position: absolute; left: 6px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--fo-white); border: 4px solid var(--fo-blue); box-shadow: 0 0 0 4px var(--fo-navy-tint);
+	}
+	
+	.fo-timeline > li.is-final::after {
+		border-color: var(--fo-amber);
+	}
+	
+	.fo-timeline__stage {
+		display: block; font-size: var(--fo-t-xs); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--fo-muted); margin-bottom: var(--fo-1);
+	}
+	
+	.fo-timeline__title {
+		display: block; font-size: var(--fo-t-lg); font-weight: 700; color: var(--fo-navy); margin-bottom: var(--fo-2); line-height: 1.35;
+	}
+	
+	.fo-timeline p {
+		margin: 0; font-size: var(--fo-t-md); max-width: 64ch;
+	}
+	/* ============================================================================
+   7. TABLES  -  navy header, stacks into cards below 768px
+   ========================================================================== */
+	
+	.fo-tablewrap {
+		margin: 0 0 var(--fo-5);
+	}
+	
+	.fo-tablecap {
+		font-size: var(--fo-t-xs); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--fo-muted); margin-bottom: var(--fo-3);
+	}
+	
+	.fo-table {
+		width: 100%; border-collapse: collapse; border: 1px solid var(--fo-line); border-radius: var(--fo-r-md); overflow: hidden; font-size: var(--fo-t-md);
+	}
+	
+	.fo-table thead th {
+		background: var(--fo-navy); color: var(--fo-white); font-size: var(--fo-t-xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; text-align: left; padding: 14px 16px;
+	}
+	
+	.fo-table td,
+	.fo-table th[scope="row"] {
+		padding: 14px 16px; border-top: 1px solid var(--fo-line); vertical-align: top; text-align: left; line-height: 1.6;
+	}
+	
+	.fo-table th[scope="row"] {
+		font-weight: 700; color: var(--fo-navy);
+	}
+	
+	.fo-table tbody tr:nth-child(even) {
+		background: #fafbfd;
+	}
+	
+	@media (max-width: 767px) {
+		.fo-table,
+		.fo-table tbody,
+		.fo-table tr,
+		.fo-table td,
+		.fo-table th {
+			display: block; width: 100%;
+		}
+		.fo-table thead {
+			position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+		}
+		.fo-table tbody tr {
+			border: 1px solid var(--fo-line); border-radius: var(--fo-r-md); margin-bottom: var(--fo-3); background: var(--fo-white);
+		}
+		.fo-table tbody tr:nth-child(even) {
+			background: var(--fo-white);
+		}
+		.fo-table td,
+		.fo-table th[scope="row"] {
+			border-top: 0; padding: 12px 16px;
+		}
+		.fo-table th[scope="row"] {
+			background: var(--fo-navy-tint); border-radius: var(--fo-r-md) var(--fo-r-md) 0 0; font-size: var(--fo-t-sm); letter-spacing: .06em; text-transform: uppercase;
+		}
+		.fo-table td::before {
+			content: attr(data-label); display: block; font-size: var(--fo-t-xs); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--fo-muted); margin-bottom: 2px;
+		}
+	}
+	/* ============================================================================
+   8. CALLOUT / NOTE
+   ========================================================================== */
+	
+	.fo-note {
+		display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: var(--fo-3); background: var(--fo-navy-tint); border-left: 4px solid var(--fo-blue); border-radius: 0 var(--fo-r-md) var(--fo-r-md) 0; padding: var(--fo-4) var(--fo-5); margin: 0 0 var(--fo-5); max-width: 72ch;
+	}
+	
+	.fo-note svg {
+		width: 19px; height: 19px; stroke: var(--fo-blue); margin-top: 3px;
+	}
+	
+	.fo-note p {
+		margin: 0; font-size: var(--fo-t-md);
+	}
+	
+	.fo-note p + p {
+		margin-top: var(--fo-2);
+	}
+	
+	.fo-note--amber {
+		border-left-color: var(--fo-amber); background: #fdf7ec;
+	}
+	
+	.fo-note--amber svg {
+		stroke: var(--fo-amber-dark);
+	}
+	
+	.fo-section--tint .fo-note {
+		background: var(--fo-white);
+	}
+	/* ============================================================================
+   9. FAQ ACCORDION
+   ========================================================================== */
+	
+	.fo-faq {
+		display: grid; gap: var(--fo-3); margin: 0;
+	}
+	
+	.fo-faq details {
+		border: 1px solid var(--fo-line); border-radius: var(--fo-r-md); background: var(--fo-white); transition: border-color var(--fo-dur) var(--fo-ease), box-shadow var(--fo-dur) var(--fo-ease);
+	}
+	
+	.fo-faq details[open] {
+		border-color: #c3d0e6; box-shadow: var(--fo-shadow);
+	}
+	
+	.fo-faq summary {
+		display: flex; align-items: center; justify-content: space-between; gap: var(--fo-4); min-height: 56px; padding: var(--fo-4) var(--fo-5); cursor: pointer; list-style: none; font-size: var(--fo-t-lg); font-weight: 700; color: var(--fo-navy); line-height: 1.4;
+	}
+	
+	.fo-faq summary::-webkit-details-marker {
+		display: none;
+	}
+	
+	.fo-faq summary:hover {
+		color: var(--fo-blue);
+	}
+	
+	.fo-faq__chev {
+		flex: none; width: 22px; height: 22px; stroke: var(--fo-blue); stroke-width: 2.25; transition: transform var(--fo-dur) var(--fo-ease);
+	}
+	
+	.fo-faq details[open] .fo-faq__chev {
+		transform: rotate(180deg);
+	}
+	
+	.fo-faq__body {
+		padding: 0 var(--fo-5) var(--fo-5);
+	}
+	
+	.fo-faq__body p {
+		margin: 0; font-size: var(--fo-t-md); max-width: 66ch; color: var(--fo-ink);
+	}
+	
+	.fo-faq__body p + p {
+		margin-top: var(--fo-3);
+	}
+	/* ============================================================================
+   10. GLOSSARY  -  jump nav + definition list
+   ========================================================================== */
+	
+	.fo-jump {
+		display: flex; flex-wrap: wrap; gap: var(--fo-2); list-style: none; padding: 0; margin: 0 0 var(--fo-6);
+	}
+	
+	.fo-jump li {
+		margin: 0;
+	}
+	
+	.fo-jump a {
+		display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; border: 1px solid var(--fo-line); border-radius: var(--fo-r-pill); background: var(--fo-white); font-size: var(--fo-t-sm); font-weight: 700; letter-spacing: .01em; color: var(--fo-navy); text-decoration: none; transition: background-color var(--fo-dur) var(--fo-ease), border-color var(--fo-dur) var(--fo-ease), color var(--fo-dur) var(--fo-ease);
+	}
+	
+	.fo-jump a:hover {
+		background: var(--fo-navy); border-color: var(--fo-navy); color: var(--fo-white);
+	}
+	
+	.fo-terms {
+		margin: 0;
+	}
+	
+	.fo-terms > div {
+		padding: var(--fo-5) 0; border-top: 1px solid var(--fo-line);
+	}
+	
+	.fo-terms > div:first-child {
+		border-top: 0; padding-top: 0;
+	}
+	
+	.fo-terms dt {
+		font-size: var(--fo-t-xs); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--fo-muted); margin-bottom: var(--fo-2);
+	}
+	
+	.fo-terms dd {
+		margin: 0; font-size: var(--fo-t-md); line-height: 1.7; max-width: 68ch;
+	}
+	/* ============================================================================
+   11. MEDIA FIGURE
+   ========================================================================== */
+	
+	.fo-figure {
+		margin: 0 0 var(--fo-6);
+	}
+	
+	.fo-figure img {
+		width: 100%; border-radius: var(--fo-r-md); border: 1px solid var(--fo-line); background: var(--fo-navy-tint);
+	}
+	
+	.fo-figure figcaption {
+		margin-top: var(--fo-3); font-size: var(--fo-t-xs); letter-spacing: .06em; text-transform: uppercase; color: var(--fo-muted); line-height: 1.5;
+	}
+	/* ============================================================================
+   12. RELATED PAGES  -  at most 3 next steps, never a sitemap
+   ========================================================================== */
+	
+	.fo-related__list {
+		display: grid; gap: var(--fo-3); list-style: none; padding: 0; margin: 0;
+	}
+	
+	@media (min-width: 700px) {
+		.fo-related__list {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+	}
+	
+	.fo-related__list li {
+		margin: 0; display: flex;
+	}
+	
+	.fo-page .fo-related__card {
+		display: flex; flex-direction: column; gap: var(--fo-2); width: 100%; padding: var(--fo-5); border: 1px solid var(--fo-line); border-radius: var(--fo-r-md); background: var(--fo-white); text-decoration: none; color: var(--fo-navy); transition: border-color var(--fo-dur) var(--fo-ease), box-shadow var(--fo-dur) var(--fo-ease);
+	}
+	
+	.fo-page .fo-related__card:hover {
+		border-color: var(--fo-blue); box-shadow: var(--fo-shadow);
+	}
+	
+	.fo-related__title {
+		display: flex; align-items: center; justify-content: space-between; gap: var(--fo-3); font-size: var(--fo-t-lg); font-weight: 700; letter-spacing: .01em; color: var(--fo-navy); line-height: 1.35;
+	}
+	
+	.fo-related__title svg {
+		width: 18px; height: 18px; stroke: var(--fo-blue);
+	}
+	
+	.fo-page .fo-related__card p {
+		margin: 0; font-size: var(--fo-t-sm); color: var(--fo-muted); line-height: 1.6;
+	}
+	/* ============================================================================
+   13. CLOSING CTA
+   ========================================================================== */
+	
+	.fo-cta {
+		background: var(--fo-navy); background-image: radial-gradient(100% 160% at 0% 100%, rgba(45, 150, 205, .28) 0%, rgba(45, 150, 205, 0) 60%), linear-gradient(180deg, var(--fo-navy-deep) 0%, var(--fo-navy) 100%); color: var(--fo-white); padding: var(--fo-8) 0; text-align: center;
+	}
+	
+	.fo-cta h2 {
+		color: var(--fo-white); font-size: var(--fo-t-h2); margin-bottom: var(--fo-3); text-wrap: balance;
+	}
+	
+	.fo-cta p {
+		color: rgba(255, 255, 255, .88); max-width: 54ch; margin: 0 auto var(--fo-6); font-size: var(--fo-t-lg); line-height: 1.6;
+	}
+	
+	.fo-cta .fo-actions {
+		justify-content: center;
+	}
+	/* ============================================================================
+   14. AUTHORING PLACEHOLDER  -  DELETE BEFORE PUBLISH
+   ========================================================================== */
+	
+	.fo-todo {
+		display: inline; padding: 1px 7px; border: 1px dashed #b45309; border-radius: var(--fo-r-sm); background: #fff4e0; color: #8a4b04; font-size: .9em; font-weight: 700;
+	}
+	/* ============================================================================
+   15. MOTION PREFERENCE / PRINT
+   ========================================================================== */
+	
+	@media (prefers-reduced-motion: reduce) {
+		.fo-page *,
+		.fo-page *: : before, .fo-page *: : after {
+			transition-duration: 1ms; animation-duration: 1ms; scroll-behavior: auto;
+		}
+	}
+	
+	@media print {
+		.fo-hero,
+		.fo-cta {
+			background: none; color: #000; border: 1px solid #999;
+		}
+		.fo-hero h1,
+		.fo-hero h2,
+		.fo-cta h2 {
+			color: #000;
+		}
+		.fo-actions,
+		.fo-jump {
+			display: none;
+		}
+		.fo-faq details {
+			break-inside: avoid;
+		}
+	}
+
+</style>
+<script type="application/ld+json">
+	{ "@context": "https://schema.org", "@type": "WebPage", "name": "How Factory Ordering Works at Nick Mayer Ford", "description": "Learn the step-by-step process of placing a factory order for a new Ford vehicle at Nick Mayer Ford in Mayfield Heights, OH.", "publisher": { "@type": "AutoDealer", "name": "Nick Mayer Ford", "address": { "@type": "PostalAddress", "streetAddress": "6200 Mayfield Road", "addressLocality": "Mayfield Heights", "addressRegion": "OH", "postalCode": "44124" }, "telephone": "440-697-3590" } }
+</script>
+
+<main class="fo-page">
+
+	<!-- ===================== HERO ===================== -->
+	<section class="fo-hero fo-hero--split">
+		<div class="fo-wrap">
+			<div class="fo-hero__grid">
+				<div>
+					<span class="fo-eyebrow">Factory Order Program</span>
+
+					<h1 class="fo-hero__title">How factory ordering works, start to finish</h1>
+
+					<p class="fo-hero__lede">
+						A ‘Factory Order’ is a vehicle specifically built by Ford Motor Company to your specifications, brought to Nick Mayer Ford, and then delivered to you. Here is every stage of that process, who handles it, and what you will be asked to do.
+					</p>
+
+					<div class="fo-actions">
+						<a href="https://www.nickmayerford.com/starting-your-factory-order.html" class="fo-btn fo-btn--primary">
+              Start Your Factory Order
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+						<a href="https://www.nickmayerford.com/why-factory-order.html" class="fo-btn fo-btn--ghost">
+              Why Factory Order
+            </a>
+					</div>
+				</div>
+
+				<figure class="fo-hero__media">
+					<img src="https://cdn.dlron.us/static/dealer-16980/why-factory-order/how-factory-ordering.jpg?width=1100" srcset="https://cdn.dlron.us/static/dealer-16980/why-factory-order/how-factory-ordering.jpg?width=700 700w,
+                       https://cdn.dlron.us/static/dealer-16980/why-factory-order/how-factory-ordering.jpg?width=1100 1100w,
+                       https://cdn.dlron.us/static/dealer-16980/why-factory-order/how-factory-ordering.jpg?width=1500 1500w" sizes="(min-width: 900px) 510px, (min-width: 640px) calc(100vw - 48px), calc(100vw - 32px)" alt="A Ford Bronco Sport moving down the assembly line at a Ford Motor Company plant" width="2752" height="1536" fetchpriority="high" decoding="async">
+					<figcaption>Ford builds it to your spec, then ships it to Nick Mayer Ford in Mayfield Heights.</figcaption>
+				</figure>
+			</div>
+
+			<ul class="fo-hero__proof">
+				<li>
+					<svg viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<path d="M12 20h9"></path>
+						<path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+					</svg>
+					Signed entirely online
+				</li>
+				<li>
+					<svg viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<rect x="3" y="11" width="18" height="11" rx="2"></rect>
+						<path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+					</svg>
+					Price protected at submission
+				</li>
+				<li>
+					<svg viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<circle cx="12" cy="12" r="9"></circle>
+						<path d="M12 7v5l3 2"></path>
+					</svg>
+					Track your build online
+				</li>
+			</ul>
+		</div>
+	</section>
+
+	<!-- ===================== THE PROCESS ===================== -->
+	<section id="process" class="fo-section">
+		<div class="fo-wrap">
+			<span class="fo-eyebrow fo-eyebrow--dark">The Process</span>
+
+			<h2 class="fo-h2">Here’s how it works</h2>
+			<span class="fo-rule"></span>
+
+			<p class="fo-lede">
+				Eight stages, from the first conversation to the keys in your hand. Your Sales Representative stays with you for all of them.
+			</p>
+
+			<ol class="fo-steps">
+
+				<li>
+					<div>
+						<span class="fo-steps__label">Talk through the build</span>
+
+						<p>
+							First, your <a href="https://www.nickmayerford.com/who-is-on-your-team.html">Sales Representative</a> will ask you a few questions about what you're looking for to help point you in the right direction. You can begin by using the Build &amp; Price tool on Ford's website, where you can see all available options and configurations. You'll receive a transparent quote with our Nick Mayer Ford price compared to the MSRP of the vehicle.
+						</p>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<span class="fo-steps__label">Compare your options</span>
+
+						<p>
+							Your <a href="https://www.nickmayerford.com/who-is-on-your-team.html">Sales Representative</a> will communicate with you via phone &amp; email to ensure your expectations of the process are clear, and that your specifications on the vehicle are being fulfilled. In some instances, it may take a few quotes and comparisons to weigh out all your options, but our team will make it easy for you.
+						</p>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<span class="fo-steps__label">Commit remotely</span>
+
+						<p>
+							<strong>Committing to your order is all done virtually, including signing paperwork, committing to the
+              build specifications, &amp; covering all disclosures.</strong> E-signatures and a deposit will seal your deal, and your build process begins.
+						</p>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<span class="fo-steps__label">Your price is protected</span>
+
+						<p>
+							Once your order is submitted, you are <strong>price-protected</strong> against any increases on the manufacturer's MSRP. At this point, all parties (yourself, Nick Mayer Ford, and Ford Motor Company) have all committed to the vehicle's price, specifications, and who it will be sold to.
+						</p>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<span class="fo-steps__label">Ford assigns a VIN</span>
+
+						<p>
+							<strong>Once your vehicle has begun the build process and is assigned a VIN number, we will let you
+              know.</strong>
+						</p>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<span class="fo-steps__label">The build, and tracking it</span>
+
+						<p>
+							During the build process, both you and your
+							<a href="https://www.nickmayerford.com/who-is-on-your-team.html">Sales Representative</a> can track the progress online. Our team will do their best to provide an estimated date of when your vehicle will be built; builds can take anywhere between 4–6 months, and that is what we see in most cases.
+						</p>
+
+						<p>
+							<a href="https://www.nickmayerford.com/tracking-your-factory-order.html">See every order status stage
+              and what it means →</a>
+						</p>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<span class="fo-steps__label">The call before it lands</span>
+
+						<p>
+							When the vehicle arrives to its last stop before the dealership, one of our
+							<a href="https://www.nickmayerford.com/who-is-on-your-team.html">General Managers</a> will give you a call. Usually, this means your vehicle is about 7–10 days away from arriving at Nick Mayer Ford. By this point, there are a few things we can work on before its arrival:
+						</p>
+
+						<p>
+							You'll discuss the details of any
+							<a href="https://www.nickmayerford.com/deposits-trade-ins-financing-title-and-taxes.html">trade-in
+              value</a> and chosen delivery method, whether you intend to pick it up here in Mayfield Heights or would like it shipped to your home. Then, a
+							<a href="https://www.nickmayerford.com/who-is-on-your-team.html">Finance Director</a> will be in touch to coordinate a virtual meeting with you, where they will discuss all final paperwork such as loans, warranties, and any additional financial products of interest.
+						</p>
+					</div>
+				</li>
+
+				<li>
+					<div>
+						<span class="fo-steps__label">Delivery day</span>
+
+						<p>
+							When your vehicle arrives, our
+							<a href="https://www.nickmayerford.com/who-is-on-your-team.html">Lot Manager</a> will process it for delivery. Once your vehicle is delivered to us, it will go through the process of being “consumer-ready” so it's ready for you. This involves activating features, filling air, gas, and fluids, and inspecting for safety and damage that may have happened in transit.
+						</p>
+
+						<p>
+							If you're planning to have the vehicle shipped directly to you, our <strong>Home Delivery team</strong> will reach out to help coordinate this. By now, you fully own and are insured to the vehicle, and we will connect you with a third party to assist in transporting your customized car or truck right to your door.
+						</p>
+					</div>
+				</li>
+
+			</ol>
+		</div>
+	</section>
+
+	<!-- ===================== DEPOSIT CALLOUT ===================== -->
+	<section id="deposit" class="fo-section fo-section--tint">
+		<div class="fo-wrap">
+			<span class="fo-eyebrow fo-eyebrow--dark">What It Takes To Commit</span>
+
+			<h2 class="fo-h2">The deposit, in one paragraph</h2>
+			<span class="fo-rule"></span>
+
+			<div class="fo-note fo-note--amber">
+				<svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true">
+					<circle cx="12" cy="12" r="10"></circle>
+					<path d="M12 16v-4"></path>
+					<path d="M12 8h.01"></path>
+				</svg>
+				<div>
+
+					<p>
+						<strong>We require a $1,000 non-refundable deposit</strong>, to ensure that each factory order we place is guaranteed to make it to its new home, right here in Mayfield Heights.
+					</p>
+
+					<p>
+						It is not an extra charge. The deposit is applied to the bottom line of your sale price on the buyer's order, acting as part of your down payment.
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ===================== KEEP READING ===================== -->
+	<section aria-labelledby="fo-related-heading" class="fo-section">
+		<div class="fo-wrap">
+			<span class="fo-eyebrow fo-eyebrow--dark">Keep Reading</span>
+
+			<h2 id="fo-related-heading" class="fo-h2">Where to go next</h2>
+			<span class="fo-rule"></span>
+
+			<ul class="fo-related__list">
+				<li>
+					<a href="https://www.nickmayerford.com/starting-your-factory-order.html" class="fo-related__card">
+						<span class="fo-related__title">Starting Your Factory Order<svg viewBox="0 0 24 24" fill="none" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+
+						<p>Build it on Ford's site, send us the spec, and a Sales Representative takes it from there.</p>
+					</a>
+				</li>
+				<li>
+					<a href="https://www.nickmayerford.com/deposits-trade-ins-financing-title-and-taxes.html" class="fo-related__card">
+						<span class="fo-related__title">Deposits, Trade-Ins &amp; Fees<svg viewBox="0 0 24 24" fill="none" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+
+						<p>How the money side works: your deposit, your trade, your lender, and Ohio title and tax.</p>
+					</a>
+				</li>
+				<li>
+					<a href="https://www.nickmayerford.com/tracking-your-factory-order.html" class="fo-related__card">
+						<span class="fo-related__title">Tracking Your Factory Order<svg viewBox="0 0 24 24" fill="none" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+
+						<p>Every stage from Order Confirmed to Delivered to Dealer, and what each one means.</p>
+					</a>
+				</li>
+			</ul>
+		</div>
+	</section>
+
+	<!-- ===================== CLOSING CTA ===================== -->
+	<section class="fo-cta">
+		<div class="fo-wrap">
+			<span class="fo-eyebrow">Ready When You Are</span>
+
+			<h2>Ready to place your factory order?</h2>
+
+			<p>
+				Call our sales team to get started with your Sales Representative today, or send us a build you've already put together on Ford's site.
+			</p>
+			<div class="fo-actions">
+				<a href="https://www.nickmayerford.com/starting-your-factory-order.html" class="fo-btn fo-btn--primary">
+          Start Your Factory Order
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+				<a href="tel:440-697-3590" class="fo-btn fo-btn--ghost">Call 440-697-3590</a>
+			</div>
+		</div>
+	</section>
+
+</main>
+
+<script>
+	(function()
+	{
+		function syncScrollbarWidth()
+		{
+			var sbw = window.innerWidth - document.documentElement.clientWidth;
+			var pages = document.getElementsByClassName('fo-page');
+			for (var i = 0; i < pages.length; i++)
+			{
+				pages[i].style.setProperty('--fo-sbw', (sbw > 0 ? sbw : 0) + 'px');
+			}
+		}
+		syncScrollbarWidth();
+		window.addEventListener('resize', syncScrollbarWidth);
+		window.addEventListener('load', syncScrollbarWidth);
+	})();
+
+</script>

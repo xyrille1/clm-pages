@@ -1,0 +1,371 @@
+<style>
+	/* ==========================================================
+           Base / reset
+           ========================================================== */
+	
+	* {
+		box-sizing: border-box;
+	}
+	
+	body {
+		font-family: inherit;/* Applied brand body font */
+		background-color: #ffffff; color: #333333;/* Brand neutral dark */
+		margin: 0; padding: 2rem 0;/* replaces Tailwind's py-8 on body */
+	}
+	
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-family: inherit;/* Placeholder for Ford Antenna */
+		color: #0c3470;/* Brand navy for headings to match guidelines */
+		margin: 0;
+	}
+	
+	p {
+		margin: 0;
+	}
+	
+	a {
+		color: inherit;
+	}
+	
+	svg {
+		display: inline-block;
+	}
+	
+	.content-area p {
+		line-height: 1.6; margin-bottom: 1rem; font-size: 16px;
+	}
+	
+	.content-area strong {
+		color: #0c3470;/* Emphasize with brand navy instead of pure black */
+	}
+	/* ==========================================================
+           Layout utility classes (replacing Tailwind utilities)
+           ========================================================== */
+	
+	.page-main {
+		max-width: 1140px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem;
+	}
+	
+	@media (min-width: 640px) {
+		.page-main {
+			padding-left: 1.5rem; padding-right: 1.5rem;
+		}
+	}
+	
+	@media (min-width: 1024px) {
+		.page-main {
+			padding-left: 2rem; padding-right: 2rem;
+		}
+	}
+	
+	.page-row {
+		display: flex; flex-direction: column; gap: 2rem;
+	}
+	
+	@media (min-width: 768px) {
+		.page-row {
+			flex-direction: row;
+		}
+	}
+	
+	.flex-1 {
+		flex: 1 1 0%;
+	}
+	
+	.text-center {
+		text-align: center;
+	}
+	
+	.heading-lg {
+		font-size: 2rem;/* text-2xl */
+		line-height: 2rem; font-weight: bold; margin-bottom: 1rem; margin-top: 1.5rem;
+	}
+	
+	.heading-lg.spaced-top {
+		margin-top: 2rem;
+	}
+	
+	.heading-md {
+		font-size: 1.25rem;/* text-xl */
+		line-height: 1.75rem; font-weight: bold; margin-bottom: 1rem;
+	}
+	
+	.heading-md.spaced-top {
+		margin-top: 2rem;
+	}
+	
+	.btn-group {
+		display: flex; flex-direction: column; align-items: center; gap: 1rem; margin-bottom: 3rem;
+	}
+	
+	.image-block {
+		margin-top: 2rem; display: flex; justify-content: center; margin-bottom: 2rem;
+	}
+	
+	.image-block img {
+		max-width: 100%; height: auto; border: 1px solid #777777; border-radius: 4px;
+	}
+	/* ==========================================================
+           Video embed
+           ========================================================== */
+	
+	.video-wrapper-link {
+		display: block; width: 100%; text-decoration: none; margin-bottom: 30px; cursor: pointer;
+	}
+	
+	.video-container {
+		position: relative; padding-bottom: 56.25%;/* 16:9 Aspect Ratio */
+		height: 0; overflow: hidden; background-color: #1a1a1a; border-radius: 8px;
+	}
+	
+	.video-container iframe {
+		position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none;
+	}
+	
+	.video-wrapper-link:hover .video-container::after {
+		content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(255, 255, 255, 0.05); pointer-events: none;
+	}
+	/* ==========================================================
+           Custom Button to match Brand CTA color (#257AA7)
+           ========================================================== */
+	
+	.custom-btn {
+		background-color: #257AA7;/* Brand CTA */
+		color: white; padding: 12px 24px; border-radius: 6px; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; text-align: center; text-decoration: none; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); transition: background-color 0.3s ease; width: 100%; max-width: 300px;
+	}
+	
+	.custom-btn:hover {
+		background-color: #1d5f82;/* Darker shade of CTA blue for hover */
+	}
+	
+	.custom-btn span {
+		flex-grow: 1; text-align: center;
+	}
+	
+	.custom-btn svg {
+		margin-left: 10px; fill: white; width: 20px; height: 20px;
+	}
+	/* Apply Brand Accent to links ONLY within .page-main to avoid overriding CMS */
+	
+	.page-main a:not(.custom-btn):not(.video-wrapper-link) {
+		color: #2d96cd;/* Brand Accent */
+		text-decoration: underline;
+	}
+	
+	.page-main a:not(.custom-btn):not(.video-wrapper-link):hover {
+		color: #1a6b96;/* Darker accent on hover */
+	}
+	/* ==========================================================
+           FAQ / accordion
+           ========================================================== */
+	
+	.accordion-list {
+		display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2.5rem;
+	}
+	
+	.accordion-item {
+		border: 1px solid #777777; border-radius: 8px; padding: 1rem; background-color: #f9fafb; cursor: pointer;
+	}
+	
+	.accordion-item summary {
+		font-weight: bold; display: flex; justify-content: space-between; align-items: center; list-style: none; color: #0c3470;/* Brand navy for FAQ titles */
+	}
+	
+	.accordion-item summary::-webkit-details-marker {
+		display: none;
+	}
+	
+	.accordion-icon {
+		transition: transform 0.3s ease; color: #0c3470; flex-shrink: 0;
+	}
+	
+	.accordion-item[open] .accordion-icon {
+		transform: rotate(180deg);
+	}
+	
+	.accordion-item p {
+		margin-top: 0.75rem; color: #333333; font-size: 15px; line-height: 1.625;
+	}
+
+</style>
+<script type="application/ld+json">
+	{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{ "@type": "Question", "name": "How long does a Ford factory order take?", "acceptedAnswer": { "@type": "Answer", "text": "A Ford factory order placed through Nick Mayer Ford typically takes 6 to 12 weeks from order confirmation to delivery, depending on the model and current production schedules. Ford F-150 and Bronco orders may take longer during high-demand periods. Nick Mayer Ford provides order status updates so you always know where your vehicle is in the build process." } }, { "@type": "Question", "name": "Do I need a deposit to factory order a Ford?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Nick Mayer Ford requires a small, non-refundable deposit to secure your factory order. The deposit locks in your sale price and confirms your commitment to the build. Your Ford Sales Representative will go over the deposit amount when you place your order." } }, { "@type": "Question", "name": "Can I use my Ford A-Plan, X-Plan, or Z-Plan discount on a factory order?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Nick Mayer Ford accepts A-Plan, X-Plan, Z-Plan, and Friends & Family (D-Plan) pricing on factory orders. These Ford employee and partner discount programs can be combined with a factory order for additional savings. Contact Nick Mayer Ford at 440-697-3590 to confirm your plan eligibility." } }, { "@type": "Question", "name": "What Ford models can I factory order?", "acceptedAnswer": { "@type": "Answer", "text": "Nick Mayer Ford can factory order any current Ford model that is available through Ford's ordering system, including the F-150, Super Duty, Bronco, Bronco Sport, Explorer, Expedition, Edge, Mustang, Mustang Mach-E, Maverick, Ranger, and Escape. Some limited-production models like the F-150 Raptor and Bronco Raptor may have restricted order windows." } }, { "@type": "Question", "name": "Is factory ordering cheaper than buying off the lot?", "acceptedAnswer": { "@type": "Answer", "text": "Factory ordering through Nick Mayer Ford is often more affordable than buying a vehicle off a dealer lot, especially during periods of limited inventory when lot prices include market adjustments. Nick Mayer Ford does not add dealer markups to factory-ordered vehicles. You pay the agreed-upon price, and you get exactly the vehicle you configured." } }, { "@type": "Question", "name": "Can I factory order a Ford if I don't live near Mayfield Heights, Ohio?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Nick Mayer Ford works with customers across Ohio and beyond. Remote paperwork and home delivery options are available. Call 440-697-3590 to discuss how Nick Mayer Ford can help you factory order from anywhere." } }] }
+</script>
+
+
+
+<main class="page-main">
+
+	<div class="page-row">
+
+		<div class="flex-1 content-area">
+
+			<!--
+<a href="#" target="_blank" rel="noopener noreferrer" aria-label="Watch video on YouTube" class="video-wrapper-link">
+	<div class="video-container">
+		<iframe src="https://cdn.discordapp.com/attachments/1493552055535538287/1544403298918989874/video-placeholder.png?ex=6a9909e8&is=6a97b868&hm=34bd420de0d8b82b41b48f148e6b240515841093dbac123755ba1ead54aa54d8&" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+	</div>
+</a>
+-->
+
+			<div class="text-center">
+
+				<h2 class="heading-lg">Why Factory Order Your Next Ford at Nick Mayer Ford?</h2>
+
+				<p>
+					At Nick Mayer Ford in Mayfield Heights, Ohio, we help customers factory order their Ford vehicles, built exactly the way you want, shipped directly from the factory to our dealership. Here are the benefits our customers ask about most:
+				</p>
+			</div>
+
+			<p>
+				<strong>Teamwork</strong> - Factory ordering a Ford is a team effort, and Nick Mayer Ford assigns you a dedicated Ford <a href="https://www.nickmayerford.com/who-is-on-your-team.html" style="color: #0c3470; text-decoration: underline;"><strong>Sales Representative</strong></a> from day one. We work with you, not at you, to find the right model, the right trim, and the right options for how you actually drive. No pressure, no upselling packages you don't need. Nick Mayer Ford has a trained team that walks you through every step, from the first build sheet to the day you pick up your keys.
+			</p>
+
+			<p>
+				<strong>Customization</strong> - When you factory order through Nick Mayer Ford, you're not limited to whatever happens to be sitting on a dealer lot. You choose the exact model, trim, color, packages, and options you want, whether that's a Ford F-150 with the specific tow package your boat needs, a Bronco in the exact color you've been eyeing, or an Explorer with third-row seating and a moonroof. Nick Mayer Ford helps you configure your Ford online or over the phone, so you can build it from the comfort of your home.
+			</p>
+
+			<p>
+				<strong>Competitive Pricing</strong> - Nick Mayer Ford prices all factory orders competitively because we know the vehicle is going to you, a committed buyer. Your Ford <a href="https://www.nickmayerford.com/who-is-on-your-team.html" style="color: #0c3470; text-decoration: underline;"><strong>Sales Representative</strong></a> will provide a transparent Nick Mayer Ford price with no hidden fees or surprise add-ons. If you qualify for a Ford A-Plan, X-Plan, Z-Plan, or Friends &amp; Family discount, Nick Mayer Ford honors those programs on factory orders too. You're never stuck paying above MSRP just because inventory is tight in Northeast Ohio.
+			</p>
+
+			<p>
+				<strong>Price Protection</strong> - When you place a factory order at Nick Mayer Ford, your sale price is locked in at the time you order. If Ford raises the MSRP between your order date and delivery, your Nick Mayer Ford price stays the same. Your order agreement combined with a small deposit protects you from price increases, even if the window sticker on your vehicle shows a higher number when it arrives.
+			</p>
+
+			<p>
+				<strong>Convenient Signing &amp; Paperwork</strong> - Nick Mayer Ford offers remote paperwork options for customers who prefer to handle their purchase from home. Whether you're across town in Cleveland or across the state, you can review and sign your purchase agreement and financing documents without a long trip to the dealership. When your Ford arrives, Nick Mayer Ford makes the pickup process quick, most of our factory-order customers are in and out in under an hour.
+			</p>
+
+			<p>
+				<strong>Transparency</strong> - Nick Mayer Ford provides the full price order confirmation from Ford before you commit. You'll see every option, every charge, and the total cost in writing, so you know exactly what youre getting and exactly what you're paying. Nick Mayer Ford also gives you time to review all finance paperwork at your own pace before signing. No surprises in the finance office.
+			</p>
+
+			<p>
+				<strong>Freedom of Finance</strong> - You are not required to finance through Nick Mayer Ford or any specific lender. If you want to use your own bank, credit union, or pay cash, that's completely fine. Nick Mayer Ford does work with multiple lending partners and can offer competitive rates, but the choice is always yours. Factory-order customers also qualify for any current Ford incentives and rebates available at the time of delivery.
+			</p>
+
+			<p>
+				<strong>Home Delivery</strong> - Nick Mayer Ford offers delivery coordination for customers who can't make it to <a href="https://maps.app.goo.gl/u79mZEeBmffN3UF56" target="_blank" rel="noopener noreferrer">6200 Mayfield Road in Mayfield Heights, Ohio</a>. We can arrange to bring your factory-ordered Ford directly to your home or office. For customers farther out, Nick Mayer Ford works with a trusted network of transport carriers. Call our team at <a href="https://www.nickmayerford.com/contactus.aspx">440-697-3590</a> to ask about delivery options for your area.
+			</p>
+
+
+			<div class="text-center">
+
+				<h2 class="heading-lg spaced-top">Ready to Factory Order Your Ford?</h2>
+
+				<p>
+					Contact Nick Mayer Ford at <a href="https://www.nickmayerford.com/contactus.aspx">440-697-3590</a> or visit us at <a href="https://maps.app.goo.gl/u79mZEeBmffN3UF56" target="_blank" rel="noopener noreferrer">6200 Mayfield Road, Mayfield Heights, OH 44124</a> to start your factory order today.
+				</p>
+
+				<h2 class="heading-lg spaced-top">Factory Order FAQ - Questions Our Customers Actually Ask</h2>
+			</div>
+
+			<div class="accordion-list">
+				<details class="accordion-item">
+					<summary>
+						<span>How long does a Ford factory order take?</span>
+						<span class="accordion-icon">
+                                <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+					</summary>
+
+					<p>
+						A Ford factory order placed through Nick Mayer Ford typically takes 6 to 12 weeks from order confirmation to delivery, depending on the model and current production schedules. Ford F-150 and Bronco orders may take longer during high-demand periods. Nick Mayer Ford provides order status updates so you always know where your vehicle is in the build process.
+					</p>
+				</details>
+
+				<details class="accordion-item">
+					<summary>
+						<span>Do I need a deposit to factory order a Ford?</span>
+						<span class="accordion-icon">
+                                <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+					</summary>
+
+					<p>
+						Yes. Nick Mayer Ford requires a small, non-refundable deposit to secure your factory order. The deposit locks in your sale price and confirms your commitment to the build. Your Ford <a href="#" style="color: blue; text-decoration: underline;">Sales Representative</a> will go over the deposit amount when you place your order.
+					</p>
+				</details>
+
+				<details class="accordion-item">
+					<summary>
+						<span>Can I use my Ford A-Plan, X-Plan, or Z-Plan discount on a factory order?</span>
+						<span class="accordion-icon">
+                                <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+					</summary>
+
+					<p>
+						Yes. Nick Mayer Ford accepts A-Plan, X-Plan, Z-Plan, and Friends &amp; Family (D-Plan) pricing on factory orders. These Ford employee and partner discount programs can be combined with a factory order for additional savings. Contact Nick Mayer Ford at <a href="tel:440-697-3590">440-697-3590</a> to confirm your plan eligibility.
+					</p>
+				</details>
+
+				<details class="accordion-item">
+					<summary>
+						<span>What Ford models can I factory order?</span>
+						<span class="accordion-icon">
+                                <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+					</summary>
+
+					<p>
+						Nick Mayer Ford can factory order any current Ford model that is available through Ford's ordering system, including the F-150, Super Duty, Bronco, Bronco Sport, Explorer, Expedition, Edge, Mustang, Mustang Mach-E, Maverick, Ranger, and Escape. Some limited-production models like the F-150 Raptor and Bronco Raptor may have restricted order windows.
+					</p>
+				</details>
+
+				<details class="accordion-item">
+					<summary>
+						<span>Is factory ordering cheaper than buying off the lot?</span>
+						<span class="accordion-icon">
+                                <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+					</summary>
+
+					<p>
+						Factory ordering through Nick Mayer Ford is often more affordable than buying a vehicle off a dealer lot, especially during periods of limited inventory when lot prices include market adjustments. Nick Mayer Ford does not add dealer markups to factory-ordered vehicles. You pay the agreed-upon price, and you get exactly the vehicle you configured.
+					</p>
+				</details>
+
+				<details class="accordion-item">
+					<summary>
+						<span>Can I factory order a Ford if I don't live near Mayfield Heights, Ohio?</span>
+						<span class="accordion-icon">
+                                <svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+					</summary>
+
+					<p>
+						Yes. Nick Mayer Ford works with customers across Ohio and beyond. Remote paperwork and home delivery options are available. Call <a href="https://www.nickmayerford.com/contactus.aspx">440-697-3590</a> to discuss how Nick Mayer Ford can help you factory order from anywhere.
+					</p>
+				</details>
+			</div>
+
+			<div class="btn-group">
+				<a href="https://www.nickmayerford.com/how-factory-ordering-works.html" class="custom-btn">
+					<span>HOW FACTORY<br>ORDERING WORKS</span>
+					<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+						<path d="M8 5v14l11-7z"></path>
+					</svg>
+				</a>
+				<a href="https://www.nickmayerford.com/starting-your-factory-order.html" class="custom-btn">
+					<span>START YOUR<br>FACTORY ORDER</span>
+					<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+						<path d="M8 5v14l11-7z"></path>
+					</svg>
+				</a>
+			</div>
+
+			<div class="image-block">
+				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqf_Fk-uSZJw4HZzM_xszq-lDu2EHKDEY5cuNlRVHQhAbyW4SIdBsgpXPd&s=10" alt="Nick Mayer Ford Factory Order Photo">
+			</div>
+
+		</div>
+
+	</div>
+</main>
